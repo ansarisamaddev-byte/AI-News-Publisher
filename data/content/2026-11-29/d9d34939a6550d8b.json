@@ -1,0 +1,63 @@
+{
+    "news_id": "d9d34939a6550d8b",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Rajinikanth",
+        "type": "person",
+        "image_search_query": "Rajinikanth"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "entertainment",
+        "subcategory": "actor",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "India",
+        "tags": [
+            "Rajinikanth",
+            "Kamal Haasan",
+            "KHxRK"
+        ],
+        "classification_reason": "Rajinikanth is the central figure in the article about his film KHxRK and its release date.",
+        "selected_channels": [
+            "entertainment-news"
+        ]
+    },
+    "content": {
+        "title": "Rajinikanth's KHxRK Reportedly Eyes Pongal 2028 Release",
+        "caption": "Rajinikanth, known for his role in KHxRK, is reportedly targeting April 14, 2027 for the film's release.",
+        "hashtags": [
+            "#Rajinikanth",
+            "#KHxRK",
+            "#Pongal2028"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rajinikanth's KHxRK Reportedly Eyes Pongal 2028 Release",
+                "text": "Rajinikanth, known for his role in KHxRK, is reportedly targeting April 14, 2027 for the film's release.",
+                "image_search_query": "Rajinikanth"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "KHxRK is a film starring Rajinikanth and Kamal Haasan.",
+                "image_search_query": "KHxRK Rajinikanth Kamal Haasan India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "KHxRK is reportedly targeting April 14, 2027 for its release.",
+                "image_search_query": "KHxRK release date India"
+            }
+        ]
+    },
+    "article_text_available": false,
+    "article_text_note": "Full article unavailable. Generated using RSS information only.",
+    "source": "Google News - Entertainment",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdkxHS3B2aDdQV0gzVFpQUjIwekRxbGJ3ZzQxbUJWeXRGYWhxU0Fvd0JtUUZVVDJBRTB0MVliSk91TkFOYWU0aXJydl9rZTg5Nnk4d3Zhc1hNSFhNZWYzcHRSN0RTNmV3bHVfajFaUUNhMkpQU2NDZFVVYUhCUHFBdVFuZG9TdGR2LUxLY2xYUVFKdWF2enItdmlhY3lDby1ONHFDMV9lbUZrUnFVXzYzSmFKVzRJS2hBMHJ4WkJSY01BQlNNYkpvcmhDcGI3QQ?oc=5",
+    "published_at": "2026-11-28T21:45:45+00:00"
+}

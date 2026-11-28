@@ -1,0 +1,65 @@
+{
+    "news_id": "07153f8d83c021ce",
+    "country": "UK",
+    "main_subject": {
+        "name": "Queen Camilla",
+        "type": "person",
+        "image_search_query": "Queen Camilla"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "business",
+        "subcategory": "education",
+        "importance_score": 9,
+        "relevance_score": 9,
+        "region": "UK",
+        "tags": [
+            "Queen",
+            "Camilla",
+            "education",
+            "literature",
+            "children"
+        ],
+        "classification_reason": "The article is about Queen Camilla's open letter to the nation, which is a significant event in the UK's education and literacy initiatives.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Queen Camilla's Open Letter on Reading",
+        "caption": "Queen Camilla addresses the nation about the importance of reading, highlighting the lack of access to books for many children.",
+        "hashtags": [
+            "#QueenCamilla",
+            "#ReadingMagic",
+            "#LiteratureLove"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Queen Camilla's Open Letter on Reading",
+                "text": "Queen Camilla addresses the nation about the importance of reading, highlighting the lack of access to books for many children.",
+                "image_search_query": "Queen Camilla"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Importance of Reading",
+                "text": "Queen Camilla emphasizes the joy and magic of reading and the need for children to have access to books.",
+                "image_search_query": "Queen Camilla reading United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Queen's Christmas Present Initiative",
+                "text": "The Queen's Christmas Present initiative is giving every child in the UK turning 11 this academic year a copy of Katherine Rundell's novel Impossible Creatures.",
+                "image_search_query": "Queen Camilla, book, Christmas present United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-11-28T22:03:14+00:00"
+}

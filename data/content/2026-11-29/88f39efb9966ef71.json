@@ -1,0 +1,61 @@
+{
+    "news_id": "88f39efb9966ef71",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Samrat Choudhary",
+        "type": "person",
+        "image_search_query": "Samrat Choudhary"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "Bihar CM",
+            "Chief Minister"
+        ],
+        "classification_reason": "The article is about the Bihar Chief Minister's directives and policies.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Bihar Chief Minister's Zero-Tolerance Policy",
+        "caption": "Bihar Chief Minister Samrat Choudhary issued a directive to follow a 'zero tolerance' policy over cases of crime, corruption, and negligence in the discharge of duties.",
+        "hashtags": [
+            "#BiharCM",
+            "#ZeroTolerance"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Bihar Chief Minister's Zero-Tolerance Policy",
+                "text": "Bihar Chief Minister Samrat Choudhary issued a directive to follow a 'zero tolerance' policy over cases of crime, corruption, and negligence in the discharge of duties.",
+                "image_search_query": "Samrat Choudhary"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Context",
+                "text": "The Bihar Chief Minister directed State officials to ensure accountability in administrative functions and the timely execution of tasks related to the public interest.",
+                "image_search_query": "Bihar CM, administrative functions, public interest India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details",
+                "text": "The Chief Minister also directed that any laxity in addressing the problems faced by the public would not be tolerated at any level.",
+                "image_search_query": "laxity, public interest, accountability India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+    "published_at": "2026-11-28T22:25:22+00:00"
+}
