@@ -1,63 +1,66 @@
 {
-    "news_id": "a3fee5fc8afbd731",
+  "news_id": "a3fee5fc8afbd731",
+  "country": "UNITED ARAB EMIRATES",
+  "main_subject": {
+    "name": "Xpanceo",
+    "type": "company",
+    "image_search_query": "Xpanceo"
+  },
+  "classification": {
     "country": "UNITED ARAB EMIRATES",
-    "main_subject": {
-        "name": "Xpanceo",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "wearable health technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Dubai",
+    "tags": [
+      "wearable health",
+      "smart contact lenses",
+      "smart bandages"
+    ],
+    "classification_reason": "The main subject is a company that is central to the article, focusing on smart contact lenses and smart bandages.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Xpanceo Unveils Integrated Prototype of Smart Contact Lenses",
+    "caption": "Xpanceo, a Dubai-based smart lens maker, plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
+    "hashtags": [
+      "#Xpanceo",
+      "#SmartContactLenses",
+      "#WearableHealth"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Xpanceo Unveils Integrated Prototype of Smart Contact Lenses",
+        "text": "Xpanceo, a Dubai-based smart lens maker, plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
         "image_search_query": "Xpanceo"
-    },
-    "classification": {
-        "country": "UNITED ARAB EMIRATES",
-        "category": "technology",
-        "subcategory": "wearable health technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Dubai",
-        "tags": [
-            "wearable health",
-            "smart contact lenses",
-            "smart bandages"
-        ],
-        "classification_reason": "The main subject is a company that is central to the article, focusing on smart contact lenses and smart bandages.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Xpanceo Unveils Integrated Prototype of Smart Contact Lenses",
-        "caption": "Xpanceo, a Dubai-based smart lens maker, plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
-        "hashtags": [
-            "#Xpanceo",
-            "#SmartContactLenses",
-            "#WearableHealth"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Xpanceo Unveils Integrated Prototype of Smart Contact Lenses",
-                "text": "Xpanceo, a Dubai-based smart lens maker, plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
-                "image_search_query": "Xpanceo"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Smart Contact Lenses",
-                "text": "Smart contact lenses are wearable devices that can monitor health and better understand the body.",
-                "image_search_query": "smart contact lenses UAE"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Xpanceo's Smart Contact Lenses",
-                "text": "Xpanceo plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
-                "image_search_query": "Xpanceo smart contact lenses UAE"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "published_at": "2026-11-29T21:54:57+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Smart Contact Lenses",
+        "text": "Smart contact lenses are wearable devices that can monitor health and better understand the body.",
+        "image_search_query": "smart contact lenses UAE"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Xpanceo's Smart Contact Lenses",
+        "text": "Xpanceo plans to unveil an integrated prototype of smart contact lenses in early 2027, combining image display, connectivity, and health monitoring.",
+        "image_search_query": "Xpanceo smart contact lenses UAE"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "published_at": "2026-11-29T21:54:57+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/a3fee5fc8afbd731/video.mp4"
 }

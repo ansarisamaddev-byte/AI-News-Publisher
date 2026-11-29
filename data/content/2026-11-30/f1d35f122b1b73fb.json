@@ -1,62 +1,65 @@
 {
-    "news_id": "f1d35f122b1b73fb",
+  "news_id": "f1d35f122b1b73fb",
+  "country": "US",
+  "main_subject": {
+    "name": "Apple",
+    "type": "company",
+    "image_search_query": "Apple"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Apple",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "consumer electronics",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "",
+    "tags": [
+      "Apple",
+      "consumer electronics",
+      "technology"
+    ],
+    "classification_reason": "The article primarily focuses on Apple's products and deals for Cyber Monday, which is a significant event in the tech industry.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Apple's Cyber Monday Deals",
+    "caption": "Apple offers a variety of deals for Cyber Monday, including new MacBook Air, AirPods Pro 3, and more.",
+    "hashtags": [
+      "#CyberMonday",
+      "#AppleDeals"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Apple's Cyber Monday Deals",
+        "text": "Apple offers a variety of deals for Cyber Monday, including new MacBook Air, AirPods Pro 3, and more.",
         "image_search_query": "Apple"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "consumer electronics",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "",
-        "tags": [
-            "Apple",
-            "consumer electronics",
-            "technology"
-        ],
-        "classification_reason": "The article primarily focuses on Apple's products and deals for Cyber Monday, which is a significant event in the tech industry.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Apple's Cyber Monday Deals",
-        "caption": "Apple offers a variety of deals for Cyber Monday, including new MacBook Air, AirPods Pro 3, and more.",
-        "hashtags": [
-            "#CyberMonday",
-            "#AppleDeals"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Apple's Cyber Monday Deals",
-                "text": "Apple offers a variety of deals for Cyber Monday, including new MacBook Air, AirPods Pro 3, and more.",
-                "image_search_query": "Apple"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "New MacBook Air",
-                "text": "Apple's latest MacBook Air is available at a discount, with a 512GB storage option starting at $1,099.",
-                "image_search_query": "New MacBook Air Cyber Monday United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "AirPods Pro 3",
-                "text": "Apple's AirPods Pro 3 deliver the best noise cancellation and sound quality, with built-in heart rate tracking and support for live translations.",
-                "image_search_query": "AirPods Pro 3 Cyber Monday United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Verge",
-    "source_url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-    "published_at": "2026-11-29T22:21:43+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "New MacBook Air",
+        "text": "Apple's latest MacBook Air is available at a discount, with a 512GB storage option starting at $1,099.",
+        "image_search_query": "New MacBook Air Cyber Monday United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "AirPods Pro 3",
+        "text": "Apple's AirPods Pro 3 deliver the best noise cancellation and sound quality, with built-in heart rate tracking and support for live translations.",
+        "image_search_query": "AirPods Pro 3 Cyber Monday United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+  "published_at": "2026-11-29T22:21:43+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/f1d35f122b1b73fb/video.mp4"
 }
