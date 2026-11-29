@@ -1,0 +1,76 @@
+{
+  "news_id": "07153f8d83c021ce",
+  "title": "Queen Camilla's Open Letter on Reading",
+  "main_subject": {
+    "name": "Queen Camilla",
+    "type": "person",
+    "image_search_query": "Queen Camilla"
+  },
+  "category": "business",
+  "tags": [
+    "Queen",
+    "Camilla",
+    "education",
+    "literature",
+    "children"
+  ],
+  "source": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-11-28T22:03:14+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Queen Camilla's Open Letter on Reading",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Queen Camilla"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "The Importance of Reading",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Queen Camilla reading United Kingdom"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "The Queen's Christmas Present Initiative",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Queen Camilla, book, Christmas present United Kingdom"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

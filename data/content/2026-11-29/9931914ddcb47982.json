@@ -1,64 +1,67 @@
 {
-    "news_id": "9931914ddcb47982",
+  "news_id": "9931914ddcb47982",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "MCCS",
+    "type": "organization",
+    "image_search_query": "MCCS"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "MCCS",
-        "type": "organization",
+    "category": "health",
+    "subcategory": "cancer care",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Kerala, India",
+    "tags": [
+      "Malabar Cancer Care Society",
+      "Kerala",
+      "Kannur",
+      "National Cancer Conclave"
+    ],
+    "classification_reason": "The article is about a specific cancer care organization based in Kerala, India, which won a national award for its contributions to cancer care.",
+    "selected_channels": [
+      "health-news"
+    ]
+  },
+  "content": {
+    "title": "MCCS Wins National Award for Cancer Care",
+    "caption": "The Malabar Cancer Care Society (MCCS) from Kerala, India, has won the first place at the National Cancer Conclave for its outstanding contribution to comprehensive cancer care.",
+    "hashtags": [
+      "#MCCS",
+      "#NationalCancerConclave",
+      "#MalabarCancerCare"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "MCCS Wins National Award for Cancer Care",
+        "text": "The Malabar Cancer Care Society (MCCS) from Kerala, India, has won the first place at the National Cancer Conclave for its outstanding contribution to comprehensive cancer care.",
         "image_search_query": "MCCS"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "health",
-        "subcategory": "cancer care",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Kerala, India",
-        "tags": [
-            "Malabar Cancer Care Society",
-            "Kerala",
-            "Kannur",
-            "National Cancer Conclave"
-        ],
-        "classification_reason": "The article is about a specific cancer care organization based in Kerala, India, which won a national award for its contributions to cancer care.",
-        "selected_channels": [
-            "health-news"
-        ]
-    },
-    "content": {
-        "title": "MCCS Wins National Award for Cancer Care",
-        "caption": "The Malabar Cancer Care Society (MCCS) from Kerala, India, has won the first place at the National Cancer Conclave for its outstanding contribution to comprehensive cancer care.",
-        "hashtags": [
-            "#MCCS",
-            "#NationalCancerConclave",
-            "#MalabarCancerCare"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "MCCS Wins National Award for Cancer Care",
-                "text": "The Malabar Cancer Care Society (MCCS) from Kerala, India, has won the first place at the National Cancer Conclave for its outstanding contribution to comprehensive cancer care.",
-                "image_search_query": "MCCS"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Conclave Details",
-                "text": "The National Cancer Conclave was held in Mumbai as part of the silver jubilee celebrations of the Indian Cancer Society.",
-                "image_search_query": "National Cancer Conclave Mumbai India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Award Winner",
-                "text": "MCCS president D. Krishnananda Pai, medical director Dr. V.C. Ravindran, and medical officer Dr. Harsha Gangadharan were awarded the first place.",
-                "image_search_query": "MCCS award winners India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
-    "published_at": "2026-11-28T21:59:17+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Conclave Details",
+        "text": "The National Cancer Conclave was held in Mumbai as part of the silver jubilee celebrations of the Indian Cancer Society.",
+        "image_search_query": "National Cancer Conclave Mumbai India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Award Winner",
+        "text": "MCCS president D. Krishnananda Pai, medical director Dr. V.C. Ravindran, and medical officer Dr. Harsha Gangadharan were awarded the first place.",
+        "image_search_query": "MCCS award winners India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+  "published_at": "2026-11-28T21:59:17+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/9931914ddcb47982/video.mp4"
 }

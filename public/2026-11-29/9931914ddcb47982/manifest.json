@@ -1,0 +1,75 @@
+{
+  "news_id": "9931914ddcb47982",
+  "title": "MCCS Wins National Award for Cancer Care",
+  "main_subject": {
+    "name": "MCCS",
+    "type": "organization",
+    "image_search_query": "MCCS"
+  },
+  "category": "health",
+  "tags": [
+    "Malabar Cancer Care Society",
+    "Kerala",
+    "Kannur",
+    "National Cancer Conclave"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+  "published_at": "2026-11-28T21:59:17+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "MCCS Wins National Award for Cancer Care",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "MCCS"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Conclave Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "National Cancer Conclave Mumbai India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Award Winner",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "MCCS award winners India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "healthcare hospital medical doctor"
+      }
+    }
+  ]
+}
