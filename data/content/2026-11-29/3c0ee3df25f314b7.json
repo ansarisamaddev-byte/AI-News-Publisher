@@ -1,0 +1,63 @@
+{
+    "news_id": "3c0ee3df25f314b7",
+    "country": "US",
+    "main_subject": {
+        "name": "AI",
+        "type": "other",
+        "image_search_query": "AI"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "AI",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "US",
+        "tags": [
+            "AI",
+            "construction loader",
+            "acrobatics"
+        ],
+        "classification_reason": "AI is the central subject of the news story.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "AI teaches a 5-metric-ton construction loader to perform acrobatics",
+        "caption": "A 5-metric-ton construction loader learns to perform acrobatics using artificial intelligence.",
+        "hashtags": [
+            "#AI",
+            "#constructionloader",
+            "#acrobatics"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "AI teaches a 5-metric-ton construction loader to perform acrobatics",
+                "text": "A 5-metric-ton construction loader learns to perform acrobatics using artificial intelligence.",
+                "image_search_query": "AI"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "The AI system uses a combination of machine learning and real-time data analysis to train the loader.",
+                "image_search_query": "AI training construction loader United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "The AI system is capable of recognizing and adapting to the unique movements and challenges of the construction loader.",
+                "image_search_query": "AI recognizing construction loader movements United States"
+            }
+        ]
+    },
+    "article_text_available": false,
+    "article_text_note": "Full article unavailable. Generated using RSS information only.",
+    "source": "Google News - Technology",
+    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CdkIyOWtBMlJzVGdRSFNKemVXTWpvc19VTnlLM1N5aFA0ck8wSVVZMFVFT0o1V3NGM2hYTFdYLVhjTXJzSXBnM1ZBYkN6M18ydTZRNlNjTDQ4Z2w1RDVOQVBtRnRmbmlSblNEdExScjF1VktMLTg4WjA3YjQ?oc=5",
+    "published_at": "2026-11-28T20:20:01+00:00"
+}
