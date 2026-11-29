@@ -1,0 +1,74 @@
+{
+  "news_id": "2a6d48db73f807a5",
+  "title": "Peak Design Gear Up to 40% Off for Black Friday",
+  "main_subject": {
+    "name": "Peak Design",
+    "type": "company",
+    "image_search_query": "Peak Design"
+  },
+  "category": "technology",
+  "tags": [
+    "luggage",
+    "camera accessories",
+    "minimalist design"
+  ],
+  "source": "Wired",
+  "source_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+  "published_at": "2026-11-28T21:30:00+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Peak Design Gear Up to 40% Off for Black Friday",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://media.wired.com/photos/5eda9f04609ca7f4d4989875/191:100/w_1280,c_limit/Gear-Peak-Design-Everyday-Sling-V2-6L-src-Peak-Design.jpg",
+        "article_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Peak Design"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Featured Products",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://media.wired.com/photos/5eda9f04609ca7f4d4989875/191:100/w_1280,c_limit/Gear-Peak-Design-Everyday-Sling-V2-6L-src-Peak-Design.jpg",
+        "article_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Peak Design Roller Pro United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why It Matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://media.wired.com/photos/5eda9f04609ca7f4d4989875/191:100/w_1280,c_limit/Gear-Peak-Design-Everyday-Sling-V2-6L-src-Peak-Design.jpg",
+        "article_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Peak Design Everyday Backpack United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://media.wired.com/photos/5eda9f04609ca7f4d4989875/191:100/w_1280,c_limit/Gear-Peak-Design-Everyday-Sling-V2-6L-src-Peak-Design.jpg",
+        "article_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

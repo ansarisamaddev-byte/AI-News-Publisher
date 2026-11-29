@@ -1,64 +1,67 @@
 {
-    "news_id": "2a6d48db73f807a5",
+  "news_id": "2a6d48db73f807a5",
+  "country": "US",
+  "main_subject": {
+    "name": "Peak Design",
+    "type": "company",
+    "image_search_query": "Peak Design"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Peak Design",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "luggage",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "San Francisco",
+    "tags": [
+      "luggage",
+      "camera accessories",
+      "minimalist design"
+    ],
+    "classification_reason": "Peak Design is a company known for its minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Peak Design Gear Up to 40% Off for Black Friday",
+    "caption": "San Francisco-based Peak Design offers a range of minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
+    "hashtags": [
+      "#PeakDesign",
+      "#BlackFriday",
+      "#Luggage",
+      "#CameraAccessories"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Peak Design Gear Up to 40% Off for Black Friday",
+        "text": "San Francisco-based Peak Design offers a range of minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
         "image_search_query": "Peak Design"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "luggage",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "San Francisco",
-        "tags": [
-            "luggage",
-            "camera accessories",
-            "minimalist design"
-        ],
-        "classification_reason": "Peak Design is a company known for its minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Peak Design Gear Up to 40% Off for Black Friday",
-        "caption": "San Francisco-based Peak Design offers a range of minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
-        "hashtags": [
-            "#PeakDesign",
-            "#BlackFriday",
-            "#Luggage",
-            "#CameraAccessories"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Peak Design Gear Up to 40% Off for Black Friday",
-                "text": "San Francisco-based Peak Design offers a range of minimalist, thoughtfully designed luggage, travel accessories, and camera gear.",
-                "image_search_query": "Peak Design"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Featured Products",
-                "text": "Featured products include the Peak Design Roller Pro, Everyday Backpack, Travel Tripod, Everyday Tote, Everyday Case, Packing Cubes, and Everyday Sling.",
-                "image_search_query": "Peak Design Roller Pro United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "Peak Design’s minimalist design and thoughtfully crafted products make it a go-to for photographers and anyone appreciating good design.",
-                "image_search_query": "Peak Design Everyday Backpack United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "Wired",
-    "source_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-    "published_at": "2026-11-28T21:30:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Featured Products",
+        "text": "Featured products include the Peak Design Roller Pro, Everyday Backpack, Travel Tripod, Everyday Tote, Everyday Case, Packing Cubes, and Everyday Sling.",
+        "image_search_query": "Peak Design Roller Pro United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "Peak Design’s minimalist design and thoughtfully crafted products make it a go-to for photographers and anyone appreciating good design.",
+        "image_search_query": "Peak Design Everyday Backpack United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "Wired",
+  "source_url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
+  "published_at": "2026-11-28T21:30:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/2a6d48db73f807a5/video.mp4"
 }

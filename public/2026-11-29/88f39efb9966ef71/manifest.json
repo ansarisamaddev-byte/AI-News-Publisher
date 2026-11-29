@@ -1,0 +1,73 @@
+{
+  "news_id": "88f39efb9966ef71",
+  "title": "Bihar Chief Minister's Zero-Tolerance Policy",
+  "main_subject": {
+    "name": "Samrat Choudhary",
+    "type": "person",
+    "image_search_query": "Samrat Choudhary"
+  },
+  "category": "business",
+  "tags": [
+    "Bihar CM",
+    "Chief Minister"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+  "published_at": "2026-11-28T22:25:22+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Bihar Chief Minister's Zero-Tolerance Policy",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/cvft71/article71755862.ece/alternates/LANDSCAPE_1200/20261128476L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Samrat Choudhary"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Context",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/cvft71/article71755862.ece/alternates/LANDSCAPE_1200/20261128476L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Bihar CM, administrative functions, public interest India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/cvft71/article71755862.ece/alternates/LANDSCAPE_1200/20261128476L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "laxity, public interest, accountability India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/cvft71/article71755862.ece/alternates/LANDSCAPE_1200/20261128476L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}
