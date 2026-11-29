@@ -1,0 +1,74 @@
+{
+  "news_id": "cbb503d2d20e8c37",
+  "title": "Stackly Faces Alleged Job Scam in Tamil Nadu",
+  "main_subject": {
+    "name": "Stackly",
+    "type": "company",
+    "image_search_query": "Stackly"
+  },
+  "category": "business",
+  "tags": [
+    "recruitment fraud",
+    "job scam",
+    "Stackly"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+  "published_at": "2026-11-28T20:41:14+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Stackly Faces Alleged Job Scam in Tamil Nadu",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Stackly"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Details of the Alleged Scam",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "alleged job scam India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact of the Scam",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "impact of the scam India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

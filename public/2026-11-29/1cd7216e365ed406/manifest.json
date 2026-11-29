@@ -1,0 +1,74 @@
+{
+  "news_id": "1cd7216e365ed406",
+  "title": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in WTC History",
+  "main_subject": {
+    "name": "Rishabh Pant",
+    "type": "person",
+    "image_search_query": "Rishabh Pant"
+  },
+  "category": "business",
+  "tags": [
+    "cricket",
+    "Rishabh Pant",
+    "WTC"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+  "published_at": "2026-11-28T21:08:07+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/10r6ac/article71755759.ece/alternates/LANDSCAPE_1200/AP11_28_2026_000027A.jpg",
+        "article_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rishabh Pant"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What Happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/10r6ac/article71755759.ece/alternates/LANDSCAPE_1200/AP11_28_2026_000027A.jpg",
+        "article_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Indian cricket, WTC, Rishabh Pant India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why Does It Matter",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/10r6ac/article71755759.ece/alternates/LANDSCAPE_1200/AP11_28_2026_000027A.jpg",
+        "article_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rishabh Pant, WTC, Ben Stokes India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/10r6ac/article71755759.ece/alternates/LANDSCAPE_1200/AP11_28_2026_000027A.jpg",
+        "article_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

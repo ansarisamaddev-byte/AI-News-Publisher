@@ -1,0 +1,72 @@
+{
+  "news_id": "cb2636cc57209d3e",
+  "title": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
+  "main_subject": {
+    "name": "Vikas Agrawal",
+    "type": "person",
+    "image_search_query": "Vikas Agrawal"
+  },
+  "category": "technology",
+  "tags": [
+    "crime"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+  "published_at": "2026-11-28T20:52:19+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Vikas Agrawal"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Deportation and Arrest",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Deportation and Arrest India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Key Role in Scam",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Key Role in Scam India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

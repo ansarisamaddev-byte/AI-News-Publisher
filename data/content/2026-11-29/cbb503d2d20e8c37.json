@@ -1,63 +1,66 @@
 {
-    "news_id": "cbb503d2d20e8c37",
+  "news_id": "cbb503d2d20e8c37",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Stackly",
+    "type": "company",
+    "image_search_query": "Stackly"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Stackly",
-        "type": "company",
+    "category": "business",
+    "subcategory": "recruitment fraud",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Tamil Nadu, India",
+    "tags": [
+      "recruitment fraud",
+      "job scam",
+      "Stackly"
+    ],
+    "classification_reason": "The article is about Stackly, a company headquartered in Salem, Tamil Nadu, India, involved in alleged recruitment fraud.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Stackly Faces Alleged Job Scam in Tamil Nadu",
+    "caption": "Stackly, a company headquartered in Salem, Tamil Nadu, India, has been flagged over alleged recruitment fraud involving approximately ₹200 crore and affecting nearly 7,000 youth across India.",
+    "hashtags": [
+      "#Stackly",
+      "#JobScam",
+      "#RecruitmentFraud"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Stackly Faces Alleged Job Scam in Tamil Nadu",
+        "text": "Stackly, a company headquartered in Salem, Tamil Nadu, India, has been flagged over alleged recruitment fraud involving approximately ₹200 crore and affecting nearly 7,000 youth across India.",
         "image_search_query": "Stackly"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "recruitment fraud",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Tamil Nadu, India",
-        "tags": [
-            "recruitment fraud",
-            "job scam",
-            "Stackly"
-        ],
-        "classification_reason": "The article is about Stackly, a company headquartered in Salem, Tamil Nadu, India, involved in alleged recruitment fraud.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Stackly Faces Alleged Job Scam in Tamil Nadu",
-        "caption": "Stackly, a company headquartered in Salem, Tamil Nadu, India, has been flagged over alleged recruitment fraud involving approximately ₹200 crore and affecting nearly 7,000 youth across India.",
-        "hashtags": [
-            "#Stackly",
-            "#JobScam",
-            "#RecruitmentFraud"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Stackly Faces Alleged Job Scam in Tamil Nadu",
-                "text": "Stackly, a company headquartered in Salem, Tamil Nadu, India, has been flagged over alleged recruitment fraud involving approximately ₹200 crore and affecting nearly 7,000 youth across India.",
-                "image_search_query": "Stackly"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Details of the Alleged Scam",
-                "text": "The company reportedly collected money from job aspirants and promised them referral fees similar to multi-level marketing schemes, leading to thousands of young people investing their hard-earned money.",
-                "image_search_query": "alleged job scam India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact of the Scam",
-                "text": "The company has withheld educational certificates of some employees, restricting their ability to pursue employment elsewhere, and has failed to pay salaries to its employees for several months.",
-                "image_search_query": "impact of the scam India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
-    "published_at": "2026-11-28T20:41:14+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Details of the Alleged Scam",
+        "text": "The company reportedly collected money from job aspirants and promised them referral fees similar to multi-level marketing schemes, leading to thousands of young people investing their hard-earned money.",
+        "image_search_query": "alleged job scam India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact of the Scam",
+        "text": "The company has withheld educational certificates of some employees, restricting their ability to pursue employment elsewhere, and has failed to pay salaries to its employees for several months.",
+        "image_search_query": "impact of the scam India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/tamil-nadu/unite-flags-alleged-job-scam-by-salem-based-stackly/article71751529.ece",
+  "published_at": "2026-11-28T20:41:14+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/cbb503d2d20e8c37/video.mp4"
 }

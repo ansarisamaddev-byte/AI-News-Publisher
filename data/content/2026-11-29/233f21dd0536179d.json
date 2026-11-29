@@ -1,63 +1,66 @@
 {
-    "news_id": "233f21dd0536179d",
+  "news_id": "233f21dd0536179d",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Girish Kumar C.P.",
+    "type": "person",
+    "image_search_query": "Girish Kumar C.P."
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Girish Kumar C.P.",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "corruption",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Malappuram, Kerala",
+    "tags": [
+      "corruption",
+      "village official",
+      "bribery"
+    ],
+    "classification_reason": "The article focuses on a village official accepting a bribe, which is a significant political corruption issue.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Former Village Official Sentenced for Bribery",
+    "caption": "A former village field assistant was sentenced to three years of rigorous imprisonment and fined ₹50,000 for accepting a bribe of ₹500.",
+    "hashtags": [
+      "#Corruption",
+      "#VillageOfficial",
+      "#Bribery"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Former Village Official Sentenced for Bribery",
+        "text": "A former village field assistant was sentenced to three years of rigorous imprisonment and fined ₹50,000 for accepting a bribe of ₹500.",
         "image_search_query": "Girish Kumar C.P."
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "politics",
-        "subcategory": "corruption",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Malappuram, Kerala",
-        "tags": [
-            "corruption",
-            "village official",
-            "bribery"
-        ],
-        "classification_reason": "The article focuses on a village official accepting a bribe, which is a significant political corruption issue.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Former Village Official Sentenced for Bribery",
-        "caption": "A former village field assistant was sentenced to three years of rigorous imprisonment and fined ₹50,000 for accepting a bribe of ₹500.",
-        "hashtags": [
-            "#Corruption",
-            "#VillageOfficial",
-            "#Bribery"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Former Village Official Sentenced for Bribery",
-                "text": "A former village field assistant was sentenced to three years of rigorous imprisonment and fined ₹50,000 for accepting a bribe of ₹500.",
-                "image_search_query": "Girish Kumar C.P."
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Case Details",
-                "text": "The case dates back to 2021 when a resident of Omachapuzha applied to the Ozhur village office to pay land tax on property registered in his father's name.",
-                "image_search_query": "Ozhur village office, Omachapuzha, land tax India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Investigation",
-                "text": "Girish Kumar, who was then the village field assistant, demanded ₹500, saying that he needed to inspect the property before accepting the tax payment.",
-                "image_search_query": "Girish Kumar, Ozhur village office, land tax India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/kerala/former-village-official-sentenced-to-jail-for-accepting-bribe/article71754755.ece",
-    "published_at": "2026-11-28T20:34:15+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Case Details",
+        "text": "The case dates back to 2021 when a resident of Omachapuzha applied to the Ozhur village office to pay land tax on property registered in his father's name.",
+        "image_search_query": "Ozhur village office, Omachapuzha, land tax India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Investigation",
+        "text": "Girish Kumar, who was then the village field assistant, demanded ₹500, saying that he needed to inspect the property before accepting the tax payment.",
+        "image_search_query": "Girish Kumar, Ozhur village office, land tax India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/former-village-official-sentenced-to-jail-for-accepting-bribe/article71754755.ece",
+  "published_at": "2026-11-28T20:34:15+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/233f21dd0536179d/video.mp4"
 }

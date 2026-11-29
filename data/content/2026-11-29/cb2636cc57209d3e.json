@@ -1,60 +1,63 @@
 {
-    "news_id": "cb2636cc57209d3e",
+  "news_id": "cb2636cc57209d3e",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Vikas Agrawal",
+    "type": "person",
+    "image_search_query": "Vikas Agrawal"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Vikas Agrawal",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "crime",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "crime"
+    ],
+    "classification_reason": "Vikas Agrawal is the central figure in the liquor scam case.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
+    "caption": "Vikas Agrawal, a key accused in the alleged liquor scam of over ₹3,000 crore in the State, has been arrested following his deportation from the UAE.",
+    "hashtags": [
+      "#VikasAgrawal",
+      "#ChhattisgarhLiquorScam"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
+        "text": "Vikas Agrawal, a key accused in the alleged liquor scam of over ₹3,000 crore in the State, has been arrested following his deportation from the UAE.",
         "image_search_query": "Vikas Agrawal"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "crime",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "crime"
-        ],
-        "classification_reason": "Vikas Agrawal is the central figure in the liquor scam case.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
-        "caption": "Vikas Agrawal, a key accused in the alleged liquor scam of over ₹3,000 crore in the State, has been arrested following his deportation from the UAE.",
-        "hashtags": [
-            "#VikasAgrawal",
-            "#ChhattisgarhLiquorScam"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Vikas Agrawal Arrested in Chhattisgarh Liquor Scam Case",
-                "text": "Vikas Agrawal, a key accused in the alleged liquor scam of over ₹3,000 crore in the State, has been arrested following his deportation from the UAE.",
-                "image_search_query": "Vikas Agrawal"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Deportation and Arrest",
-                "text": "Vikas Agrawal was deported from the UAE and arrested by the Economic Offence Wing (EOW) of the Chhattisgarh Police.",
-                "image_search_query": "Deportation and Arrest India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Role in Scam",
-                "text": "Agrawal was involved in coordinating the alleged liquor syndicate and handling more than ₹3,000 crore generated through the sale of illegally produced liquor and various commissions.",
-                "image_search_query": "Key Role in Scam India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
-    "published_at": "2026-11-28T20:52:19+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Deportation and Arrest",
+        "text": "Vikas Agrawal was deported from the UAE and arrested by the Economic Offence Wing (EOW) of the Chhattisgarh Police.",
+        "image_search_query": "Deportation and Arrest India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Role in Scam",
+        "text": "Agrawal was involved in coordinating the alleged liquor syndicate and handling more than ₹3,000 crore generated through the sale of illegally produced liquor and various commissions.",
+        "image_search_query": "Key Role in Scam India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+  "published_at": "2026-11-28T20:52:19+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/cb2636cc57209d3e/video.mp4"
 }

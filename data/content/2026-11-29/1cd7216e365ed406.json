@@ -1,63 +1,66 @@
 {
-    "news_id": "1cd7216e365ed406",
+  "news_id": "1cd7216e365ed406",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Rishabh Pant",
+    "type": "person",
+    "image_search_query": "Rishabh Pant"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Rishabh Pant",
-        "type": "person",
+    "category": "business",
+    "subcategory": "cricket",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "India",
+    "tags": [
+      "cricket",
+      "Rishabh Pant",
+      "WTC"
+    ],
+    "classification_reason": "Rishabh Pant is the central figure in the article, focusing on his record-breaking performance in the World Test Championship.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in WTC History",
+    "caption": "Indian wicketkeeper-batter Rishabh Pant becomes the highest six-hitter in World Test Championship history after hitting 89 sixes.",
+    "hashtags": [
+      "#RishabhPant",
+      "#BenStokes",
+      "#WTC"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in",
+        "text": "Indian wicketkeeper-batter Rishabh Pant becomes the highest six-hitter in World Test Championship history after hitting 89 sixes.",
         "image_search_query": "Rishabh Pant"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "cricket",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "India",
-        "tags": [
-            "cricket",
-            "Rishabh Pant",
-            "WTC"
-        ],
-        "classification_reason": "Rishabh Pant is the central figure in the article, focusing on his record-breaking performance in the World Test Championship.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in WTC History",
-        "caption": "Indian wicketkeeper-batter Rishabh Pant becomes the highest six-hitter in World Test Championship history after hitting 89 sixes.",
-        "hashtags": [
-            "#RishabhPant",
-            "#BenStokes",
-            "#WTC"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Rishabh Pant Overtakes Ben Stokes to Become Highest Six-Hitter in",
-                "text": "Indian wicketkeeper-batter Rishabh Pant becomes the highest six-hitter in World Test Championship history after hitting 89 sixes.",
-                "image_search_query": "Rishabh Pant"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "Indian wicketkeeper-batter Rishabh Pant became the highest six-hitter in World Test Championship history after hitting 89 sixes.",
-                "image_search_query": "Indian cricket, WTC, Rishabh Pant India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why Does It Matter",
-                "text": "Pant's record-breaking performance in the World Test Championship is significant as it surpasses former England captain Ben Stokes.",
-                "image_search_query": "Rishabh Pant, WTC, Ben Stokes India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
-    "published_at": "2026-11-28T21:08:07+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "Indian wicketkeeper-batter Rishabh Pant became the highest six-hitter in World Test Championship history after hitting 89 sixes.",
+        "image_search_query": "Indian cricket, WTC, Rishabh Pant India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why Does It Matter",
+        "text": "Pant's record-breaking performance in the World Test Championship is significant as it surpasses former England captain Ben Stokes.",
+        "image_search_query": "Rishabh Pant, WTC, Ben Stokes India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/sport/cricket/rishabh-pant-overtakes-stokes-to-become-the-highest-six-hitter-in-wtc-history/article71755756.ece",
+  "published_at": "2026-11-28T21:08:07+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-29/1cd7216e365ed406/video.mp4"
 }
