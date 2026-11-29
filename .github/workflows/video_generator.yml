@@ -4,7 +4,7 @@ name: Video Generator
 on:
   workflow_run:
     workflows:
-      - Image Generator
+      - AI Content Generator
     types:
       - completed
     branches:
