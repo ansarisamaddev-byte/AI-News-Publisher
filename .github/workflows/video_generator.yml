@@ -2,12 +2,15 @@
 name: Video Generator
 
 on:
-  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - Image Generator
+    types:
+      - completed
+    branches:
+      - main
 
-  schedule:
-    # Daily at 12:00 PM and 10:00 PM IST
-    - cron: "30 6 * * *"
-    - cron: "30 16 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -18,6 +21,7 @@ concurrency:
 
 jobs:
   generate-videos:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 360
 
