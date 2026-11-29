@@ -1,0 +1,63 @@
+{
+    "news_id": "893f5773cc180517",
+    "country": "UK",
+    "main_subject": {
+        "name": "DWP",
+        "type": "organization",
+        "image_search_query": "DWP"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "technology",
+        "subcategory": "cybersecurity",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "UK",
+        "tags": [
+            "cybersecurity",
+            "government",
+            "DWP"
+        ],
+        "classification_reason": "The DWP is the central government agency responsible for managing the UK's social security and employment benefits, making it a key organization in the context of the cyber incident.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "caption": "The Department for Work and Pensions (DWP) will deploy extra staff to handle phone enquiries from claimants, as some services remain offline following a cyber attack.",
+        "hashtags": [
+            "#DWP",
+            "#cyberattack",
+            "#government"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "DWP deploys extra staff with services still offline after cyber",
+                "text": "The Department for Work and Pensions (DWP) will deploy extra staff to handle phone enquiries from claimants, as some services remain offline following a cyber attack.",
+                "image_search_query": "DWP"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "The DWP confirmed it had been the target of a deliberate attack earlier in the week and had taken pension and benefit systems offline. Internal systems have been restored but external access remains suspended.",
+                "image_search_query": "DWP cyber attack United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "Experts from the National Cyber Security Centre and Government Cyber Co-ordination Centre are working to understand the cause of the attack.",
+                "image_search_query": "DWP cyber incident United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC News",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-11-29T22:13:56+00:00"
+}

@@ -1,0 +1,63 @@
+{
+    "news_id": "91f724356db65051",
+    "country": "CHINA",
+    "main_subject": {
+        "name": "Shenzhou-23",
+        "type": "company",
+        "image_search_query": "Shenzhou-23"
+    },
+    "classification": {
+        "country": "CHINA",
+        "category": "technology",
+        "subcategory": "space exploration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "China",
+        "tags": [
+            "spacecraft",
+            "astronaut",
+            "China"
+        ],
+        "classification_reason": "The article is about China's Shenzhou-23 spacecraft, which is a specific space exploration project.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "China's Shenzhou-23 spacecraft lands with Pakistani astronaut",
+        "caption": "China's Shenzhou-23 spacecraft successfully landed with a Pakistani astronaut aboard, marking a significant milestone in space exploration cooperation.",
+        "hashtags": [
+            "#ChinaSpace",
+            "#PakistanAstronaut",
+            "#Shenzhou23"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "China's Shenzhou-23 spacecraft lands with Pakistani astronaut",
+                "text": "China's Shenzhou-23 spacecraft successfully landed with a Pakistani astronaut aboard, marking a significant milestone in space exploration cooperation.",
+                "image_search_query": "Shenzhou-23"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Landing details",
+                "text": "The Shenzhou-23 spacecraft, carrying a Pakistani astronaut, successfully landed on Earth. This marks a significant milestone in space exploration cooperation between China and Pakistan.",
+                "image_search_query": "Shenzhou-23 landing details China"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The successful landing of the Shenzhou-23 spacecraft with a Pakistani astronaut has significant implications for space exploration cooperation and international collaboration.",
+                "image_search_query": "Impact of Shenzhou-23 landing China"
+            }
+        ]
+    },
+    "article_text_available": false,
+    "article_text_note": "Full article unavailable. Generated using RSS information only.",
+    "source": "Google News - World",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+    "published_at": "2026-11-29T21:47:27+00:00"
+}
