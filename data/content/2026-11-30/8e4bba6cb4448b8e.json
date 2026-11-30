@@ -1,0 +1,67 @@
+{
+    "news_id": "8e4bba6cb4448b8e",
+    "country": "US",
+    "main_subject": {
+        "name": "Kyle",
+        "type": "person",
+        "image_search_query": "Kyle"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "AI and dating",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "New York",
+        "tags": [
+            "AI",
+            "dating",
+            "privacy",
+            "consent",
+            "hedge fund"
+        ],
+        "classification_reason": "The article focuses on Kyle, a man obsessed with AI and dating, and the legal and ethical implications of his actions.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Kyle: The AI Obsessed Dating Obsessive",
+        "caption": "A hedge fund manager obsessed with AI and dating, Kyle secretly recorded his dates and later used an AI chatbot for feedback.",
+        "hashtags": [
+            "#AI",
+            "#dating",
+            "#privacy",
+            "#consent",
+            "#hedgefund"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Kyle: The AI Obsessed Dating Obsessive",
+                "text": "A hedge fund manager obsessed with AI and dating, Kyle secretly recorded his dates and later used an AI chatbot for feedback.",
+                "image_search_query": "Kyle"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Secret Recording",
+                "text": "Kyle started using AI to improve his photos on Hinge and later struggled with ghosting after a date. He then secretly recorded his dates using the AI transcription app Granola.",
+                "image_search_query": "Kyle secret recording United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "AI Chatbot Advice",
+                "text": "Kyle used an AI chatbot, Claude, to get post-date intelligence reports. Claude advised him not to mention gray-market anything to a woman in F.D.A. compliance.",
+                "image_search_query": "Kyle AI chatbot advice United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "published_at": "2026-11-29T21:29:31+00:00"
+}
