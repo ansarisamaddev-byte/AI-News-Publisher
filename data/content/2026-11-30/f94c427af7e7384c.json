@@ -1,63 +1,66 @@
 {
-    "news_id": "f94c427af7e7384c",
+  "news_id": "f94c427af7e7384c",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "D. Raja",
+    "type": "person",
+    "image_search_query": "D. Raja"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "D. Raja",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Uttar Pradesh",
+    "tags": [
+      "CPI",
+      "SP",
+      "Uttar Pradesh Assembly elections"
+    ],
+    "classification_reason": "The article is about a meeting between D. Raja, the CPI general secretary, and Akhilesh Yadav, the SP president, in preparation for the Uttar Pradesh Assembly elections.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "CPI general secretary meets SP president ahead of Uttar Pradesh elections",
+    "caption": "D. Raja, CPI general secretary, meets Akhilesh Yadav, SP president, in Uttar Pradesh.",
+    "hashtags": [
+      "#CPI",
+      "#SP",
+      "#Uttar Pradesh Assembly elections"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "CPI general secretary meets SP president ahead of Uttar Pradesh",
+        "text": "D. Raja, CPI general secretary, meets Akhilesh Yadav, SP president, in Uttar Pradesh.",
         "image_search_query": "D. Raja"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Uttar Pradesh",
-        "tags": [
-            "CPI",
-            "SP",
-            "Uttar Pradesh Assembly elections"
-        ],
-        "classification_reason": "The article is about a meeting between D. Raja, the CPI general secretary, and Akhilesh Yadav, the SP president, in preparation for the Uttar Pradesh Assembly elections.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "CPI general secretary meets SP president ahead of Uttar Pradesh elections",
-        "caption": "D. Raja, CPI general secretary, meets Akhilesh Yadav, SP president, in Uttar Pradesh.",
-        "hashtags": [
-            "#CPI",
-            "#SP",
-            "#Uttar Pradesh Assembly elections"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "CPI general secretary meets SP president ahead of Uttar Pradesh",
-                "text": "D. Raja, CPI general secretary, meets Akhilesh Yadav, SP president, in Uttar Pradesh.",
-                "image_search_query": "D. Raja"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Meeting context",
-                "text": "The two parties agreed to work closely ahead of the Uttar Pradesh Assembly elections.",
-                "image_search_query": "CPI and SP working closely India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key details",
-                "text": "The CPI and other Left parties will be accommodated in the seat-sharing arrangement.",
-                "image_search_query": "CPI and SP accommodation India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
-    "published_at": "2026-11-29T21:17:57+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Meeting context",
+        "text": "The two parties agreed to work closely ahead of the Uttar Pradesh Assembly elections.",
+        "image_search_query": "CPI and SP working closely India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key details",
+        "text": "The CPI and other Left parties will be accommodated in the seat-sharing arrangement.",
+        "image_search_query": "CPI and SP accommodation India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+  "published_at": "2026-11-29T21:17:57+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/f94c427af7e7384c/video.mp4"
 }

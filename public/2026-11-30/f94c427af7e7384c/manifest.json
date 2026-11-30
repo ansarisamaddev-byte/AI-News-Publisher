@@ -1,0 +1,74 @@
+{
+  "news_id": "f94c427af7e7384c",
+  "title": "CPI general secretary meets SP president ahead of Uttar Pradesh elections",
+  "main_subject": {
+    "name": "D. Raja",
+    "type": "person",
+    "image_search_query": "D. Raja"
+  },
+  "category": "business",
+  "tags": [
+    "CPI",
+    "SP",
+    "Uttar Pradesh Assembly elections"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+  "published_at": "2026-11-29T21:17:57+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "CPI general secretary meets SP president ahead of Uttar Pradesh",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/vrgyw5/article71757853.ece/alternates/LANDSCAPE_1200/20261126375L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "D. Raja"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Meeting context",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/vrgyw5/article71757853.ece/alternates/LANDSCAPE_1200/20261126375L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "CPI and SP working closely India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Key details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/vrgyw5/article71757853.ece/alternates/LANDSCAPE_1200/20261126375L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "CPI and SP accommodation India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/vrgyw5/article71757853.ece/alternates/LANDSCAPE_1200/20261126375L.jpg",
+        "article_url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

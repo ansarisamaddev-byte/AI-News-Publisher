@@ -1,63 +1,66 @@
 {
-    "news_id": "b7656f3420be3de6",
+  "news_id": "b7656f3420be3de6",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Bhuvan Bam",
+    "type": "person",
+    "image_search_query": "Bhuvan Bam"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Bhuvan Bam",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "entertainment",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Gujarat, Vadodara",
+    "tags": [
+      "comedian",
+      "YouTuber",
+      "obscene conduct"
+    ],
+    "classification_reason": "The article is about Bhuvan Bam, a comedian and YouTuber, who was booked for obscene conduct at a college event.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Bhuvan Bam Booked for Obscene Conduct at Vadodara College Event",
+    "caption": "A comedian and YouTuber, Bhuvan Bam, was booked for allegedly making obscene remarks and performing objectionable acts during a comedy show at Parul University in Gujarat's Vadodara district.",
+    "hashtags": [
+      "#BhuvanBam",
+      "#ObsceneConduct",
+      "#VadodaraCollege"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Bhuvan Bam Booked for Obscene Conduct at Vadodara College Event",
+        "text": "A comedian and YouTuber, Bhuvan Bam, was booked for allegedly making obscene remarks and performing objectionable acts during a comedy show at Parul University in Gujarat's Vadodara district.",
         "image_search_query": "Bhuvan Bam"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "entertainment",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Gujarat, Vadodara",
-        "tags": [
-            "comedian",
-            "YouTuber",
-            "obscene conduct"
-        ],
-        "classification_reason": "The article is about Bhuvan Bam, a comedian and YouTuber, who was booked for obscene conduct at a college event.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Bhuvan Bam Booked for Obscene Conduct at Vadodara College Event",
-        "caption": "A comedian and YouTuber, Bhuvan Bam, was booked for allegedly making obscene remarks and performing objectionable acts during a comedy show at Parul University in Gujarat's Vadodara district.",
-        "hashtags": [
-            "#BhuvanBam",
-            "#ObsceneConduct",
-            "#VadodaraCollege"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Bhuvan Bam Booked for Obscene Conduct at Vadodara College Event",
-                "text": "A comedian and YouTuber, Bhuvan Bam, was booked for allegedly making obscene remarks and performing objectionable acts during a comedy show at Parul University in Gujarat's Vadodara district.",
-                "image_search_query": "Bhuvan Bam"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Incident Details",
-                "text": "The incident occurred on November 25 during a comedy show titled 'Lavari', organised by a private university on its campus in Limda village of Waghodia taluka.",
-                "image_search_query": "comedy show Lavari India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Complainant's Allegations",
-                "text": "The complainant, Mahendrapratap Singh, alleged that Bhuvan Bam made an objectionable remark while interacting with actor Sanjeeda Shaikh, who was also present at the event.",
-                "image_search_query": "complainant Mahendrapratap Singh India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/gujarat/comedian-bhuvan-bam-booked-over-obscene-conduct-at-vadodara-college-event/article71758722.ece",
-    "published_at": "2026-11-29T21:14:50+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Incident Details",
+        "text": "The incident occurred on November 25 during a comedy show titled 'Lavari', organised by a private university on its campus in Limda village of Waghodia taluka.",
+        "image_search_query": "comedy show Lavari India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Complainant's Allegations",
+        "text": "The complainant, Mahendrapratap Singh, alleged that Bhuvan Bam made an objectionable remark while interacting with actor Sanjeeda Shaikh, who was also present at the event.",
+        "image_search_query": "complainant Mahendrapratap Singh India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/gujarat/comedian-bhuvan-bam-booked-over-obscene-conduct-at-vadodara-college-event/article71758722.ece",
+  "published_at": "2026-11-29T21:14:50+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/b7656f3420be3de6/video.mp4"
 }

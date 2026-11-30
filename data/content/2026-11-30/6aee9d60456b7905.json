@@ -1,62 +1,65 @@
 {
-    "news_id": "6aee9d60456b7905",
+  "news_id": "6aee9d60456b7905",
+  "country": "SAUDI ARABIA",
+  "main_subject": {
+    "name": "Houthis",
+    "type": "person",
+    "image_search_query": "Houthis"
+  },
+  "classification": {
     "country": "SAUDI ARABIA",
-    "main_subject": {
-        "name": "Houthis",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "conflict",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Yemen",
+    "tags": [
+      "Yemen conflict",
+      "Houthi",
+      "Saudi Arabia"
+    ],
+    "classification_reason": "The Houthis are described as a group involved in a conflict with Saudi-led forces in Yemen.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Houthis Launch Attacks on Saudi Gas Facilities and Port of Jeddah",
+    "caption": "The Houthis have attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia.",
+    "hashtags": [
+      "#Houthies",
+      "#SaudiArabiaConflict"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Houthis Launch Attacks on Saudi Gas Facilities and Port of",
+        "text": "The Houthis have attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia.",
         "image_search_query": "Houthis"
-    },
-    "classification": {
-        "country": "SAUDI ARABIA",
-        "category": "technology",
-        "subcategory": "conflict",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Yemen",
-        "tags": [
-            "Yemen conflict",
-            "Houthi",
-            "Saudi Arabia"
-        ],
-        "classification_reason": "The Houthis are described as a group involved in a conflict with Saudi-led forces in Yemen.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Houthis Launch Attacks on Saudi Gas Facilities and Port of Jeddah",
-        "caption": "The Houthis have attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia.",
-        "hashtags": [
-            "#Houthies",
-            "#SaudiArabiaConflict"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Houthis Launch Attacks on Saudi Gas Facilities and Port of",
-                "text": "The Houthis have attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia.",
-                "image_search_query": "Houthis"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Attack on Jeddah",
-                "text": "The Houthis have attacked the port of Jeddah, a strategic location in Saudi Arabia.",
-                "image_search_query": "Houthi attack Jeddah Saudi Arabia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Targets and Impact",
-                "text": "The Houthis have targeted gas facilities and other targets in Saudi Arabia, with no Saudi confirmation of the attacks.",
-                "image_search_query": "Houthi targets Saudi Arabia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC News",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-11-29T21:25:49+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Attack on Jeddah",
+        "text": "The Houthis have attacked the port of Jeddah, a strategic location in Saudi Arabia.",
+        "image_search_query": "Houthi attack Jeddah Saudi Arabia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Targets and Impact",
+        "text": "The Houthis have targeted gas facilities and other targets in Saudi Arabia, with no Saudi confirmation of the attacks.",
+        "image_search_query": "Houthi targets Saudi Arabia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-11-29T21:25:49+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/6aee9d60456b7905/video.mp4"
 }

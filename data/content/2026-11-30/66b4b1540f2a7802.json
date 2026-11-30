@@ -1,61 +1,64 @@
 {
-    "news_id": "66b4b1540f2a7802",
+  "news_id": "66b4b1540f2a7802",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Shinzo Run Club",
+    "type": "company",
+    "image_search_query": "Shinzo Run Club"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Shinzo Run Club",
-        "type": "company",
+    "category": "business",
+    "subcategory": "sportswear",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Atacama Desert, Chile",
+    "tags": [
+      "Shinzo Paris, archaeological site, Atacama Giant"
+    ],
+    "classification_reason": "The story revolves around a company accused of desecrating an archaeological site, which is a significant event in the business and cultural context.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Shinzo Run Club Faces Charges for Desecrating Archaeological Site",
+    "caption": "Chilean police arrest 14 French athletes for allegedly desecrating an archaeological site.",
+    "hashtags": [
+      "#ShinzoRunClub",
+      "#Desecration",
+      "#AtacamaGiant"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Shinzo Run Club Faces Charges for Desecrating Archaeological Site",
+        "text": "Chilean police arrest 14 French athletes for allegedly desecrating an archaeological site.",
         "image_search_query": "Shinzo Run Club"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "sportswear",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Atacama Desert, Chile",
-        "tags": [
-            "Shinzo Paris, archaeological site, Atacama Giant"
-        ],
-        "classification_reason": "The story revolves around a company accused of desecrating an archaeological site, which is a significant event in the business and cultural context.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Shinzo Run Club Faces Charges for Desecrating Archaeological Site",
-        "caption": "Chilean police arrest 14 French athletes for allegedly desecrating an archaeological site.",
-        "hashtags": [
-            "#ShinzoRunClub",
-            "#Desecration",
-            "#AtacamaGiant"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Shinzo Run Club Faces Charges for Desecrating Archaeological Site",
-                "text": "Chilean police arrest 14 French athletes for allegedly desecrating an archaeological site.",
-                "image_search_query": "Shinzo Run Club"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Desecration Alleged",
-                "text": "Shinzo Run Club, linked to sportswear brand Shinzo Paris, is accused of entering a protected area of the Atacama Desert.",
-                "image_search_query": "Shinzo Paris, Atacama Giant India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Footage and Statement",
-                "text": "Footage posted to social media shows the team waving a branded flag at the protected archaeological site during The Speed Project.",
-                "image_search_query": "Shinzo Run Club, Atacama Giant India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC News",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-11-29T22:13:29+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Desecration Alleged",
+        "text": "Shinzo Run Club, linked to sportswear brand Shinzo Paris, is accused of entering a protected area of the Atacama Desert.",
+        "image_search_query": "Shinzo Paris, Atacama Giant India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Footage and Statement",
+        "text": "Footage posted to social media shows the team waving a branded flag at the protected archaeological site during The Speed Project.",
+        "image_search_query": "Shinzo Run Club, Atacama Giant India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-11-29T22:13:29+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-11-30/66b4b1540f2a7802/video.mp4"
 }
