@@ -62,5 +62,9 @@
   "published_at": "2026-11-29T21:54:57+00:00",
   "image_done": true,
   "video_done": true,
-  "video_path": "2026-11-30/a3fee5fc8afbd731/video.mp4"
+  "video_path": "2026-11-30/a3fee5fc8afbd731/video.mp4",
+  "youtube_done": true,
+  "youtube_video_id": "HDoNNcSJilo",
+  "youtube_url": "https://www.youtube.com/watch?v=HDoNNcSJilo",
+  "youtube_uploaded_at": "2026-12-01T04:17:31.984103+00:00"
 }
