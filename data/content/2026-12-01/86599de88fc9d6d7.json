@@ -1,0 +1,63 @@
+{
+    "news_id": "86599de88fc9d6d7",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Makkutty Ravuthar",
+        "type": "person",
+        "image_search_query": "Makkutty Ravuthar"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "health",
+        "subcategory": "medical",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Kerala",
+        "tags": [
+            "medical",
+            "post-mortem",
+            "inquiry"
+        ],
+        "classification_reason": "The article is about the death of Makkutty Ravuthar, a patient, and the subsequent medical inquiry into his death.",
+        "selected_channels": [
+            "health-news"
+        ]
+    },
+    "content": {
+        "title": "Patient's Body Found in Toilet for 12-14 Hours",
+        "caption": "A patient's body was found in a toilet at the Government Medical College Hospital in Thrissur, Kerala, for 12-14 hours.",
+        "hashtags": [
+            "#PostMortem",
+            "#InquiryReport",
+            "#Kerala"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Patient's Body Found in Toilet for 12-14 Hours",
+                "text": "A patient's body was found in a toilet at the Government Medical College Hospital in Thrissur, Kerala, for 12-14 hours.",
+                "image_search_query": "Makkutty Ravuthar"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Inquiry into Death",
+                "text": "An inquiry into the death of Makkutty Ravuthar, a patient, concluded that his body was found in a toilet for 12-14 hours.",
+                "image_search_query": "Government Medical College Hospital, Thrissur, Kerala India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Post-Mortem Findings",
+                "text": "The post-mortem findings were a key factor in establishing the likely time of death, while the employee's statement corroborated the possibility that Ravuthar was alive on November 20.",
+                "image_search_query": "post-mortem, post-mortem findings, post-mortem surgeon India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+    "published_at": "2026-12-01T07:08:42+00:00"
+}
