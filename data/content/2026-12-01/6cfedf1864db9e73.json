@@ -1,61 +1,64 @@
 {
-    "news_id": "6cfedf1864db9e73",
+  "news_id": "6cfedf1864db9e73",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Greater Chennai Corporation (GCC)",
+    "type": "organization",
+    "image_search_query": "Greater Chennai Corporation (GCC)"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Greater Chennai Corporation (GCC)",
-        "type": "organization",
+    "category": "business",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Greater Chennai",
+    "tags": [
+      "GCC",
+      "Greater Chennai Corporation"
+    ],
+    "classification_reason": "The article is about the GCC council's decision on security deposits for community halls.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "GCC Council Approves Higher Security Deposits for Community Halls",
+    "caption": "The Greater Chennai Corporation (GCC) council approves an increase in security deposits for community halls in seven zones.",
+    "hashtags": [
+      "#GCC",
+      "#GreaterChennaiCorporation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "GCC Council Approves Higher Security Deposits for Community Halls",
+        "text": "The Greater Chennai Corporation (GCC) council approves an increase in security deposits for community halls in seven zones.",
         "image_search_query": "Greater Chennai Corporation (GCC)"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Greater Chennai",
-        "tags": [
-            "GCC",
-            "Greater Chennai Corporation"
-        ],
-        "classification_reason": "The article is about the GCC council's decision on security deposits for community halls.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "GCC Council Approves Higher Security Deposits for Community Halls",
-        "caption": "The Greater Chennai Corporation (GCC) council approves an increase in security deposits for community halls in seven zones.",
-        "hashtags": [
-            "#GCC",
-            "#GreaterChennaiCorporation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "GCC Council Approves Higher Security Deposits for Community Halls",
-                "text": "The Greater Chennai Corporation (GCC) council approves an increase in security deposits for community halls in seven zones.",
-                "image_search_query": "Greater Chennai Corporation (GCC)"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Revised Security Deposits",
-                "text": "The revised security deposits range from ₹2,000 to ₹40,000 for community halls in seven zones.",
-                "image_search_query": "GCC revised security deposits India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Users",
-                "text": "The increase in security deposits may affect users who book halls for events.",
-                "image_search_query": "GCC impact on users India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
-    "published_at": "2026-12-01T07:00:36+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Revised Security Deposits",
+        "text": "The revised security deposits range from ₹2,000 to ₹40,000 for community halls in seven zones.",
+        "image_search_query": "GCC revised security deposits India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Users",
+        "text": "The increase in security deposits may affect users who book halls for events.",
+        "image_search_query": "GCC impact on users India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+  "published_at": "2026-12-01T07:00:36+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-01/6cfedf1864db9e73/video.mp4"
 }

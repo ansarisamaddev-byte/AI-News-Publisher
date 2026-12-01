@@ -1,0 +1,74 @@
+{
+  "news_id": "86599de88fc9d6d7",
+  "title": "Patient's Body Found in Toilet for 12-14 Hours",
+  "main_subject": {
+    "name": "Makkutty Ravuthar",
+    "type": "person",
+    "image_search_query": "Makkutty Ravuthar"
+  },
+  "category": "health",
+  "tags": [
+    "medical",
+    "post-mortem",
+    "inquiry"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+  "published_at": "2026-12-01T07:08:42+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Patient's Body Found in Toilet for 12-14 Hours",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Makkutty Ravuthar"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Inquiry into Death",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Government Medical College Hospital, Thrissur, Kerala India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Post-Mortem Findings",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "post-mortem, post-mortem findings, post-mortem surgeon India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/kerala/patients-body-lay-in-thrissur-mch-toilet-for-12-14-hours-inquiry-report/article71764183.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "healthcare hospital medical doctor"
+      }
+    }
+  ]
+}

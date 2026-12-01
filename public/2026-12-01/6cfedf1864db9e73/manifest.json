@@ -1,0 +1,73 @@
+{
+  "news_id": "6cfedf1864db9e73",
+  "title": "GCC Council Approves Higher Security Deposits for Community Halls",
+  "main_subject": {
+    "name": "Greater Chennai Corporation (GCC)",
+    "type": "organization",
+    "image_search_query": "Greater Chennai Corporation (GCC)"
+  },
+  "category": "business",
+  "tags": [
+    "GCC",
+    "Greater Chennai Corporation"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+  "published_at": "2026-12-01T07:00:36+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "GCC Council Approves Higher Security Deposits for Community Halls",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/p08hzw/article71764208.ece/alternates/LANDSCAPE_1200/4871_1_7_2025_17_48_1_1_20250701_172928.JPG",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Greater Chennai Corporation (GCC)"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Revised Security Deposits",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/p08hzw/article71764208.ece/alternates/LANDSCAPE_1200/4871_1_7_2025_17_48_1_1_20250701_172928.JPG",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "GCC revised security deposits India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Users",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/p08hzw/article71764208.ece/alternates/LANDSCAPE_1200/4871_1_7_2025_17_48_1_1_20250701_172928.JPG",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "GCC impact on users India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/p08hzw/article71764208.ece/alternates/LANDSCAPE_1200/4871_1_7_2025_17_48_1_1_20250701_172928.JPG",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/chennai-corporation-council-approves-higher-security-deposits-for-community-halls/article71762256.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

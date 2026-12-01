@@ -1,0 +1,74 @@
+{
+  "news_id": "bdb20923d74ac586",
+  "title": "Man Booked for Alleged Religious Discrimination Against Cab Driver in Kerala",
+  "main_subject": {
+    "name": "Gilbert",
+    "type": "person",
+    "image_search_query": "Gilbert"
+  },
+  "category": "politics",
+  "tags": [
+    "religious discrimination",
+    "cancellation of service",
+    "Muslim driver"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+  "published_at": "2026-12-01T06:59:01+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Man Booked for Alleged Religious Discrimination Against Cab Driver in",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ihxhxf/article71762445.ece/alternates/LANDSCAPE_1200/Transport-aggreGFJEA4R5B.3.jpg.jpg",
+        "article_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gilbert"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What Happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ihxhxf/article71762445.ece/alternates/LANDSCAPE_1200/Transport-aggreGFJEA4R5B.3.jpg.jpg",
+        "article_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "K.N. Arshad India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why It Matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ihxhxf/article71762445.ece/alternates/LANDSCAPE_1200/Transport-aggreGFJEA4R5B.3.jpg.jpg",
+        "article_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gilbert, K.N. Arshad India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ihxhxf/article71762445.ece/alternates/LANDSCAPE_1200/Transport-aggreGFJEA4R5B.3.jpg.jpg",
+        "article_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

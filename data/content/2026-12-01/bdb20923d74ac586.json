@@ -1,63 +1,66 @@
 {
-    "news_id": "bdb20923d74ac586",
+  "news_id": "bdb20923d74ac586",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Gilbert",
+    "type": "person",
+    "image_search_query": "Gilbert"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Gilbert",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "religious discrimination",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Kerala",
+    "tags": [
+      "religious discrimination",
+      "cancellation of service",
+      "Muslim driver"
+    ],
+    "classification_reason": "The article is about a person named Gilbert who was accused of promoting enmity between different groups on religious grounds.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Man Booked for Alleged Religious Discrimination Against Cab Driver in Kerala",
+    "caption": "A cab driver reported a man who refused to take service due to his refusal to ride with a Muslim driver, leading to a booking for alleged religious discrimination.",
+    "hashtags": [
+      "#ReligiousDiscrimination",
+      "#CancellationOfService",
+      "#MuslimDriver"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Man Booked for Alleged Religious Discrimination Against Cab Driver in",
+        "text": "A cab driver reported a man who refused to take service due to his refusal to ride with a Muslim driver, leading to a booking for alleged religious discrimination.",
         "image_search_query": "Gilbert"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "politics",
-        "subcategory": "religious discrimination",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Kerala",
-        "tags": [
-            "religious discrimination",
-            "cancellation of service",
-            "Muslim driver"
-        ],
-        "classification_reason": "The article is about a person named Gilbert who was accused of promoting enmity between different groups on religious grounds.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Man Booked for Alleged Religious Discrimination Against Cab Driver in Kerala",
-        "caption": "A cab driver reported a man who refused to take service due to his refusal to ride with a Muslim driver, leading to a booking for alleged religious discrimination.",
-        "hashtags": [
-            "#ReligiousDiscrimination",
-            "#CancellationOfService",
-            "#MuslimDriver"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Man Booked for Alleged Religious Discrimination Against Cab Driver in",
-                "text": "A cab driver reported a man who refused to take service due to his refusal to ride with a Muslim driver, leading to a booking for alleged religious discrimination.",
-                "image_search_query": "Gilbert"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "Gilbert, who reportedly runs a services firm at Kaloor, was booked on Monday (November 30, 2026) based on a complaint from the driver, K.N. Arshad.",
-                "image_search_query": "K.N. Arshad India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The incident took place on the Kaloor-Kathrikadavu Road around 10.30 p.m. on Sunday (November 29, 2026). A video emerged of a verbal confrontation between the two, recorded by Mr. Arshad.",
-                "image_search_query": "Gilbert, K.N. Arshad India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
-    "published_at": "2026-12-01T06:59:01+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "Gilbert, who reportedly runs a services firm at Kaloor, was booked on Monday (November 30, 2026) based on a complaint from the driver, K.N. Arshad.",
+        "image_search_query": "K.N. Arshad India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The incident took place on the Kaloor-Kathrikadavu Road around 10.30 p.m. on Sunday (November 29, 2026). A video emerged of a verbal confrontation between the two, recorded by Mr. Arshad.",
+        "image_search_query": "Gilbert, K.N. Arshad India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/kerala/man-booked-for-alleged-religious-discrimination-against-cab-driver-in-keralams-kochi/article71762330.ece",
+  "published_at": "2026-12-01T06:59:01+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-01/bdb20923d74ac586/video.mp4"
 }

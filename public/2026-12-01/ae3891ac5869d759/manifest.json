@@ -1,0 +1,74 @@
+{
+  "news_id": "ae3891ac5869d759",
+  "title": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing Board",
+  "main_subject": {
+    "name": "Hyderabad Metro",
+    "type": "product",
+    "image_search_query": "Hyderabad Metro"
+  },
+  "category": "technology",
+  "tags": [
+    "metro",
+    "transportation",
+    "india"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+  "published_at": "2026-12-01T07:03:40+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ugk6e3/article71764192.ece/alternates/LANDSCAPE_1200/_NGP6160.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Hyderabad Metro"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Expansion Plans Still on Drawing Board",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ugk6e3/article71764192.ece/alternates/LANDSCAPE_1200/_NGP6160.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Hyderabad Metro expansion India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Metro Network Length",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ugk6e3/article71764192.ece/alternates/LANDSCAPE_1200/_NGP6160.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Metro network length India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ugk6e3/article71764192.ece/alternates/LANDSCAPE_1200/_NGP6160.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

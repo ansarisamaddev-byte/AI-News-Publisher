@@ -1,63 +1,66 @@
 {
-    "news_id": "ae3891ac5869d759",
+  "news_id": "ae3891ac5869d759",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Hyderabad Metro",
+    "type": "product",
+    "image_search_query": "Hyderabad Metro"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Hyderabad Metro",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "transportation",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Hyderabad, Telangana",
+    "tags": [
+      "metro",
+      "transportation",
+      "india"
+    ],
+    "classification_reason": "The article is about the Hyderabad Metro project, which is a significant transportation infrastructure project in Hyderabad, Telangana, India.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing Board",
+    "caption": "The Hyderabad Metro project, inaugurated in 2017, has been operational for nine years, but its expansion plans remain uncertain.",
+    "hashtags": [
+      "#HyderabadMetro",
+      "#ExpansionPlans",
+      "#MetroProject"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing",
+        "text": "The Hyderabad Metro project, inaugurated in 2017, has been operational for nine years, but its expansion plans remain uncertain.",
         "image_search_query": "Hyderabad Metro"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "transportation",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Hyderabad, Telangana",
-        "tags": [
-            "metro",
-            "transportation",
-            "india"
-        ],
-        "classification_reason": "The article is about the Hyderabad Metro project, which is a significant transportation infrastructure project in Hyderabad, Telangana, India.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing Board",
-        "caption": "The Hyderabad Metro project, inaugurated in 2017, has been operational for nine years, but its expansion plans remain uncertain.",
-        "hashtags": [
-            "#HyderabadMetro",
-            "#ExpansionPlans",
-            "#MetroProject"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Hyderabad Metro Turns Nine, But Expansion Plans Still on Drawing",
-                "text": "The Hyderabad Metro project, inaugurated in 2017, has been operational for nine years, but its expansion plans remain uncertain.",
-                "image_search_query": "Hyderabad Metro"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Expansion Plans Still on Drawing Board",
-                "text": "The expansion plans for the Hyderabad Metro project remain uncertain.",
-                "image_search_query": "Hyderabad Metro expansion India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Metro Network Length",
-                "text": "Metro network length in other cities has overtaken Hyderabad.",
-                "image_search_query": "Metro network length India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
-    "published_at": "2026-12-01T07:03:40+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Expansion Plans Still on Drawing Board",
+        "text": "The expansion plans for the Hyderabad Metro project remain uncertain.",
+        "image_search_query": "Hyderabad Metro expansion India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Metro Network Length",
+        "text": "Metro network length in other cities has overtaken Hyderabad.",
+        "image_search_query": "Metro network length India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-metro-turns-nine-but-expansion-plans-still-on-the-drawing-board/article71760903.ece",
+  "published_at": "2026-12-01T07:03:40+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-01/ae3891ac5869d759/video.mp4"
 }
