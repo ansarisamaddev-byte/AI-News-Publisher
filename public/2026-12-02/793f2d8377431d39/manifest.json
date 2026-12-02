@@ -1,0 +1,74 @@
+{
+  "news_id": "793f2d8377431d39",
+  "title": "Rainbow Children’s Hospitals Opens Neuromuscular Centre in Chennai",
+  "main_subject": {
+    "name": "Rainbow Children’s Hospitals",
+    "type": "company",
+    "image_search_query": "Rainbow Children’s Hospitals"
+  },
+  "category": "technology",
+  "tags": [
+    "neuromuscular centre",
+    "children's hospitals",
+    "Chennai"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+  "published_at": "2026-12-02T13:55:41+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Rainbow Children’s Hospitals Opens Neuromuscular Centre in Chennai",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/sci-tech/health/fv33f7/article71768672.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2015.07.18.jpeg",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rainbow Children’s Hospitals"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Neuromuscular Centre",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/sci-tech/health/fv33f7/article71768672.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2015.07.18.jpeg",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "neuromuscular centre Chennai India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Services",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/sci-tech/health/fv33f7/article71768672.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2015.07.18.jpeg",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "services Rainbow Children’s Hospitals India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/sci-tech/health/fv33f7/article71768672.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-02%20at%2015.07.18.jpeg",
+        "article_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

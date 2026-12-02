@@ -1,0 +1,76 @@
+{
+  "news_id": "9c24255ea816555a",
+  "title": "Anthropic Partners with AWS to Make Claude Available on Premises",
+  "main_subject": {
+    "name": "Anthropic",
+    "type": "company",
+    "image_search_query": "Anthropic"
+  },
+  "category": "technology",
+  "tags": [
+    "AI",
+    "Anthropic",
+    "Claude",
+    "AWS",
+    "Bedrock"
+  ],
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "published_at": "2026-12-02T14:00:00+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Anthropic Partners with AWS to Make Claude Available on Premises",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Anthropic"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Claude on Premises",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Anthropic Claude on-premises United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Bedrock and Nitro v7",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Anthropic Nitro v7 United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+        "article_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

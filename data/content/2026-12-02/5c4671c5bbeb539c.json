@@ -1,63 +1,66 @@
 {
-    "news_id": "5c4671c5bbeb539c",
+  "news_id": "5c4671c5bbeb539c",
+  "country": "US",
+  "main_subject": {
+    "name": "Amazon",
+    "type": "company",
+    "image_search_query": "Amazon"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Amazon",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "e-commerce",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "Amazon",
+      "e-commerce",
+      "Kindle Scribe"
+    ],
+    "classification_reason": "The article is about an Amazon product update and focuses on the Kindle Scribe device.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Amazon Announces Major Update for Kindle Scribe Devices",
+    "caption": "Amazon introduces a new update for its 11-inch Kindle Scribe devices, including navigation improvements, notetaking enhancements, and annotation tools.",
+    "hashtags": [
+      "#Amazon",
+      "#KindleScribe",
+      "#eCommerce"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Amazon Announces Major Update for Kindle Scribe Devices",
+        "text": "Amazon introduces a new update for its 11-inch Kindle Scribe devices, including navigation improvements, notetaking enhancements, and annotation tools.",
         "image_search_query": "Amazon"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "e-commerce",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "Amazon",
-            "e-commerce",
-            "Kindle Scribe"
-        ],
-        "classification_reason": "The article is about an Amazon product update and focuses on the Kindle Scribe device.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Amazon Announces Major Update for Kindle Scribe Devices",
-        "caption": "Amazon introduces a new update for its 11-inch Kindle Scribe devices, including navigation improvements, notetaking enhancements, and annotation tools.",
-        "hashtags": [
-            "#Amazon",
-            "#KindleScribe",
-            "#eCommerce"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Amazon Announces Major Update for Kindle Scribe Devices",
-                "text": "Amazon introduces a new update for its 11-inch Kindle Scribe devices, including navigation improvements, notetaking enhancements, and annotation tools.",
-                "image_search_query": "Amazon"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Navigation Improvements",
-                "text": "The Scribe's redesigned navigation experience adds a new left-hand sidebar that groups most-used tabs including the home screen, Library, Workspace, Store, Search, and cloud drives making them easier to access.",
-                "image_search_query": "Amazon Kindle Scribe navigation United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Notetaking Enhancements",
-                "text": "The Scribe's notetaking upgrades include improved auto-refine feature for real-time cleaning of handwritten notes and voice dictation in early 2027.",
-                "image_search_query": "Amazon Kindle Scribe notetaking United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Verge",
-    "source_url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
-    "published_at": "2026-12-02T14:00:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Navigation Improvements",
+        "text": "The Scribe's redesigned navigation experience adds a new left-hand sidebar that groups most-used tabs including the home screen, Library, Workspace, Store, Search, and cloud drives making them easier to access.",
+        "image_search_query": "Amazon Kindle Scribe navigation United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Notetaking Enhancements",
+        "text": "The Scribe's notetaking upgrades include improved auto-refine feature for real-time cleaning of handwritten notes and voice dictation in early 2027.",
+        "image_search_query": "Amazon Kindle Scribe notetaking United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+  "published_at": "2026-12-02T14:00:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-02/5c4671c5bbeb539c/video.mp4"
 }

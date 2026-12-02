@@ -1,0 +1,73 @@
+{
+  "news_id": "8ae8f842761a44b1",
+  "title": "Mallikarjun Kharge voices opposition against central government's legislative push",
+  "main_subject": {
+    "name": "Mallikarjun Kharge",
+    "type": "person",
+    "image_search_query": "Mallikarjun Kharge"
+  },
+  "category": "politics",
+  "tags": [
+    "opposition",
+    "Mallikarjun Kharge"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+  "published_at": "2026-12-02T13:56:08+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Mallikarjun Kharge voices opposition against central government's legislative push",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ghkyph/article71768757.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000187B.jpg",
+        "article_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mallikarjun Kharge"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Central government's legislative push",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ghkyph/article71768757.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000187B.jpg",
+        "article_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "central government legislative push India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Opposition to simultaneous polls",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ghkyph/article71768757.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000187B.jpg",
+        "article_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mallikarjun Kharge opposition India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ghkyph/article71768757.ece/alternates/LANDSCAPE_1200/PTI12_02_2026_000187B.jpg",
+        "article_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

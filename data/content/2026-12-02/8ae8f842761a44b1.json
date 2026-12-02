@@ -1,61 +1,64 @@
 {
-    "news_id": "8ae8f842761a44b1",
+  "news_id": "8ae8f842761a44b1",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Mallikarjun Kharge",
+    "type": "person",
+    "image_search_query": "Mallikarjun Kharge"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Mallikarjun Kharge",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "opposition",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "India",
+    "tags": [
+      "opposition",
+      "Mallikarjun Kharge"
+    ],
+    "classification_reason": "Mallikarjun Kharge is the central figure in the article, opposing the central government's legislative push.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Mallikarjun Kharge voices opposition against central government's legislative push",
+    "caption": "Congress President and Leader of the Opposition in Rajya Sabha Mallikarjun Kharge opposes the central government's legislative push, emphasizing the need for Indian democracy to not mirror authoritarian governance models.",
+    "hashtags": [
+      "#opposition",
+      "#MallikarjunKharge"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Mallikarjun Kharge voices opposition against central government's legislative push",
+        "text": "Congress President and Leader of the Opposition in Rajya Sabha Mallikarjun Kharge opposes the central government's legislative push, emphasizing the need for Indian democracy to not mirror authoritarian governance models.",
         "image_search_query": "Mallikarjun Kharge"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "politics",
-        "subcategory": "opposition",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "India",
-        "tags": [
-            "opposition",
-            "Mallikarjun Kharge"
-        ],
-        "classification_reason": "Mallikarjun Kharge is the central figure in the article, opposing the central government's legislative push.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Mallikarjun Kharge voices opposition against central government's legislative push",
-        "caption": "Congress President and Leader of the Opposition in Rajya Sabha Mallikarjun Kharge opposes the central government's legislative push, emphasizing the need for Indian democracy to not mirror authoritarian governance models.",
-        "hashtags": [
-            "#opposition",
-            "#MallikarjunKharge"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Mallikarjun Kharge voices opposition against central government's legislative push",
-                "text": "Congress President and Leader of the Opposition in Rajya Sabha Mallikarjun Kharge opposes the central government's legislative push, emphasizing the need for Indian democracy to not mirror authoritarian governance models.",
-                "image_search_query": "Mallikarjun Kharge"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Central government's legislative push",
-                "text": "The central government is pushing a legislative agenda, which Mallikarjun Kharge opposes.",
-                "image_search_query": "central government legislative push India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Opposition to simultaneous polls",
-                "text": "Mallikarjun Kharge rejects the concept of simultaneous polls, stating that the opposition will never permit Parliament to function like China’s legislature.",
-                "image_search_query": "Mallikarjun Kharge opposition India"
-            }
-        ]
-    },
-    "article_text_available": false,
-    "article_text_note": "Full article unavailable. Generated using RSS information only.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
-    "published_at": "2026-12-02T13:56:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Central government's legislative push",
+        "text": "The central government is pushing a legislative agenda, which Mallikarjun Kharge opposes.",
+        "image_search_query": "central government legislative push India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Opposition to simultaneous polls",
+        "text": "Mallikarjun Kharge rejects the concept of simultaneous polls, stating that the opposition will never permit Parliament to function like China’s legislature.",
+        "image_search_query": "Mallikarjun Kharge opposition India"
+      }
+    ]
+  },
+  "article_text_available": false,
+  "article_text_note": "Full article unavailable. Generated using RSS information only.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/videos/shorts/they-want-to-make-parliament-like-china-says-mallikarjun-kharge/article71769649.ece",
+  "published_at": "2026-12-02T13:56:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-02/8ae8f842761a44b1/video.mp4"
 }

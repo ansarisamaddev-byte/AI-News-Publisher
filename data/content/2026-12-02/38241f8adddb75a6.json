@@ -1,63 +1,66 @@
 {
-    "news_id": "38241f8adddb75a6",
+  "news_id": "38241f8adddb75a6",
+  "country": "UK",
+  "main_subject": {
+    "name": "Kanishka Narayan",
+    "type": "person",
+    "image_search_query": "Kanishka Narayan"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Kanishka Narayan",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "AI",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "AI",
+      "government",
+      "cybersecurity"
+    ],
+    "classification_reason": "The article is about a government minister's advice on having two bank accounts to protect against AI-related disruption.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Kanishka Narayan Advises Two Bank Accounts for Cybersecurity",
+    "caption": "A government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
+    "hashtags": [
+      "#AI",
+      "#cybersecurity",
+      "#bankaccounts"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Kanishka Narayan Advises Two Bank Accounts for Cybersecurity",
+        "text": "A government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
         "image_search_query": "Kanishka Narayan"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "technology",
-        "subcategory": "AI",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "AI",
-            "government",
-            "cybersecurity"
-        ],
-        "classification_reason": "The article is about a government minister's advice on having two bank accounts to protect against AI-related disruption.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Kanishka Narayan Advises Two Bank Accounts for Cybersecurity",
-        "caption": "A government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
-        "hashtags": [
-            "#AI",
-            "#cybersecurity",
-            "#bankaccounts"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Kanishka Narayan Advises Two Bank Accounts for Cybersecurity",
-                "text": "A government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
-                "image_search_query": "Kanishka Narayan"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Government Minister's Advice",
-                "text": "A government minister advises people to consider having two bank accounts as a precaution against AI-related cyber disruptions.",
-                "image_search_query": "government minister advice United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why Two Bank Accounts?",
-                "text": "The government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
-                "image_search_query": "why two bank accounts United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC News",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-02T13:59:59+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Government Minister's Advice",
+        "text": "A government minister advises people to consider having two bank accounts as a precaution against AI-related cyber disruptions.",
+        "image_search_query": "government minister advice United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why Two Bank Accounts?",
+        "text": "The government minister suggests having two bank accounts as a precaution against AI-related cyber disruptions.",
+        "image_search_query": "why two bank accounts United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-02T13:59:59+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-02/38241f8adddb75a6/video.mp4"
 }

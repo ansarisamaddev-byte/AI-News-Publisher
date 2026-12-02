@@ -1,66 +1,69 @@
 {
-    "news_id": "9c24255ea816555a",
+  "news_id": "9c24255ea816555a",
+  "country": "US",
+  "main_subject": {
+    "name": "Anthropic",
+    "type": "company",
+    "image_search_query": "Anthropic"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Anthropic",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "AI",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "AI",
+      "Anthropic",
+      "Claude",
+      "AWS",
+      "Bedrock"
+    ],
+    "classification_reason": "The article is primarily about Anthropic and its partnership with AWS to make Claude available on-premises.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Anthropic Partners with AWS to Make Claude Available on Premises",
+    "caption": "Anthropic and AWS announce the availability of Claude on-premises for the first time.",
+    "hashtags": [
+      "#Anthropic",
+      "#AWS",
+      "#Claude",
+      "#AI"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Anthropic Partners with AWS to Make Claude Available on Premises",
+        "text": "Anthropic and AWS announce the availability of Claude on-premises for the first time.",
         "image_search_query": "Anthropic"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "AI",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "AI",
-            "Anthropic",
-            "Claude",
-            "AWS",
-            "Bedrock"
-        ],
-        "classification_reason": "The article is primarily about Anthropic and its partnership with AWS to make Claude available on-premises.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Anthropic Partners with AWS to Make Claude Available on Premises",
-        "caption": "Anthropic and AWS announce the availability of Claude on-premises for the first time.",
-        "hashtags": [
-            "#Anthropic",
-            "#AWS",
-            "#Claude",
-            "#AI"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Anthropic Partners with AWS to Make Claude Available on Premises",
-                "text": "Anthropic and AWS announce the availability of Claude on-premises for the first time.",
-                "image_search_query": "Anthropic"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Claude on Premises",
-                "text": "Claude is now available on-premises for the first time.",
-                "image_search_query": "Anthropic Claude on-premises United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Bedrock and Nitro v7",
-                "text": "Bedrock and Nitro v7 are used to isolate Claude's workloads.",
-                "image_search_query": "Anthropic Nitro v7 United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "published_at": "2026-12-02T14:00:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Claude on Premises",
+        "text": "Claude is now available on-premises for the first time.",
+        "image_search_query": "Anthropic Claude on-premises United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Bedrock and Nitro v7",
+        "text": "Bedrock and Nitro v7 are used to isolate Claude's workloads.",
+        "image_search_query": "Anthropic Nitro v7 United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "TechCrunch",
+  "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+  "published_at": "2026-12-02T14:00:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-02/9c24255ea816555a/video.mp4"
 }
