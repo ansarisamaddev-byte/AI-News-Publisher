@@ -2,7 +2,7 @@ name: Prepare Qwen Model
 
 on:
   schedule:
-    - cron: "30 0 * * 1,4" # Monday and Thursday, 6 AM IST
+    - cron: "30 0 * * 1,2,3,5,6,4" # Monday and Thursday, 6 AM IST
   workflow_dispatch:
 
 permissions:
