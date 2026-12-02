@@ -1,0 +1,63 @@
+{
+    "news_id": "793f2d8377431d39",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Rainbow Children’s Hospitals",
+        "type": "company",
+        "image_search_query": "Rainbow Children’s Hospitals"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "healthcare",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Chennai",
+        "tags": [
+            "neuromuscular centre",
+            "children's hospitals",
+            "Chennai"
+        ],
+        "classification_reason": "Rainbow Children’s Hospitals is a healthcare company focused on children's neuromuscular disorders in Chennai.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Rainbow Children’s Hospitals Opens Neuromuscular Centre in Chennai",
+        "caption": "Rainbow Children’s Hospitals launches a dedicated paediatric neuromuscular centre in Chennai to provide diagnosis, treatment, and rehabilitation for children with nerve and muscle disorders.",
+        "hashtags": [
+            "#RainbowChildrensHospitals",
+            "#NeuromuscularCentre",
+            "#Chennai"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rainbow Children’s Hospitals Opens Neuromuscular Centre in Chennai",
+                "text": "Rainbow Children’s Hospitals launches a dedicated paediatric neuromuscular centre in Chennai to provide diagnosis, treatment, and rehabilitation for children with nerve and muscle disorders.",
+                "image_search_query": "Rainbow Children’s Hospitals"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Neuromuscular Centre",
+                "text": "The centre offers diagnosis, treatment, and rehabilitation for children with disorders affecting their nerves and muscles.",
+                "image_search_query": "neuromuscular centre Chennai India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Services",
+                "text": "The centre provides antenatal and genetic counselling, family screening, disease-specific treatment, emergency care, and rehabilitation.",
+                "image_search_query": "services Rainbow Children’s Hospitals India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/cities/chennai/rainbow-childrens-hospitals-opens-neuromuscular-centre-in-chennai/article71768605.ece",
+    "published_at": "2026-12-02T13:55:41+00:00"
+}
