@@ -1,63 +1,66 @@
 {
-    "news_id": "c7848590b97523fe",
+  "news_id": "c7848590b97523fe",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Gunmaaster G9",
+    "type": "product",
+    "image_search_query": "Gunmaaster G9"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Gunmaaster G9",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "entertainment",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "India",
+    "tags": [
+      "entertainment",
+      "box office",
+      "film"
+    ],
+    "classification_reason": "The article is about the box office collection of the film 'Gunmaaster G9', which is a product in the entertainment industry.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Gunmaaster G9 Box Office Collection Day 7",
+    "caption": "The box office collection of the film 'Gunmaaster G9' on Day 7.",
+    "hashtags": [
+      "#GunmaasterG9",
+      "#BoxOffice",
+      "#Film"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Gunmaaster G9 Box Office Collection Day 7",
+        "text": "The box office collection of the film 'Gunmaaster G9' on Day 7.",
         "image_search_query": "Gunmaaster G9"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "entertainment",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "India",
-        "tags": [
-            "entertainment",
-            "box office",
-            "film"
-        ],
-        "classification_reason": "The article is about the box office collection of the film 'Gunmaaster G9', which is a product in the entertainment industry.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Gunmaaster G9 Box Office Collection Day 7",
-        "caption": "The box office collection of the film 'Gunmaaster G9' on Day 7.",
-        "hashtags": [
-            "#GunmaasterG9",
-            "#BoxOffice",
-            "#Film"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Gunmaaster G9 Box Office Collection Day 7",
-                "text": "The box office collection of the film 'Gunmaaster G9' on Day 7.",
-                "image_search_query": "Gunmaaster G9"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant context",
-                "text": "The box office collection of the film 'Gunmaaster G9' on Day 6.",
-                "image_search_query": "Gunmaaster G9 box office collection Day 6 India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important details",
-                "text": "The box office collection of the film 'Gunmaaster G9' on Day 6, nears flop.",
-                "image_search_query": "Gunmaaster G9 box office collection Day 6 flop India"
-            }
-        ]
-    },
-    "article_text_available": false,
-    "article_text_note": "Full article unavailable. Generated using RSS information only.",
-    "source": "Google News - Entertainment",
-    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
-    "published_at": "2026-12-03T18:00:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant context",
+        "text": "The box office collection of the film 'Gunmaaster G9' on Day 6.",
+        "image_search_query": "Gunmaaster G9 box office collection Day 6 India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important details",
+        "text": "The box office collection of the film 'Gunmaaster G9' on Day 6, nears flop.",
+        "image_search_query": "Gunmaaster G9 box office collection Day 6 flop India"
+      }
+    ]
+  },
+  "article_text_available": false,
+  "article_text_note": "Full article unavailable. Generated using RSS information only.",
+  "source": "Google News - Entertainment",
+  "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnJIa2FBZjdGeGV5SUloSjdrN3NaaVlBdUlZZEh5M1ZOazhDb2pEYW9BR3ZacjZCaTJwZzdhY2xYQjhsM092bGdoOGw0bXRpSWpfMHJZYWlERVhiTVN5ci0zc1VOODl2S1pBRFhtS092TTdudUlzT2JJeW5udWRWTE9nbk40elk?oc=5",
+  "published_at": "2026-12-03T18:00:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-03/c7848590b97523fe/video.mp4"
 }

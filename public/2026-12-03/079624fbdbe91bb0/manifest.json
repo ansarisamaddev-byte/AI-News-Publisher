@@ -1,0 +1,73 @@
+{
+  "news_id": "079624fbdbe91bb0",
+  "title": "INS Dunagiri Set to Dazzle at Navy Day Event",
+  "main_subject": {
+    "name": "INS Dunagiri",
+    "type": "other",
+    "image_search_query": "INS Dunagiri"
+  },
+  "category": "technology",
+  "tags": [
+    "naval",
+    "warship"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+  "published_at": "2026-12-03T18:10:06+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "INS Dunagiri Set to Dazzle at Navy Day Event",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/69f8ta/article71774539.ece/alternates/LANDSCAPE_1200/0000008FullRehars.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "INS Dunagiri"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Navy Day Operational Demonstration",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/69f8ta/article71774539.ece/alternates/LANDSCAPE_1200/0000008FullRehars.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Navy Day Operational Demonstration India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "INS Dunagiri",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/69f8ta/article71774539.ece/alternates/LANDSCAPE_1200/0000008FullRehars.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "INS Dunagiri stealth guided-missile frigate India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/69f8ta/article71774539.ece/alternates/LANDSCAPE_1200/0000008FullRehars.jpg",
+        "article_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

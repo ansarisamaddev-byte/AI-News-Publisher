@@ -1,63 +1,66 @@
 {
-    "news_id": "c0c92fd5f49c2fa7",
+  "news_id": "c0c92fd5f49c2fa7",
+  "country": "US",
+  "main_subject": {
+    "name": "Scientists",
+    "type": "person",
+    "image_search_query": "Scientists"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Scientists",
-        "type": "person",
+    "category": "science",
+    "subcategory": "biomechanics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "biomechanics",
+      "eggshell",
+      "science"
+    ],
+    "classification_reason": "The article discusses the biomechanics of bird eggshells, which is a scientific topic.",
+    "selected_channels": [
+      "science-news"
+    ]
+  },
+  "content": {
+    "title": "Scientists Break the Code of a Bird Eggshell’s Biomechanics",
+    "caption": "Scientists uncover the intricate design of bird eggshells, revealing how they balance protection and breakability.",
+    "hashtags": [
+      "#biomechanics",
+      "#eggshell",
+      "#science"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Scientists Break the Code of a Bird Eggshell’s Biomechanics",
+        "text": "Scientists uncover the intricate design of bird eggshells, revealing how they balance protection and breakability.",
         "image_search_query": "Scientists"
-    },
-    "classification": {
-        "country": "US",
-        "category": "science",
-        "subcategory": "biomechanics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "biomechanics",
-            "eggshell",
-            "science"
-        ],
-        "classification_reason": "The article discusses the biomechanics of bird eggshells, which is a scientific topic.",
-        "selected_channels": [
-            "science-news"
-        ]
-    },
-    "content": {
-        "title": "Scientists Break the Code of a Bird Eggshell’s Biomechanics",
-        "caption": "Scientists uncover the intricate design of bird eggshells, revealing how they balance protection and breakability.",
-        "hashtags": [
-            "#biomechanics",
-            "#eggshell",
-            "#science"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Scientists Break the Code of a Bird Eggshell’s Biomechanics",
-                "text": "Scientists uncover the intricate design of bird eggshells, revealing how they balance protection and breakability.",
-                "image_search_query": "Scientists"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "The study reveals the strong yet breakable design of bird eggshells, which is crucial for protecting the embryo from predators.",
-                "image_search_query": "bird eggshell biomechanics United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "Princeton University’s research shows that the eggshell’s unique structure allows it to be both protective and breakable, balancing the need for both.",
-                "image_search_query": "Princeton eggshell biomechanics United States"
-            }
-        ]
-    },
-    "article_text_available": false,
-    "article_text_note": "Full article unavailable. Generated using RSS information only.",
-    "source": "Google News - Science",
-    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlBOWhzM0RtSlByUDN1RmFFZkNrWWIwTWhXV2JEa0lZTy11Q2RDLXNWTEM1VVN1alpVdFJaLUt1c0p1aV9TdVBna0hPbUlFS3pJOHlGQnVVSEVFOUNNVFFLU0txMS1UaFJaSkxTSzh5VGpmeUx5dEZSLUhSZmlpc3hDWlRxdWlxSTlXT181YzhwN3NqdW5LY1ZTaXMxUFRQ?oc=5",
-    "published_at": "2026-12-03T18:00:07+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "The study reveals the strong yet breakable design of bird eggshells, which is crucial for protecting the embryo from predators.",
+        "image_search_query": "bird eggshell biomechanics United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "Princeton University’s research shows that the eggshell’s unique structure allows it to be both protective and breakable, balancing the need for both.",
+        "image_search_query": "Princeton eggshell biomechanics United States"
+      }
+    ]
+  },
+  "article_text_available": false,
+  "article_text_note": "Full article unavailable. Generated using RSS information only.",
+  "source": "Google News - Science",
+  "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlBOWhzM0RtSlByUDN1RmFFZkNrWWIwTWhXV2JEa0lZTy11Q2RDLXNWTEM1VVN1alpVdFJaLUt1c0p1aV9TdVBna0hPbUlFS3pJOHlGQnVVSEVFOUNNVFFLU0txMS1UaFJaSkxTSzh5VGpmeUx5dEZSLUhSZmlpc3hDWlRxdWlxSTlXT181YzhwN3NqdW5LY1ZTaXMxUFRQ?oc=5",
+  "published_at": "2026-12-03T18:00:07+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-03/c0c92fd5f49c2fa7/video.mp4"
 }

@@ -1,61 +1,64 @@
 {
-    "news_id": "079624fbdbe91bb0",
+  "news_id": "079624fbdbe91bb0",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "INS Dunagiri",
+    "type": "other",
+    "image_search_query": "INS Dunagiri"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "INS Dunagiri",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "naval",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Visakhapatnam, India",
+    "tags": [
+      "naval",
+      "warship"
+    ],
+    "classification_reason": "The main subject is a warship, which is a key element of the naval event described in the article.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "INS Dunagiri Set to Dazzle at Navy Day Event",
+    "caption": "The stealth guided-missile frigate INS Dunagiri is set to display naval prowess during the Navy Day Operational Demonstration.",
+    "hashtags": [
+      "#INSDunagiri",
+      "#NavalDay"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "INS Dunagiri Set to Dazzle at Navy Day Event",
+        "text": "The stealth guided-missile frigate INS Dunagiri is set to display naval prowess during the Navy Day Operational Demonstration.",
         "image_search_query": "INS Dunagiri"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "naval",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Visakhapatnam, India",
-        "tags": [
-            "naval",
-            "warship"
-        ],
-        "classification_reason": "The main subject is a warship, which is a key element of the naval event described in the article.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "INS Dunagiri Set to Dazzle at Navy Day Event",
-        "caption": "The stealth guided-missile frigate INS Dunagiri is set to display naval prowess during the Navy Day Operational Demonstration.",
-        "hashtags": [
-            "#INSDunagiri",
-            "#NavalDay"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "INS Dunagiri Set to Dazzle at Navy Day Event",
-                "text": "The stealth guided-missile frigate INS Dunagiri is set to display naval prowess during the Navy Day Operational Demonstration.",
-                "image_search_query": "INS Dunagiri"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Navy Day Operational Demonstration",
-                "text": "The Eastern Naval Command (ENC) is organizing an annual Navy Day Operational Demonstration.",
-                "image_search_query": "Navy Day Operational Demonstration India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "INS Dunagiri",
-                "text": "INS Dunagiri is a stealth guided-missile frigate closely monitoring Chinese vessels in the Indian Ocean Region.",
-                "image_search_query": "INS Dunagiri stealth guided-missile frigate India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
-    "published_at": "2026-12-03T18:10:06+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Navy Day Operational Demonstration",
+        "text": "The Eastern Naval Command (ENC) is organizing an annual Navy Day Operational Demonstration.",
+        "image_search_query": "Navy Day Operational Demonstration India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "INS Dunagiri",
+        "text": "INS Dunagiri is a stealth guided-missile frigate closely monitoring Chinese vessels in the Indian Ocean Region.",
+        "image_search_query": "INS Dunagiri stealth guided-missile frigate India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/cities/Visakhapatnam/warships-jets-set-to-dazzle-at-navy-day-event-in-visakhapatnam/article71774212.ece",
+  "published_at": "2026-12-03T18:10:06+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-03/079624fbdbe91bb0/video.mp4"
 }

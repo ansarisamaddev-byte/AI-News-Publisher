@@ -1,0 +1,74 @@
+{
+  "news_id": "aa7031ab65596780",
+  "title": "Is Big Tech Undermining Democracy?",
+  "main_subject": {
+    "name": "Big Tech",
+    "type": "company",
+    "image_search_query": "Big Tech"
+  },
+  "category": "technology",
+  "tags": [
+    "platform accountability",
+    "censorship",
+    "democracy"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+  "published_at": "2026-12-03T18:09:00+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Is Big Tech Undermining Democracy?",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/5ajhru/article70410358.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UR97D6AI7_R1588691878_0_53476b2f-253e-4d15-8d88-8df751e07dcd.jpg",
+        "article_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Big Tech"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Brazil's President Lula da Silva",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/5ajhru/article70410358.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UR97D6AI7_R1588691878_0_53476b2f-253e-4d15-8d88-8df751e07dcd.jpg",
+        "article_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Brazil's President Lula da Silva India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Social Media Takedowns in India",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/5ajhru/article70410358.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UR97D6AI7_R1588691878_0_53476b2f-253e-4d15-8d88-8df751e07dcd.jpg",
+        "article_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Social media takedowns in India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/5ajhru/article70410358.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UR97D6AI7_R1588691878_0_53476b2f-253e-4d15-8d88-8df751e07dcd.jpg",
+        "article_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "news_id": "cc0944c8b5f31623",
+  "title": "Male Candidate Elected Sarpanch in Rajasthan",
+  "main_subject": {
+    "name": "Ramphal Meena",
+    "type": "person",
+    "image_search_query": "Ramphal Meena"
+  },
+  "category": "politics",
+  "tags": [
+    "elections",
+    "gender discrimination",
+    "sarpanch"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+  "published_at": "2026-12-03T18:03:22+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Male Candidate Elected Sarpanch in Rajasthan",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/hkdsew/article71774530.ece/alternates/LANDSCAPE_1200/PTI11_05_2026_000214A.jpg",
+        "article_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ramphal Meena"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Election Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/hkdsew/article71774530.ece/alternates/LANDSCAPE_1200/PTI11_05_2026_000214A.jpg",
+        "article_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "elections in Rajasthan India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Election Results",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/hkdsew/article71774530.ece/alternates/LANDSCAPE_1200/PTI11_05_2026_000214A.jpg",
+        "article_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ramphal Meena election results India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/hkdsew/article71774530.ece/alternates/LANDSCAPE_1200/PTI11_05_2026_000214A.jpg",
+        "article_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}
