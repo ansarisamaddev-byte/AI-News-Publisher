@@ -1,0 +1,63 @@
+{
+    "news_id": "cc0944c8b5f31623",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Ramphal Meena",
+        "type": "person",
+        "image_search_query": "Ramphal Meena"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "politics",
+        "subcategory": "elections",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "Rajasthan, India",
+        "tags": [
+            "elections",
+            "gender discrimination",
+            "sarpanch"
+        ],
+        "classification_reason": "The article discusses a political election and the election of a male candidate as sarpanch, which is a significant event in Indian politics.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Male Candidate Elected Sarpanch in Rajasthan",
+        "caption": "A male candidate was elected as sarpanch from a reserved seat for women in Rajasthan's Karauli district.",
+        "hashtags": [
+            "#Rajasthan",
+            "#sarpanch",
+            "#gender_discrimination"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Male Candidate Elected Sarpanch in Rajasthan",
+                "text": "A male candidate was elected as sarpanch from a reserved seat for women in Rajasthan's Karauli district.",
+                "image_search_query": "Ramphal Meena"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Election Details",
+                "text": "The election was held in the recently concluded panchayat polls in Rajasthan's Karauli district.",
+                "image_search_query": "elections in Rajasthan India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Election Results",
+                "text": "Ramphal Meena won the election by a margin of 196 votes.",
+                "image_search_query": "Ramphal Meena election results India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/rajasthan/male-candidate-elected-sarpanch-from-seat-reserved-for-women-in-rajasthans-karauli/article71773542.ece",
+    "published_at": "2026-12-03T18:03:22+00:00"
+}

@@ -1,0 +1,63 @@
+{
+    "news_id": "aa7031ab65596780",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Big Tech",
+        "type": "company",
+        "image_search_query": "Big Tech"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "platform accountability and censorship",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "India",
+        "tags": [
+            "platform accountability",
+            "censorship",
+            "democracy"
+        ],
+        "classification_reason": "The article discusses the impact of Big Tech on democracy and platform accountability in India.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Is Big Tech Undermining Democracy?",
+        "caption": "The article explores the impact of Big Tech on democracy and platform accountability in India.",
+        "hashtags": [
+            "#BigTech",
+            "#Democracy",
+            "#PlatformAccountability"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Is Big Tech Undermining Democracy?",
+                "text": "The article explores the impact of Big Tech on democracy and platform accountability in India.",
+                "image_search_query": "Big Tech"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Brazil's President Lula da Silva",
+                "text": "Brazil's President Lula da Silva accuses Meta of boosting his political rival.",
+                "image_search_query": "Brazil's President Lula da Silva India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Social Media Takedowns in India",
+                "text": "Social media takedowns in India cross 50 lakh in six months.",
+                "image_search_query": "Social media takedowns in India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/podcast/is-big-tech-undermining-democracy-in-focus-parley/article71773131.ece",
+    "published_at": "2026-12-03T18:09:00+00:00"
+}
