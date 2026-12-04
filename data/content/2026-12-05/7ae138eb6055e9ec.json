@@ -1,0 +1,64 @@
+{
+    "news_id": "7ae138eb6055e9ec",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Pankaj Nain",
+        "type": "person",
+        "image_search_query": "Pankaj Nain"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "politics",
+        "subcategory": "police and prosecution",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Panchkula, Haryana",
+        "tags": [
+            "police",
+            "prosecution",
+            "justice",
+            "co-ordination"
+        ],
+        "classification_reason": "The article is about Pankaj Nain, the Panchkula Police Commissioner, and his views on police-prosecution coordination and justice for the poor.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Panchkula Police Commissioner Pankaj Nain Discusses Police-Prosecution Coordination",
+        "caption": "Panchkula Police Commissioner Pankaj Nain addresses a Police-Prosecution Interaction programme.",
+        "hashtags": [
+            "#PanchkulaPolice",
+            "#PoliceProsecution",
+            "#JusticeForPoor"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Panchkula Police Commissioner Pankaj Nain Discusses Police-Prosecution Coordination",
+                "text": "Panchkula Police Commissioner Pankaj Nain addresses a Police-Prosecution Interaction programme.",
+                "image_search_query": "Pankaj Nain"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Police-Prosecution Interaction Programme",
+                "text": "A Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.",
+                "image_search_query": "District Directorate of Prosecution India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Co-ordination and Justice for the Poor",
+                "text": "Pankaj Nain emphasises the importance of close coordination between police and prosecution to ensure justice for the poor.",
+                "image_search_query": "co-ordination between police and prosecution India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+    "published_at": "2026-12-04T22:38:02+00:00"
+}

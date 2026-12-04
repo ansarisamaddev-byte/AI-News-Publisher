@@ -1,0 +1,63 @@
+{
+    "news_id": "81bcea66e87d77ed",
+    "country": "BRAZIL",
+    "main_subject": {
+        "name": "Lula",
+        "type": "person",
+        "image_search_query": "Lula"
+    },
+    "classification": {
+        "country": "BRAZIL",
+        "category": "politics",
+        "subcategory": "presidential elections",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Brazil",
+        "tags": [
+            "Brazilian politics",
+            "presidential election",
+            "Lula"
+        ],
+        "classification_reason": "Lula is the central figure in the political story.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Brazil's Lula Says He's 'Very Happy' With Trump, Netanyahu Electoral Defeats",
+        "caption": "Brazilian leftist Lula expresses satisfaction with Trump and Netanyahu's electoral defeats.",
+        "hashtags": [
+            "#Lula",
+            "#BrazilianPolitics",
+            "#ElectoralDefeats"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Brazil's Lula Says He's 'Very Happy' With Trump, Netanyahu Electoral",
+                "text": "Brazilian leftist Lula expresses satisfaction with Trump and Netanyahu's electoral defeats.",
+                "image_search_query": "Lula"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Electoral Defeats",
+                "text": "Brazil's leftist Lula defeated Flavio Bolsonaro to win a fourth non-consecutive term.",
+                "image_search_query": "Brazilian leftist Lula Brazil"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Lula's Satisfaction",
+                "text": "Lula expresses 'very happy' sentiment towards Trump and Netanyahu's electoral defeats.",
+                "image_search_query": "Lula, Trump, Netanyahu Brazil"
+            }
+        ]
+    },
+    "article_text_available": false,
+    "article_text_note": "Full article unavailable. Generated using RSS information only.",
+    "source": "NDTV",
+    "source_url": "https://www.ndtv.com/world-news/brazils-lula-says-hes-very-happy-with-trump-netanyahu-electoral-defeats-12419874#publisher=newsstand",
+    "published_at": "2026-12-04T22:34:03+00:00"
+}

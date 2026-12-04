@@ -1,0 +1,63 @@
+{
+    "news_id": "60805c709d966d84",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Jammu and Kashmir",
+        "type": "place",
+        "image_search_query": "Jammu and Kashmir"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "weather",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Jammu and Kashmir",
+        "tags": [
+            "weather",
+            "rainfall",
+            "snowfall"
+        ],
+        "classification_reason": "The article is about weather events in Jammu and Kashmir, which is a place.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Jammu and Kashmir experiences fresh snowfall, ending prolonged dry spell",
+        "caption": "A fresh spell of snowfall in upper reaches of Kashmir on Friday triggered an alert from the Jammu and Kashmir administration.",
+        "hashtags": [
+            "#WeatherUpdate",
+            "#JammuAndKashmir",
+            "#Snowfall"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Jammu and Kashmir experiences fresh snowfall, ending prolonged dry spell",
+                "text": "A fresh spell of snowfall in upper reaches of Kashmir on Friday triggered an alert from the Jammu and Kashmir administration.",
+                "image_search_query": "Jammu and Kashmir"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Inclement weather conditions",
+                "text": "The long anticipated wet spell hit Kashmir, which was enveloped by a veil of smog in the past weeks, in the morning.",
+                "image_search_query": "Jammu and Kashmir inclement weather India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact of snowfall",
+                "text": "Most plains in the Kashmir valley recorded rainfall, while the upper reaches, including tourist destinations of Gulmarg, Tosa Maidan and Sonamarg, recorded a moderate spell of snowfall.",
+                "image_search_query": "Jammu and Kashmir snowfall impact India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+    "published_at": "2026-12-04T22:42:45+00:00"
+}
