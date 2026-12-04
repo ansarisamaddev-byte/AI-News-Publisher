@@ -1,0 +1,74 @@
+{
+  "news_id": "60805c709d966d84",
+  "title": "Jammu and Kashmir experiences fresh snowfall, ending prolonged dry spell",
+  "main_subject": {
+    "name": "Jammu and Kashmir",
+    "type": "place",
+    "image_search_query": "Jammu and Kashmir"
+  },
+  "category": "business",
+  "tags": [
+    "weather",
+    "rainfall",
+    "snowfall"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+  "published_at": "2026-12-04T22:42:45+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Jammu and Kashmir experiences fresh snowfall, ending prolonged dry spell",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ifa7t9/article71778961.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000201B.jpg",
+        "article_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jammu and Kashmir"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Inclement weather conditions",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ifa7t9/article71778961.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000201B.jpg",
+        "article_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jammu and Kashmir inclement weather India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact of snowfall",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ifa7t9/article71778961.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000201B.jpg",
+        "article_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jammu and Kashmir snowfall impact India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://th-i.thgim.com/public/incoming/ifa7t9/article71778961.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000201B.jpg",
+        "article_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

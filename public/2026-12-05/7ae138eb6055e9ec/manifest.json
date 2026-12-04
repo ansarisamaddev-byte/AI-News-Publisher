@@ -1,0 +1,75 @@
+{
+  "news_id": "7ae138eb6055e9ec",
+  "title": "Panchkula Police Commissioner Pankaj Nain Discusses Police-Prosecution Coordination",
+  "main_subject": {
+    "name": "Pankaj Nain",
+    "type": "person",
+    "image_search_query": "Pankaj Nain"
+  },
+  "category": "politics",
+  "tags": [
+    "police",
+    "prosecution",
+    "justice",
+    "co-ordination"
+  ],
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+  "published_at": "2026-12-04T22:38:02+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Panchkula Police Commissioner Pankaj Nain Discusses Police-Prosecution Coordination",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Pankaj Nain"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Police-Prosecution Interaction Programme",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "District Directorate of Prosecution India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Co-ordination and Justice for the Poor",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "co-ordination between police and prosecution India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://www.thehindu.com/theme/images/og-image.png",
+        "article_url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

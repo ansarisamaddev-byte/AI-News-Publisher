@@ -1,0 +1,74 @@
+{
+  "news_id": "d05de08e05575d21",
+  "title": "Jensen Huang Testifies Before Senate Banking Committee",
+  "main_subject": {
+    "name": "Jensen Huang",
+    "type": "person",
+    "image_search_query": "Jensen Huang"
+  },
+  "category": "technology",
+  "tags": [
+    "Nvidia",
+    "CEO",
+    "Jensen Huang"
+  ],
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/huang-scandal-shows-growing-rift-between-trump-and-republicans-12419752#publisher=newsstand",
+  "published_at": "2026-12-04T22:50:59+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Jensen Huang Testifies Before Senate Banking Committee",
+      "image": {
+        "provider": "generated",
+        "query": "Jensen Huang",
+        "fallback_query": "modern technology computer digital",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Testimony Context",
+      "image": {
+        "provider": "generated",
+        "query": "Jensen Huang testifies financial regulations United States",
+        "fallback_query": "modern technology computer digital",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Testimony Details",
+      "image": {
+        "provider": "generated",
+        "query": "Jensen Huang testifies technology United States",
+        "fallback_query": "modern technology computer digital",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "generated",
+        "query": "modern technology computer digital",
+        "fallback_query": "modern technology computer digital",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    }
+  ]
+}

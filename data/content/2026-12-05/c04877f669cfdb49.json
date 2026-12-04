@@ -1,64 +1,67 @@
 {
-    "news_id": "c04877f669cfdb49",
+  "news_id": "c04877f669cfdb49",
+  "country": "US",
+  "main_subject": {
+    "name": "California",
+    "type": "place",
+    "image_search_query": "California"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "California",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "regulatory",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "California",
+    "tags": [
+      "regulatory",
+      "customer service",
+      "AI",
+      "human interaction"
+    ],
+    "classification_reason": "The article discusses a new law in California regarding customer service, which falls under regulatory and technological aspects.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "caption": "California residents will have the right to speak to a real, live, actual, embodied, human customer service agent starting in 2027.",
+    "hashtags": [
+      "#CaliforniaChatbotLaw",
+      "#CustomerServiceRegulation",
+      "#AIvsHumanInteraction"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "California to chatbot-weary customers: Starting in 2027, you can demand",
+        "text": "California residents will have the right to speak to a real, live, actual, embodied, human customer service agent starting in 2027.",
         "image_search_query": "California"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "regulatory",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "California",
-        "tags": [
-            "regulatory",
-            "customer service",
-            "AI",
-            "human interaction"
-        ],
-        "classification_reason": "The article discusses a new law in California regarding customer service, which falls under regulatory and technological aspects.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-        "caption": "California residents will have the right to speak to a real, live, actual, embodied, human customer service agent starting in 2027.",
-        "hashtags": [
-            "#CaliforniaChatbotLaw",
-            "#CustomerServiceRegulation",
-            "#AIvsHumanInteraction"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "California to chatbot-weary customers: Starting in 2027, you can demand",
-                "text": "California residents will have the right to speak to a real, live, actual, embodied, human customer service agent starting in 2027.",
-                "image_search_query": "California"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Regulatory and Technological Aspects",
-                "text": "The new law in California aims to regulate customer service platforms and ensure human interaction.",
-                "image_search_query": "California law regulating customer service United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Details",
-                "text": "The law applies to large companies with annual revenue of at least $500 million, and residents can demand a human agent within 15 minutes or schedule a call within one business day.",
-                "image_search_query": "California law details United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "Ars Technica",
-    "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-    "published_at": "2026-12-04T22:52:03+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Regulatory and Technological Aspects",
+        "text": "The new law in California aims to regulate customer service platforms and ensure human interaction.",
+        "image_search_query": "California law regulating customer service United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Details",
+        "text": "The law applies to large companies with annual revenue of at least $500 million, and residents can demand a human agent within 15 minutes or schedule a call within one business day.",
+        "image_search_query": "California law details United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "Ars Technica",
+  "source_url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+  "published_at": "2026-12-04T22:52:03+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/c04877f669cfdb49/video.mp4"
 }

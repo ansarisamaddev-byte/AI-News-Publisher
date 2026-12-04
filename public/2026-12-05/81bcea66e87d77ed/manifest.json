@@ -1,0 +1,74 @@
+{
+  "news_id": "81bcea66e87d77ed",
+  "title": "Brazil's Lula Says He's 'Very Happy' With Trump, Netanyahu Electoral Defeats",
+  "main_subject": {
+    "name": "Lula",
+    "type": "person",
+    "image_search_query": "Lula"
+  },
+  "category": "politics",
+  "tags": [
+    "Brazilian politics",
+    "presidential election",
+    "Lula"
+  ],
+  "source": "NDTV",
+  "source_url": "https://www.ndtv.com/world-news/brazils-lula-says-hes-very-happy-with-trump-netanyahu-electoral-defeats-12419874#publisher=newsstand",
+  "published_at": "2026-12-04T22:34:03+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Brazil's Lula Says He's 'Very Happy' With Trump, Netanyahu Electoral",
+      "image": {
+        "provider": "generated",
+        "query": "Lula",
+        "fallback_query": "parliament government building",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Electoral Defeats",
+      "image": {
+        "provider": "generated",
+        "query": "Brazilian leftist Lula Brazil",
+        "fallback_query": "parliament government building",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Lula's Satisfaction",
+      "image": {
+        "provider": "generated",
+        "query": "Lula, Trump, Netanyahu Brazil",
+        "fallback_query": "parliament government building",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "generated",
+        "query": "parliament government building",
+        "fallback_query": "parliament government building",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    }
+  ]
+}
