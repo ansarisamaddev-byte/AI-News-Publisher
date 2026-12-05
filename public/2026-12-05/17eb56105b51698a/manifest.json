@@ -1,0 +1,74 @@
+{
+  "news_id": "17eb56105b51698a",
+  "title": "TSMC Breaks Ground on Fifth Arizona Chipmaking Plant",
+  "main_subject": {
+    "name": "TSMC",
+    "type": "company",
+    "image_search_query": "TSMC"
+  },
+  "category": "technology",
+  "tags": [
+    "chip manufacturing",
+    "TSMC",
+    "Arizona"
+  ],
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+  "published_at": "2026-12-04T22:57:28+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "TSMC Breaks Ground on Fifth Arizona Chipmaking Plant",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+        "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "TSMC"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What Happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+        "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "TSMC Arizona chipmaking plant United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why It Matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+        "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "TSMC 3nm process United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0%2C11.170364418641%2C100%2C77.659271162718&w=1200",
+        "article_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

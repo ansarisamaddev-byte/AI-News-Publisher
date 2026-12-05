@@ -1,0 +1,74 @@
+{
+  "news_id": "c3198fdfaf60d4cb",
+  "title": "UPPSC Exam Cancellation Sparks Protests in Prayagraj",
+  "main_subject": {
+    "name": "UPPSC",
+    "type": "organization",
+    "image_search_query": "UPPSC"
+  },
+  "category": "education",
+  "tags": [
+    "UPPSC",
+    "government exams",
+    "education"
+  ],
+  "source": "Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/lucknow/we-are-mentally-tired-cancellation-of-exams-fuels-anxiety-in-ups-coaching-hub-prayagraj-10992300/",
+  "published_at": "2026-12-04T23:09:04+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "UPPSC Exam Cancellation Sparks Protests in Prayagraj",
+      "image": {
+        "provider": "generated",
+        "query": "UPPSC",
+        "fallback_query": "university education classroom",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Reason for Cancellation",
+      "image": {
+        "provider": "generated",
+        "query": "UPPSC government callousness India",
+        "fallback_query": "university education classroom",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Students",
+      "image": {
+        "provider": "generated",
+        "query": "UPPSC exam uncertainty India",
+        "fallback_query": "university education classroom",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "generated",
+        "query": "university education classroom",
+        "fallback_query": "university education classroom",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    }
+  ]
+}

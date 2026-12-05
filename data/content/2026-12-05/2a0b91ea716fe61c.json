@@ -1,62 +1,65 @@
 {
-    "news_id": "2a0b91ea716fe61c",
+  "news_id": "2a0b91ea716fe61c",
+  "country": "PAKISTAN",
+  "main_subject": {
+    "name": "Barrick Mining Company",
+    "type": "company",
+    "image_search_query": "Barrick Mining Company"
+  },
+  "classification": {
     "country": "PAKISTAN",
-    "main_subject": {
-        "name": "Barrick Mining Company",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "mining",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Balochistan, Pakistan",
+    "tags": [
+      "militants",
+      "hostages",
+      "Barrick Mining Company"
+    ],
+    "classification_reason": "The article is about a mining project operated by Barrick Mining Company in Pakistan, which resulted in hostages and fatalities.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Barrick Mining Company Operates Gold Mine in Pakistan",
+    "caption": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants, resulting in fatalities.",
+    "hashtags": [
+      "#BarrickMining",
+      "#GoldMineAttack"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Barrick Mining Company Operates Gold Mine in Pakistan",
+        "text": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants, resulting in fatalities.",
         "image_search_query": "Barrick Mining Company"
-    },
-    "classification": {
-        "country": "PAKISTAN",
-        "category": "technology",
-        "subcategory": "mining",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Balochistan, Pakistan",
-        "tags": [
-            "militants",
-            "hostages",
-            "Barrick Mining Company"
-        ],
-        "classification_reason": "The article is about a mining project operated by Barrick Mining Company in Pakistan, which resulted in hostages and fatalities.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Barrick Mining Company Operates Gold Mine in Pakistan",
-        "caption": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants, resulting in fatalities.",
-        "hashtags": [
-            "#BarrickMining",
-            "#GoldMineAttack"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Barrick Mining Company Operates Gold Mine in Pakistan",
-                "text": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants, resulting in fatalities.",
-                "image_search_query": "Barrick Mining Company"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Reko Diq Mining Project",
-                "text": "The Reko Diq mining project is operated by Barrick Mining Company in Pakistan.",
-                "image_search_query": "Reko Diq mining project Pakistan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Attack on Reko Diq Mining Project",
-                "text": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants.",
-                "image_search_query": "Reko Diq mining project attack Pakistan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Hindu",
-    "source_url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
-    "published_at": "2026-12-04T22:26:01+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Reko Diq Mining Project",
+        "text": "The Reko Diq mining project is operated by Barrick Mining Company in Pakistan.",
+        "image_search_query": "Reko Diq mining project Pakistan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Attack on Reko Diq Mining Project",
+        "text": "A gold mine operated by Barrick Mining Company in Pakistan was attacked by militants.",
+        "image_search_query": "Reko Diq mining project attack Pakistan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Hindu",
+  "source_url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece",
+  "published_at": "2026-12-04T22:26:01+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/2a0b91ea716fe61c/video.mp4"
 }

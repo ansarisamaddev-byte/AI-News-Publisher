@@ -1,63 +1,66 @@
 {
-    "news_id": "ee843bdf93a5e4a7",
+  "news_id": "ee843bdf93a5e4a7",
+  "country": "US",
+  "main_subject": {
+    "name": "Drugs",
+    "type": "product",
+    "image_search_query": "Drugs"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Drugs",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "drug use",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "",
+    "tags": [
+      "drugs",
+      "psychedelics",
+      "Turbo Hitler Syndrome"
+    ],
+    "classification_reason": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Drugs Aren’t Good for Everyone",
+    "caption": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
+    "hashtags": [
+      "#drugs",
+      "#psychedelics",
+      "#Turbo Hitler Syndrome"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Drugs Aren’t Good for Everyone",
+        "text": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
         "image_search_query": "Drugs"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "drug use",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "",
-        "tags": [
-            "drugs",
-            "psychedelics",
-            "Turbo Hitler Syndrome"
-        ],
-        "classification_reason": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Drugs Aren’t Good for Everyone",
-        "caption": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
-        "hashtags": [
-            "#drugs",
-            "#psychedelics",
-            "#Turbo Hitler Syndrome"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Drugs Aren’t Good for Everyone",
-                "text": "The article discusses the risks and consequences of using certain drugs, focusing on the concept of Turbo Hitler Syndrome.",
-                "image_search_query": "Drugs"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Turbo Hitler Syndrome",
-                "text": "The article discusses the concept of Turbo Hitler Syndrome, which is a specific type of personality disorder that can develop after taking hallucinogens.",
-                "image_search_query": "Turbo Hitler Syndrome United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Risk Factors",
-                "text": "The article lists several risk factors for developing Turbo Hitler Syndrome, including being bigoted, wealthy and/or powerful, and having a tendency toward grandiosity and/or narcissism.",
-                "image_search_query": "risk factors for Turbo Hitler Syndrome United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "The Verge",
-    "source_url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-    "published_at": "2026-12-04T22:57:14+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Turbo Hitler Syndrome",
+        "text": "The article discusses the concept of Turbo Hitler Syndrome, which is a specific type of personality disorder that can develop after taking hallucinogens.",
+        "image_search_query": "Turbo Hitler Syndrome United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Risk Factors",
+        "text": "The article lists several risk factors for developing Turbo Hitler Syndrome, including being bigoted, wealthy and/or powerful, and having a tendency toward grandiosity and/or narcissism.",
+        "image_search_query": "risk factors for Turbo Hitler Syndrome United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+  "published_at": "2026-12-04T22:57:14+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/ee843bdf93a5e4a7/video.mp4"
 }

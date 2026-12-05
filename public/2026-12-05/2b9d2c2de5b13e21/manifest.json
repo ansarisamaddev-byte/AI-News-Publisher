@@ -1,0 +1,72 @@
+{
+  "news_id": "2b9d2c2de5b13e21",
+  "title": "Indian National Captured by Russian Army in Ukraine",
+  "main_subject": {
+    "name": "Gurpreet Singh Randhawa",
+    "type": "person",
+    "image_search_query": "Gurpreet Singh Randhawa"
+  },
+  "category": "business",
+  "tags": [
+    "Indian nationals, Ukraine, Russia, war, prisoner of war"
+  ],
+  "source": "Indian Express",
+  "source_url": "https://indianexpress.com/article/cities/ahmedabad/corpses-every-few-metres-slept-among-bodies-for-4-days-indian-pow-in-ukraine-10992299/",
+  "published_at": "2026-12-04T23:07:13+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Indian National Captured by Russian Army in Ukraine",
+      "image": {
+        "provider": "generated",
+        "query": "Gurpreet Singh Randhawa",
+        "fallback_query": "business finance corporate office",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What happened?",
+      "image": {
+        "provider": "generated",
+        "query": "Ukrainian transit camp India",
+        "fallback_query": "business finance corporate office",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why does it matter?",
+      "image": {
+        "provider": "generated",
+        "query": "risks and dangers India",
+        "fallback_query": "business finance corporate office",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "generated",
+        "query": "business finance corporate office",
+        "fallback_query": "business finance corporate office",
+        "fallback_used": true,
+        "error": "Article image and Unsplash image not found",
+        "fallback_graphic": true
+      }
+    }
+  ]
+}
