@@ -1,0 +1,62 @@
+{
+    "news_id": "905effc3bc8c7499",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Greta Otteson",
+        "type": "person",
+        "image_search_query": "Greta Otteson"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "food safety",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "methanol poisoning",
+            "lemon liqueur",
+            "Vietnam"
+        ],
+        "classification_reason": "The article is primarily about Greta Otteson's tragic death from methanol poisoning and the investigation into the incident.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Greta Otteson's Tragic Death from Methanol Poisoning",
+        "caption": "A summary of the article's main news.",
+        "hashtags": [
+            "#methanolpoisoning",
+            "#GretaOtteson"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Greta Otteson's Tragic Death from Methanol Poisoning",
+                "text": "A summary of the article's main news.",
+                "image_search_query": "Greta Otteson"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Incident",
+                "text": "In December 2024, Greta and her fiancé Arno Els, who was from South Africa, drank a lemon liqueur made at a restaurant in Hoi An, Vietnam, containing methanol.",
+                "image_search_query": "lemon liqueur methanol poisoning India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Investigation",
+                "text": "Police initially claimed that the restaurant owner knew the restaurant was making limoncello from a cheaper type of alcohol instead of drinkable alcohol, but later revealed that the owner had no idea this was happening.",
+                "image_search_query": "restaurant owner methanol poisoning India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T06:02:51+00:00"
+}
