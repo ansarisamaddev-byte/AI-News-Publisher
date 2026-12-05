@@ -4,7 +4,7 @@ name: News Fetcher
 on:
   schedule:
     # Daily at 10:00 PM IST
-    - cron: "30 16 * * *"
+    - cron: "0 */6 * * *"
 
   workflow_dispatch:
 
