@@ -1,0 +1,62 @@
+{
+    "news_id": "b957c5cd42e58a3e",
+    "country": "US",
+    "main_subject": {
+        "name": "Nidal Hasan",
+        "type": "person",
+        "image_search_query": "Nidal Hasan"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "executions",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Texas",
+        "tags": [
+            "executions",
+            "military",
+            "Fort Hood"
+        ],
+        "classification_reason": "The article is primarily about the execution of Nidal Hasan, a former army psychiatrist who was the first person to be executed by the US military since 1961.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "US Military Executes Nidal Hasan by Firing Squad",
+        "caption": "The US military has executed Nidal Hasan, a former army psychiatrist who was the first person to be executed by the US military since 1961.",
+        "hashtags": [
+            "#USMilitaryExecution",
+            "#NidalHasan"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US Military Executes Nidal Hasan by Firing Squad",
+                "text": "The US military has executed Nidal Hasan, a former army psychiatrist who was the first person to be executed by the US military since 1961.",
+                "image_search_query": "Nidal Hasan"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Execution Details",
+                "text": "The execution was carried out by a firing squad consisting of 14 Soldiers, including one female. The execution took place at Fort Hood in Texas.",
+                "image_search_query": "US military, Nidal Hasan, Fort Hood, execution details United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Legal Battle",
+                "text": "The execution had been the subject of a years-long legal battle, which nearly reached the Supreme Court this week. The Trump administration initially planned to livestream the execution but later cancelled it.",
+                "image_search_query": "US military, Nidal Hasan, legal battle, Supreme Court United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T19:36:26+00:00"
+}

@@ -1,0 +1,64 @@
+{
+    "news_id": "d361e8fadad22647",
+    "country": "US",
+    "main_subject": {
+        "name": "Courtney Goffney",
+        "type": "person",
+        "image_search_query": "Courtney Goffney"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "AI and technology",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "US",
+        "tags": [
+            "AI",
+            "technology",
+            "actor",
+            "viral"
+        ],
+        "classification_reason": "The article is about an AI chatbot modeled after a real person, which is a significant technological development.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Courtney Goffney: The Face Behind the Viral AI Chatbot",
+        "caption": "An AI chatbot modeled after a real person has gone viral, with some clips of its interactions being viewed more than 70 million times.",
+        "hashtags": [
+            "#AI",
+            "#technology",
+            "#viral"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Courtney Goffney: The Face Behind the Viral AI Chatbot",
+                "text": "An AI chatbot modeled after a real person has gone viral, with some clips of its interactions being viewed more than 70 million times.",
+                "image_search_query": "Courtney Goffney"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The AI Chatbot",
+                "text": "A US-based tech firm worked with actor Courtney Goffney to make the AI avatar.",
+                "image_search_query": "US-based tech firm United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Reaction",
+                "text": "The chatbot's interactions have been viewed more than 70 million times.",
+                "image_search_query": "70 million views United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T06:56:25+00:00"
+}

@@ -1,0 +1,62 @@
+{
+    "news_id": "1a983070dd1092b7",
+    "country": "US",
+    "main_subject": {
+        "name": "Donald Trump",
+        "type": "person",
+        "image_search_query": "Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "president",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Southern California",
+        "tags": [
+            "president",
+            "renaming",
+            "John Wayne"
+        ],
+        "classification_reason": "The article is about Donald Trump renaming a forest and a mountain summit after John Wayne, a film star.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump Renames Southern California Forest After Film Star",
+        "caption": "US President Donald Trump has renamed a Southern California forest after John Wayne, a film star.",
+        "hashtags": [
+            "#TrumpRenaming",
+            "#JohnWayneForest"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump Renames Southern California Forest After Film Star",
+                "text": "US President Donald Trump has renamed a Southern California forest after John Wayne, a film star.",
+                "image_search_query": "Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Donald Trump has renamed a Southern California forest after John Wayne, a film star.",
+                "image_search_query": "John Wayne renaming Southern California forest United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter",
+                "text": "The renaming of the forest comes after the Santa Ana airport removed the late actor's name over racist comments.",
+                "image_search_query": "John Wayne renaming Santa Ana airport United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T16:59:38+00:00"
+}

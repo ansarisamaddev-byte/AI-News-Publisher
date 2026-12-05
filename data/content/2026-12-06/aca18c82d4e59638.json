@@ -1,0 +1,63 @@
+{
+    "news_id": "aca18c82d4e59638",
+    "country": "LEBANON",
+    "main_subject": {
+        "name": "Hezbollah",
+        "type": "organization",
+        "image_search_query": "Hezbollah"
+    },
+    "classification": {
+        "country": "LEBANON",
+        "category": "politics",
+        "subcategory": "political movements",
+        "importance_score": 7,
+        "relevance_score": 7,
+        "region": "Lebanon",
+        "tags": [
+            "Hezbollah",
+            "Lebanon",
+            "political movement"
+        ],
+        "classification_reason": "Hezbollah is a political and military group in Lebanon, and the article discusses its political campaign and protests.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Hezbollah Launches Political Movement to Defend Existence",
+        "caption": "Hezbollah, an Iran-backed political and military group in Lebanon, launches a political campaign to defend its existence, marking a significant escalation of political tensions in the country.",
+        "hashtags": [
+            "#Hezbollah",
+            "#Lebanon",
+            "#PoliticalMovement"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Hezbollah Launches Political Movement to Defend Existence",
+                "text": "Hezbollah, an Iran-backed political and military group in Lebanon, launches a political campaign to defend its existence, marking a significant escalation of political tensions in the country.",
+                "image_search_query": "Hezbollah"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Protests and Escalation",
+                "text": "Four days of protests by Hezbollah supporters in Beirut against the government's decision to send 13 people to trial for smuggling explosives.",
+                "image_search_query": "Hezbollah protests Lebanon"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Qassem's Statement",
+                "text": "Naim Qassem, head of Hezbollah, says the group is launching a political campaign to defend its existence but has no intention of confronting the Lebanese army.",
+                "image_search_query": "Qassem Hezbollah Lebanon"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T18:55:01+00:00"
+}
