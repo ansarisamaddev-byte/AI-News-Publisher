@@ -1,36 +1,29 @@
+
 {
   "google_news": [
     {
-      "name": "Google News - Top Stories",
-      "url": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
-    },
-    {
       "name": "Google News - World",
-      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
-    },
-    {
-      "name": "Google News - India",
-      "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Google News - Business",
-      "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Google News - Technology",
-      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Google News - Science",
-      "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Google News - Entertainment",
-      "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en"
     },
     {
       "name": "Google News - Sports",
-      "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en"
+      "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
     }
   ],
   "direct_sources": [
@@ -43,6 +36,10 @@
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
     },
     {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss"
     },
@@ -51,20 +48,16 @@
       "url": "https://www.theguardian.com/technology/rss"
     },
     {
-      "name": "NDTV",
-      "url": "https://feeds.feedburner.com/ndtvnews-top-stories"
+      "name": "Reuters World",
+      "url": "https://feeds.reuters.com/Reuters/worldNews"
     },
     {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/feeder/default.rss"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
     },
     {
-      "name": "Indian Express",
-      "url": "https://indianexpress.com/feed/"
-    },
-    {
-      "name": "Hindustan Times",
-      "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+      "name": "Associated Press",
+      "url": "https://rsshub.app/apnews/topics/world-news"
     },
     {
       "name": "TechCrunch",
