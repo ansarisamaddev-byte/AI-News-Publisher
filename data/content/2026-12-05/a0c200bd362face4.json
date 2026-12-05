@@ -1,63 +1,66 @@
 {
-    "news_id": "a0c200bd362face4",
+  "news_id": "a0c200bd362face4",
+  "country": "US",
+  "main_subject": {
+    "name": "Jensen Huang",
+    "type": "person",
+    "image_search_query": "Jensen Huang"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Jensen Huang",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "AI and technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "AI",
+      "technology",
+      "Jensen Huang"
+    ],
+    "classification_reason": "The article is primarily about Jensen Huang, a prominent figure in the tech industry, and his defense by US President Trump.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Trump defends Jensen Huang after Nvidia CEO's grilling in Congress",
+    "caption": "US President Trump defends Jensen Huang, the Nvidia CEO, after a congressional hearing.",
+    "hashtags": [
+      "#Trump",
+      "#JensenHuang",
+      "#Nvidia"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump defends Jensen Huang after Nvidia CEO's grilling in Congress",
+        "text": "US President Trump defends Jensen Huang, the Nvidia CEO, after a congressional hearing.",
         "image_search_query": "Jensen Huang"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "AI and technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "AI",
-            "technology",
-            "Jensen Huang"
-        ],
-        "classification_reason": "The article is primarily about Jensen Huang, a prominent figure in the tech industry, and his defense by US President Trump.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Trump defends Jensen Huang after Nvidia CEO's grilling in Congress",
-        "caption": "US President Trump defends Jensen Huang, the Nvidia CEO, after a congressional hearing.",
-        "hashtags": [
-            "#Trump",
-            "#JensenHuang",
-            "#Nvidia"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump defends Jensen Huang after Nvidia CEO's grilling in Congress",
-                "text": "US President Trump defends Jensen Huang, the Nvidia CEO, after a congressional hearing.",
-                "image_search_query": "Jensen Huang"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Nvidia CEO grilled by lawmakers",
-                "text": "Nvidia CEO Jensen Huang was grilled by lawmakers in Congress.",
-                "image_search_query": "Nvidia Jensen Huang United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Trump defends Huang",
-                "text": "US President Trump defends Jensen Huang after the hearing.",
-                "image_search_query": "Trump Jensen Huang United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T02:34:15+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Nvidia CEO grilled by lawmakers",
+        "text": "Nvidia CEO Jensen Huang was grilled by lawmakers in Congress.",
+        "image_search_query": "Nvidia Jensen Huang United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Trump defends Huang",
+        "text": "US President Trump defends Jensen Huang after the hearing.",
+        "image_search_query": "Trump Jensen Huang United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T02:34:15+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/a0c200bd362face4/video.mp4"
 }

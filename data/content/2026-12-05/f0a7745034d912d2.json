@@ -1,63 +1,66 @@
 {
-    "news_id": "f0a7745034d912d2",
+  "news_id": "f0a7745034d912d2",
+  "country": "US",
+  "main_subject": {
+    "name": "Ricky Sims",
+    "type": "person",
+    "image_search_query": "Ricky Sims"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Ricky Sims",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "death penalty",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "",
+    "tags": [
+      "death penalty",
+      "execution",
+      "firing squad"
+    ],
+    "classification_reason": "The article primarily focuses on the execution of Ricky Sims, a person involved in the execution of a military base shooter.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Ricky Sims: The Execution Witness",
+    "caption": "A witness to the execution of a military base shooter, Ricky Sims, shares his experience and thoughts on the firing squad method.",
+    "hashtags": [
+      "#ExecutionWitness",
+      "#FiringSquad",
+      "#MilitaryExecution"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ricky Sims: The Execution Witness",
+        "text": "A witness to the execution of a military base shooter, Ricky Sims, shares his experience and thoughts on the firing squad method.",
         "image_search_query": "Ricky Sims"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "death penalty",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "",
-        "tags": [
-            "death penalty",
-            "execution",
-            "firing squad"
-        ],
-        "classification_reason": "The article primarily focuses on the execution of Ricky Sims, a person involved in the execution of a military base shooter.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Ricky Sims: The Execution Witness",
-        "caption": "A witness to the execution of a military base shooter, Ricky Sims, shares his experience and thoughts on the firing squad method.",
-        "hashtags": [
-            "#ExecutionWitness",
-            "#FiringSquad",
-            "#MilitaryExecution"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ricky Sims: The Execution Witness",
-                "text": "A witness to the execution of a military base shooter, Ricky Sims, shares his experience and thoughts on the firing squad method.",
-                "image_search_query": "Ricky Sims"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Execution of Nidal Hasan",
-                "text": "The execution of Nidal Hasan, a military base shooter, is a rare occurrence in the US, with only five states allowing firing squads.",
-                "image_search_query": "Nidal Hasan execution United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Execution of Brad Sigmon",
-                "text": "Brad Sigmon, who was convicted of the 2001 murders of his grandparents, was executed by firing squad in 2025.",
-                "image_search_query": "Brad Sigmon execution United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T08:54:40+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Execution of Nidal Hasan",
+        "text": "The execution of Nidal Hasan, a military base shooter, is a rare occurrence in the US, with only five states allowing firing squads.",
+        "image_search_query": "Nidal Hasan execution United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Execution of Brad Sigmon",
+        "text": "Brad Sigmon, who was convicted of the 2001 murders of his grandparents, was executed by firing squad in 2025.",
+        "image_search_query": "Brad Sigmon execution United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T08:54:40+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/f0a7745034d912d2/video.mp4"
 }

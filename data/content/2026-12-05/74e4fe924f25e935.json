@@ -1,64 +1,67 @@
 {
-    "news_id": "74e4fe924f25e935",
+  "news_id": "74e4fe924f25e935",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Cuba",
+    "type": "other",
+    "image_search_query": "Cuba"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Cuba",
-        "type": "other",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "Havana, Cuba",
+    "tags": [
+      "Cuba",
+      "Cuba's airspace",
+      "propaganda leaflets",
+      "Canadian pilot"
+    ],
+    "classification_reason": "The article is about Cuba's reaction to a plane dropping leaflets over its airspace, which is a significant event in the country's political and security context.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Cuba Condemns Plane Dropping Leaflets Over 'Violation' of Its Airspace",
+    "caption": "Cuba's president criticizes a 'flagrant violation' of its airspace after a small plane dropped propaganda leaflets over the capital city.",
+    "hashtags": [
+      "#Cuba",
+      "#AirspaceViolation",
+      "#LeafletsDropped"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cuba Condemns Plane Dropping Leaflets Over 'Violation' of Its Airspace",
+        "text": "Cuba's president criticizes a 'flagrant violation' of its airspace after a small plane dropped propaganda leaflets over the capital city.",
         "image_search_query": "Cuba"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "Havana, Cuba",
-        "tags": [
-            "Cuba",
-            "Cuba's airspace",
-            "propaganda leaflets",
-            "Canadian pilot"
-        ],
-        "classification_reason": "The article is about Cuba's reaction to a plane dropping leaflets over its airspace, which is a significant event in the country's political and security context.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Cuba Condemns Plane Dropping Leaflets Over 'Violation' of Its Airspace",
-        "caption": "Cuba's president criticizes a 'flagrant violation' of its airspace after a small plane dropped propaganda leaflets over the capital city.",
-        "hashtags": [
-            "#Cuba",
-            "#AirspaceViolation",
-            "#LeafletsDropped"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cuba Condemns Plane Dropping Leaflets Over 'Violation' of Its Airspace",
-                "text": "Cuba's president criticizes a 'flagrant violation' of its airspace after a small plane dropped propaganda leaflets over the capital city.",
-                "image_search_query": "Cuba"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Incident Details",
-                "text": "A small plane dropped propaganda leaflets over Cuba's capital city, sparking a reaction from the country's president.",
-                "image_search_query": "Canadian pilot, small plane, propaganda leaflets India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The incident highlights Cuba's concerns about security and territorial integrity, drawing parallels with past incidents.",
-                "image_search_query": "Cuba's airspace, propaganda leaflets, security India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T15:55:50+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Incident Details",
+        "text": "A small plane dropped propaganda leaflets over Cuba's capital city, sparking a reaction from the country's president.",
+        "image_search_query": "Canadian pilot, small plane, propaganda leaflets India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The incident highlights Cuba's concerns about security and territorial integrity, drawing parallels with past incidents.",
+        "image_search_query": "Cuba's airspace, propaganda leaflets, security India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T15:55:50+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/74e4fe924f25e935/video.mp4"
 }
