@@ -1,0 +1,63 @@
+{
+    "news_id": "17eb56105b51698a",
+    "country": "US",
+    "main_subject": {
+        "name": "TSMC",
+        "type": "company",
+        "image_search_query": "TSMC"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "chip manufacturing",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "US",
+        "tags": [
+            "chip manufacturing",
+            "TSMC",
+            "Arizona"
+        ],
+        "classification_reason": "The article is primarily about TSMC's fifth chipmaking facility in Arizona.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "TSMC Breaks Ground on Fifth Arizona Chipmaking Plant",
+        "caption": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona.",
+        "hashtags": [
+            "#TSMC",
+            "#ArizonaChipmaking",
+            "#3nm"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "TSMC Breaks Ground on Fifth Arizona Chipmaking Plant",
+                "text": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona.",
+                "image_search_query": "TSMC"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "TSMC broke ground on its fifth chipmaking facility in Arizona.",
+                "image_search_query": "TSMC Arizona chipmaking plant United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "TSMC is preparing to start producing chips using the more efficient 3-nanometer process for the first time in the US.",
+                "image_search_query": "TSMC 3nm process United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "The Verge",
+    "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "published_at": "2026-12-04T22:57:28+00:00"
+}

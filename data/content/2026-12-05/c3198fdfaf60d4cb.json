@@ -1,0 +1,63 @@
+{
+    "news_id": "c3198fdfaf60d4cb",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "UPPSC",
+        "type": "organization",
+        "image_search_query": "UPPSC"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "education",
+        "subcategory": "government exams",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "",
+        "tags": [
+            "UPPSC",
+            "government exams",
+            "education"
+        ],
+        "classification_reason": "The article is about the Uttar Pradesh Public Service Commission (UPPSC) and its exams, which is a government organization.",
+        "selected_channels": [
+            "education-news"
+        ]
+    },
+    "content": {
+        "title": "UPPSC Exam Cancellation Sparks Protests in Prayagraj",
+        "caption": "The cancellation of UPPSC exams in Prayagraj has sparked protests and anxiety among students.",
+        "hashtags": [
+            "#UPPSC",
+            "#Prayagraj",
+            "#ExamCancellations"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "UPPSC Exam Cancellation Sparks Protests in Prayagraj",
+                "text": "The cancellation of UPPSC exams in Prayagraj has sparked protests and anxiety among students.",
+                "image_search_query": "UPPSC"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Reason for Cancellation",
+                "text": "The cancellation of UPPSC exams is due to the government's callousness towards students.",
+                "image_search_query": "UPPSC government callousness India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Students",
+                "text": "The uncertainty and confusion over the exams have exhausted students mentally.",
+                "image_search_query": "UPPSC exam uncertainty India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "Indian Express",
+    "source_url": "https://indianexpress.com/article/cities/lucknow/we-are-mentally-tired-cancellation-of-exams-fuels-anxiety-in-ups-coaching-hub-prayagraj-10992300/",
+    "published_at": "2026-12-04T23:09:04+00:00"
+}
