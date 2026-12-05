@@ -1,0 +1,74 @@
+{
+  "news_id": "b957c5cd42e58a3e",
+  "title": "US Military Executes Nidal Hasan by Firing Squad",
+  "main_subject": {
+    "name": "Nidal Hasan",
+    "type": "person",
+    "image_search_query": "Nidal Hasan"
+  },
+  "category": "politics",
+  "tags": [
+    "executions",
+    "military",
+    "Fort Hood"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T19:36:26+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "US Military Executes Nidal Hasan by Firing Squad",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Nidal Hasan"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Execution Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "US military, Nidal Hasan, Fort Hood, execution details United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Legal Battle",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "US military, Nidal Hasan, legal battle, Supreme Court United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

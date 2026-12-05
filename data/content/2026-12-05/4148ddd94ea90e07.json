@@ -1,65 +1,68 @@
 {
-    "news_id": "4148ddd94ea90e07",
+  "news_id": "4148ddd94ea90e07",
+  "country": "US",
+  "main_subject": {
+    "name": "Mike Waltz",
+    "type": "person",
+    "image_search_query": "Mike Waltz"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Mike Waltz",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Florida",
+    "tags": [
+      "Trump administration",
+      "national security",
+      "Signal chat",
+      "US ambassador"
+    ],
+    "classification_reason": "Mike Waltz is the central figure in the article, focusing on his role as Trump's national security adviser and subsequent appointments.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Mike Waltz: Trump's New National Security Adviser and US Ambassador",
+    "caption": "Mike Waltz, a retired military colonel and former Republican congressman, has been appointed as Donald Trump's new White House press secretary and US ambassador to the United Nations.",
+    "hashtags": [
+      "#MikeWaltz",
+      "#TrumpAdministration",
+      "#NationalSecurity",
+      "#USAmbassador"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Mike Waltz: Trump's New National Security Adviser and US Ambassador",
+        "text": "Mike Waltz, a retired military colonel and former Republican congressman, has been appointed as Donald Trump's new White House press secretary and US ambassador to the United Nations.",
         "image_search_query": "Mike Waltz"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Florida",
-        "tags": [
-            "Trump administration",
-            "national security",
-            "Signal chat",
-            "US ambassador"
-        ],
-        "classification_reason": "Mike Waltz is the central figure in the article, focusing on his role as Trump's national security adviser and subsequent appointments.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Mike Waltz: Trump's New National Security Adviser and US Ambassador",
-        "caption": "Mike Waltz, a retired military colonel and former Republican congressman, has been appointed as Donald Trump's new White House press secretary and US ambassador to the United Nations.",
-        "hashtags": [
-            "#MikeWaltz",
-            "#TrumpAdministration",
-            "#NationalSecurity",
-            "#USAmbassador"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Mike Waltz: Trump's New National Security Adviser and US Ambassador",
-                "text": "Mike Waltz, a retired military colonel and former Republican congressman, has been appointed as Donald Trump's new White House press secretary and US ambassador to the United Nations.",
-                "image_search_query": "Mike Waltz"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Role Changes",
-                "text": "After the resignation of conservative commentator Katie Zacharia, Waltz was appointed as Trump's national security adviser, but was later removed for a Signal chat incident.",
-                "image_search_query": "Katie Zacharia, Signal chat United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Background",
-                "text": "Waltz, 52, is a retired military colonel and former Republican congressman for Florida. He is married to Julia Nesheiwat, a former US Army intelligence officer and homeland security adviser to the first Trump administration.",
-                "image_search_query": "Julia Nesheiwat, Signal chat United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T10:04:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Role Changes",
+        "text": "After the resignation of conservative commentator Katie Zacharia, Waltz was appointed as Trump's national security adviser, but was later removed for a Signal chat incident.",
+        "image_search_query": "Katie Zacharia, Signal chat United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Background",
+        "text": "Waltz, 52, is a retired military colonel and former Republican congressman for Florida. He is married to Julia Nesheiwat, a former US Army intelligence officer and homeland security adviser to the first Trump administration.",
+        "image_search_query": "Julia Nesheiwat, Signal chat United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T10:04:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/4148ddd94ea90e07/video.mp4"
 }
