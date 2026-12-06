@@ -1,68 +1,71 @@
 {
-    "news_id": "1e8c40fd83659f39",
+  "news_id": "1e8c40fd83659f39",
+  "country": "SOUTH AFRICA",
+  "main_subject": {
+    "name": "ANC",
+    "type": "organization",
+    "image_search_query": "ANC"
+  },
+  "classification": {
     "country": "SOUTH AFRICA",
-    "main_subject": {
-        "name": "ANC",
-        "type": "organization",
+    "category": "politics",
+    "subcategory": "political parties",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "South Africa",
+    "tags": [
+      "ANC",
+      "DA",
+      "Gauteng",
+      "Pretoria",
+      "Johannesburg"
+    ],
+    "classification_reason": "The article discusses the political parties in South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA).",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "South Africa's Political Landscape: ANC's Return and DA's Challenges",
+    "caption": "The article explores the political landscape of South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA), particularly in the Gauteng province.",
+    "hashtags": [
+      "#SouthAfrica",
+      "#ANC",
+      "#DA",
+      "#Gauteng",
+      "#Pretoria",
+      "#Johannesburg"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "South Africa's Political Landscape: ANC's Return and DA's Challenges",
+        "text": "The article explores the political landscape of South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA), particularly in the Gauteng province.",
         "image_search_query": "ANC"
-    },
-    "classification": {
-        "country": "SOUTH AFRICA",
-        "category": "politics",
-        "subcategory": "political parties",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "South Africa",
-        "tags": [
-            "ANC",
-            "DA",
-            "Gauteng",
-            "Pretoria",
-            "Johannesburg"
-        ],
-        "classification_reason": "The article discusses the political parties in South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA).",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "South Africa's Political Landscape: ANC's Return and DA's Challenges",
-        "caption": "The article explores the political landscape of South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA), particularly in the Gauteng province.",
-        "hashtags": [
-            "#SouthAfrica",
-            "#ANC",
-            "#DA",
-            "#Gauteng",
-            "#Pretoria",
-            "#Johannesburg"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "South Africa's Political Landscape: ANC's Return and DA's Challenges",
-                "text": "The article explores the political landscape of South Africa, focusing on the African National Congress (ANC) and the Democratic Alliance (DA), particularly in the Gauteng province.",
-                "image_search_query": "ANC"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The ANC's Return",
-                "text": "The article discusses the return of the African National Congress (ANC) to power in South Africa, particularly in the Gauteng province.",
-                "image_search_query": "South Africa, African National Congress, Gauteng"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The DA's Challenges",
-                "text": "The article explores the challenges faced by the Democratic Alliance (DA) in South Africa, particularly in the Gauteng province.",
-                "image_search_query": "South Africa, Democratic Alliance, Gauteng"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T01:42:21+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The ANC's Return",
+        "text": "The article discusses the return of the African National Congress (ANC) to power in South Africa, particularly in the Gauteng province.",
+        "image_search_query": "South Africa, African National Congress, Gauteng"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The DA's Challenges",
+        "text": "The article explores the challenges faced by the Democratic Alliance (DA) in South Africa, particularly in the Gauteng province.",
+        "image_search_query": "South Africa, Democratic Alliance, Gauteng"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T01:42:21+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/1e8c40fd83659f39/video.mp4"
 }
