@@ -1,0 +1,61 @@
+{
+    "news_id": "e34e03f9591091d8",
+    "country": "US",
+    "main_subject": {
+        "name": "Warren Buffett",
+        "type": "person",
+        "image_search_query": "Warren Buffett"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "investing",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "investing",
+            "Warren Buffett"
+        ],
+        "classification_reason": "Warren Buffett is the central figure in the article, focusing on his investing principles and strategies.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Warren Buffett: The Man Behind the Billion-Dollar Billionaire",
+        "caption": "Warren Buffett, the legendary investor, passed away at 96, leaving behind a legacy of his investing principles and strategies.",
+        "hashtags": [
+            "#WarrenBuffett",
+            "#InvestingPrinciples"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Warren Buffett: The Man Behind the Billion-Dollar Billionaire",
+                "text": "Warren Buffett, the legendary investor, passed away at 96, leaving behind a legacy of his investing principles and strategies.",
+                "image_search_query": "Warren Buffett"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Key Principles of Warren Buffett",
+                "text": "Warren Buffett's investing principles include not investing in things he doesn't understand, being patient, using the power of interest, keeping it simple, not being driven by fear or greed, and living within his means.",
+                "image_search_query": "Warren Buffett investing principles United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact of Warren Buffett's Principles",
+                "text": "Warren Buffett's principles have inspired many to become better investors, and his legacy continues to influence the world of finance.",
+                "image_search_query": "Warren Buffett impact United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T01:32:28+00:00"
+}
