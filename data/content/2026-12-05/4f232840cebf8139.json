@@ -1,63 +1,66 @@
 {
-    "news_id": "4f232840cebf8139",
+  "news_id": "4f232840cebf8139",
+  "country": "CUBA",
+  "main_subject": {
+    "name": "Cubans",
+    "type": "person",
+    "image_search_query": "Cubans"
+  },
+  "classification": {
     "country": "CUBA",
-    "main_subject": {
-        "name": "Cubans",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "northwestern coast",
+    "tags": [
+      "scavenging",
+      "cargo",
+      "container ship",
+      "Cuba"
+    ],
+    "classification_reason": "The main subject is the people involved in the news event.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Cubans Scavenging for Goods on Beach",
+    "caption": "Residents in Cuba's northwestern coast are searching for items washed ashore from a sunken container ship.",
+    "hashtags": [
+      "#CubanScavenging",
+      "#ContainerShipWreck"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cubans Scavenging for Goods on Beach",
+        "text": "Residents in Cuba's northwestern coast are searching for items washed ashore from a sunken container ship.",
         "image_search_query": "Cubans"
-    },
-    "classification": {
-        "country": "CUBA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "northwestern coast",
-        "tags": [
-            "scavenging",
-            "cargo",
-            "container ship",
-            "Cuba"
-        ],
-        "classification_reason": "The main subject is the people involved in the news event.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Cubans Scavenging for Goods on Beach",
-        "caption": "Residents in Cuba's northwestern coast are searching for items washed ashore from a sunken container ship.",
-        "hashtags": [
-            "#CubanScavenging",
-            "#ContainerShipWreck"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cubans Scavenging for Goods on Beach",
-                "text": "Residents in Cuba's northwestern coast are searching for items washed ashore from a sunken container ship.",
-                "image_search_query": "Cubans"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Cargo from Sunken Container Ship",
-                "text": "Cargo from a sunken container ship has washed ashore in Cuba, with residents recovering items like food, toiletries, clothing, cigarettes and household appliances.",
-                "image_search_query": "Cargo from sunken container ship washed ashore Cuba"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Residents' Response",
-                "text": "Residents of Playa La Herradura have been searching the shoreline and sorting through piles of goods.",
-                "image_search_query": "Residents searching for goods on a beach Cuba"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-04T23:00:13+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Cargo from Sunken Container Ship",
+        "text": "Cargo from a sunken container ship has washed ashore in Cuba, with residents recovering items like food, toiletries, clothing, cigarettes and household appliances.",
+        "image_search_query": "Cargo from sunken container ship washed ashore Cuba"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Residents' Response",
+        "text": "Residents of Playa La Herradura have been searching the shoreline and sorting through piles of goods.",
+        "image_search_query": "Residents searching for goods on a beach Cuba"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-04T23:00:13+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/4f232840cebf8139/video.mp4"
 }

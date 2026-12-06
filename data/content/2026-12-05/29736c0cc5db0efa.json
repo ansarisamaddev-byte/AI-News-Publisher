@@ -1,61 +1,64 @@
 {
-    "news_id": "29736c0cc5db0efa",
+  "news_id": "29736c0cc5db0efa",
+  "country": "PAKISTAN",
+  "main_subject": {
+    "name": "Reko Diq mining project",
+    "type": "product",
+    "image_search_query": "Reko Diq mining project"
+  },
+  "classification": {
     "country": "PAKISTAN",
-    "main_subject": {
-        "name": "Reko Diq mining project",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "mining",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Balochistan",
+    "tags": [
+      "militant attack",
+      "Reko Diq mining project"
+    ],
+    "classification_reason": "The article is about a specific mining project in Pakistan that was the target of a militant attack.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "caption": "A militant attack on the Reko Diq mining project in Balochistan, Pakistan, has resulted in the deaths of three foreigners and five Pakistanis.",
+    "hashtags": [
+      "#RekoDiqAttack",
+      "#MilitantAttack"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Three foreigners among eight killed in militant attack on Pakistan",
+        "text": "A militant attack on the Reko Diq mining project in Balochistan, Pakistan, has resulted in the deaths of three foreigners and five Pakistanis.",
         "image_search_query": "Reko Diq mining project"
-    },
-    "classification": {
-        "country": "PAKISTAN",
-        "category": "technology",
-        "subcategory": "mining",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Balochistan",
-        "tags": [
-            "militant attack",
-            "Reko Diq mining project"
-        ],
-        "classification_reason": "The article is about a specific mining project in Pakistan that was the target of a militant attack.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-        "caption": "A militant attack on the Reko Diq mining project in Balochistan, Pakistan, has resulted in the deaths of three foreigners and five Pakistanis.",
-        "hashtags": [
-            "#RekoDiqAttack",
-            "#MilitantAttack"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Three foreigners among eight killed in militant attack on Pakistan",
-                "text": "A militant attack on the Reko Diq mining project in Balochistan, Pakistan, has resulted in the deaths of three foreigners and five Pakistanis.",
-                "image_search_query": "Reko Diq mining project"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Militant attack details",
-                "text": "Three foreigners and five Pakistanis killed in a militant attack on the Reko Diq mining project in Balochistan, Pakistan.",
-                "image_search_query": "militant attack on Reko Diq mining project Pakistan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Attack impact",
-                "text": "The attack resulted in the deaths of three foreigners and five Pakistanis, with seven attackers killed during a hostage rescue operation.",
-                "image_search_query": "impact of Reko Diq mining project attack Pakistan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-05T18:08:07+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Militant attack details",
+        "text": "Three foreigners and five Pakistanis killed in a militant attack on the Reko Diq mining project in Balochistan, Pakistan.",
+        "image_search_query": "militant attack on Reko Diq mining project Pakistan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Attack impact",
+        "text": "The attack resulted in the deaths of three foreigners and five Pakistanis, with seven attackers killed during a hostage rescue operation.",
+        "image_search_query": "impact of Reko Diq mining project attack Pakistan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-05T18:08:07+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-05/29736c0cc5db0efa/video.mp4"
 }
