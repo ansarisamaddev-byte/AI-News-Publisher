@@ -1,0 +1,62 @@
+{
+    "news_id": "cf5f323ff80d2cc8",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Greece",
+        "type": "other",
+        "image_search_query": "Greece"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "cybersecurity",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "INDIA",
+        "tags": [
+            "cybersecurity",
+            "government",
+            "hack"
+        ],
+        "classification_reason": "The article discusses a cyber-attack on Greek government systems, which is a significant event in the context of cybersecurity and government operations.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Greece Temporarily Takes Tax Portal Offline Over Cyber-Attack",
+        "caption": "Greek authorities are investigating the extent and origins of the cyber-attack targeting government systems.",
+        "hashtags": [
+            "#GreeceCyberAttack",
+            "#GovernmentSecurity"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Greece Temporarily Takes Tax Portal Offline Over Cyber-Attack",
+                "text": "Greek authorities are investigating the extent and origins of the cyber-attack targeting government systems.",
+                "image_search_query": "Greece"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system.",
+                "image_search_query": "Greek tax portal taken offline India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter",
+                "text": "The site, used by Greek residents to manage tax payments, was taken offline for nearly three hours on Saturday afternoon to allow for an upgrade.",
+                "image_search_query": "Greek tax portal upgrade India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-05T20:16:36+00:00"
+}

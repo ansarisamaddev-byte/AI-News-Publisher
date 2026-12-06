@@ -1,0 +1,63 @@
+{
+    "news_id": "05dfc9c5994350df",
+    "country": "AUSTRALIA",
+    "main_subject": {
+        "name": "Australia",
+        "type": "other",
+        "image_search_query": "Australia"
+    },
+    "classification": {
+        "country": "AUSTRALIA",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Australia",
+        "tags": [
+            "politics",
+            "mass shooting",
+            "Jewish festival"
+        ],
+        "classification_reason": "The article focuses on the aftermath of a mass shooting in Australia, highlighting the impact on the community and the Jewish festival as a unifying event.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Australia remembers 1-year anniversary of Bondi Beach shooting",
+        "caption": "Thousands gather at Bondi Beach for Jewish festival, aiming to honor victims and stand united.",
+        "hashtags": [
+            "#Australia",
+            "#BondiBeach",
+            "#JewishFestival"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Australia remembers 1-year anniversary of Bondi Beach shooting",
+                "text": "Thousands gather at Bondi Beach for Jewish festival, aiming to honor victims and stand united.",
+                "image_search_query": "Australia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Mass shooting at Bondi Beach",
+                "text": "On December 14, 2025, a mass shooting occurred at Bondi Beach in Sydney, Australia, killing 15 people, including a 10-year-old girl. A 16th person died from her injuries last month.",
+                "image_search_query": "Australia Bondi Beach mass shooting"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Jewish festival of Hanukkah",
+                "text": "The event on Sunday, called We Are One - From Darkness to Light, aimed to bring together the community to honor the victims and 'stand united and resilient with Jewish pride'.",
+                "image_search_query": "Australia We Are One Jewish festival"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-06T13:04:25+00:00"
+}
