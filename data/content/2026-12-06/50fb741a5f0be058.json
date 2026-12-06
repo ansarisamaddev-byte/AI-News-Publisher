@@ -1,63 +1,66 @@
 {
-    "news_id": "50fb741a5f0be058",
+  "news_id": "50fb741a5f0be058",
+  "country": "US",
+  "main_subject": {
+    "name": "Nidal Hasan",
+    "type": "person",
+    "image_search_query": "Nidal Hasan"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Nidal Hasan",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "executions",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Texas, United States",
+    "tags": [
+      "executions",
+      "military",
+      "Texas"
+    ],
+    "classification_reason": "execution of Nidal Hasan, a former army psychiatrist who killed 13 unarmed personnel at Fort Hood, Texas, 17 years after the attack.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Nidal Hasan Executed by US Military Firing Squad",
+    "caption": "Former army psychiatrist Nidal Hasan executed by a US military firing squad.",
+    "hashtags": [
+      "#NidalHasan",
+      "#MilitaryExecution",
+      "#FortHoodAttack"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Nidal Hasan Executed by US Military Firing Squad",
+        "text": "Former army psychiatrist Nidal Hasan executed by a US military firing squad.",
         "image_search_query": "Nidal Hasan"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "executions",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Texas, United States",
-        "tags": [
-            "executions",
-            "military",
-            "Texas"
-        ],
-        "classification_reason": "execution of Nidal Hasan, a former army psychiatrist who killed 13 unarmed personnel at Fort Hood, Texas, 17 years after the attack.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Nidal Hasan Executed by US Military Firing Squad",
-        "caption": "Former army psychiatrist Nidal Hasan executed by a US military firing squad.",
-        "hashtags": [
-            "#NidalHasan",
-            "#MilitaryExecution",
-            "#FortHoodAttack"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Nidal Hasan Executed by US Military Firing Squad",
-                "text": "Former army psychiatrist Nidal Hasan executed by a US military firing squad.",
-                "image_search_query": "Nidal Hasan"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Witnesses to the Execution",
-                "text": "Witnesses to the execution included loved ones of the deceased and survivors of the shooting.",
-                "image_search_query": "Witnesses to the execution United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Execution Details",
-                "text": "Fox News reporter Lucas Tomlinson spoke to the BBC's Gary O'Donoghue about what he had witnessed.",
-                "image_search_query": "Details of the execution United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T02:39:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Witnesses to the Execution",
+        "text": "Witnesses to the execution included loved ones of the deceased and survivors of the shooting.",
+        "image_search_query": "Witnesses to the execution United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Execution Details",
+        "text": "Fox News reporter Lucas Tomlinson spoke to the BBC's Gary O'Donoghue about what he had witnessed.",
+        "image_search_query": "Details of the execution United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T02:39:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-06/50fb741a5f0be058/video.mp4"
 }
