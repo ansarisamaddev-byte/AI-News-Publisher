@@ -1,66 +1,69 @@
 {
-    "news_id": "1aa0712a85eb8ebd",
+  "news_id": "1aa0712a85eb8ebd",
+  "country": "US",
+  "main_subject": {
+    "name": "OpenAI",
+    "type": "company",
+    "image_search_query": "OpenAI"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "OpenAI",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "AI",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "AI",
+      "cryptography",
+      "government",
+      "security",
+      "OpenAI"
+    ],
+    "classification_reason": "The article is primarily about OpenAI's stance on government oversight of AI security research.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "OpenAI CEO Calls for Government Oversight of AI Cryptography",
+    "caption": "OpenAI's chief executive Sam Altman advocates for closer government oversight of AI companies' work on cryptography.",
+    "hashtags": [
+      "#OpenAI",
+      "#cryptography",
+      "#government",
+      "#AI"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "OpenAI CEO Calls for Government Oversight of AI Cryptography",
+        "text": "OpenAI's chief executive Sam Altman advocates for closer government oversight of AI companies' work on cryptography.",
         "image_search_query": "OpenAI"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "AI",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "AI",
-            "cryptography",
-            "government",
-            "security",
-            "OpenAI"
-        ],
-        "classification_reason": "The article is primarily about OpenAI's stance on government oversight of AI security research.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "OpenAI CEO Calls for Government Oversight of AI Cryptography",
-        "caption": "OpenAI's chief executive Sam Altman advocates for closer government oversight of AI companies' work on cryptography.",
-        "hashtags": [
-            "#OpenAI",
-            "#cryptography",
-            "#government",
-            "#AI"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "OpenAI CEO Calls for Government Oversight of AI Cryptography",
-                "text": "OpenAI's chief executive Sam Altman advocates for closer government oversight of AI companies' work on cryptography.",
-                "image_search_query": "OpenAI"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Government Oversight of AI Cryptography",
-                "text": "The US government wants to oversee AI companies' cryptography work to address security risks.",
-                "image_search_query": "government oversight AI cryptography United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on AI Security",
-                "text": "The government's oversight will require a new level of closeness between government and companies.",
-                "image_search_query": "impact on AI security United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-07T10:47:52+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Government Oversight of AI Cryptography",
+        "text": "The US government wants to oversee AI companies' cryptography work to address security risks.",
+        "image_search_query": "government oversight AI cryptography United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on AI Security",
+        "text": "The government's oversight will require a new level of closeness between government and companies.",
+        "image_search_query": "impact on AI security United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-07T10:47:52+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/1aa0712a85eb8ebd/video.mp4"
 }

@@ -1,62 +1,65 @@
 {
-    "news_id": "36eb103e08f0e90d",
+  "news_id": "36eb103e08f0e90d",
+  "country": "US",
+  "main_subject": {
+    "name": "Elon Musk",
+    "type": "person",
+    "image_search_query": "Elon Musk"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Elon Musk",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "technology",
+      "business"
+    ],
+    "classification_reason": "Elon Musk is the central figure in the article, leading both Tesla and SpaceX and driving the merger talks.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Elon Musk Ends Talks on Mega-Merger of Tesla and SpaceX",
+    "caption": "Elon Musk, the CEO of Tesla and SpaceX, has ended merger talks after the companies failed to agree on the terms.",
+    "hashtags": [
+      "#ElonMusk",
+      "#Tesla",
+      "#SpaceX"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Elon Musk Ends Talks on Mega-Merger of Tesla and SpaceX",
+        "text": "Elon Musk, the CEO of Tesla and SpaceX, has ended merger talks after the companies failed to agree on the terms.",
         "image_search_query": "Elon Musk"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "technology",
-            "business"
-        ],
-        "classification_reason": "Elon Musk is the central figure in the article, leading both Tesla and SpaceX and driving the merger talks.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Elon Musk Ends Talks on Mega-Merger of Tesla and SpaceX",
-        "caption": "Elon Musk, the CEO of Tesla and SpaceX, has ended merger talks after the companies failed to agree on the terms.",
-        "hashtags": [
-            "#ElonMusk",
-            "#Tesla",
-            "#SpaceX"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Elon Musk Ends Talks on Mega-Merger of Tesla and SpaceX",
-                "text": "Elon Musk, the CEO of Tesla and SpaceX, has ended merger talks after the companies failed to agree on the terms.",
-                "image_search_query": "Elon Musk"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Failed Merger Talks",
-                "text": "Tesla and SpaceX have ended merger talks after the companies failed to agree on the terms for a deal.",
-                "image_search_query": "failed merger talks United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Share Prices",
-                "text": "Tesla's share price dropped by 11.8% after the announcement of the merger talks ending.",
-                "image_search_query": "Tesla share price United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-07T14:50:45+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Failed Merger Talks",
+        "text": "Tesla and SpaceX have ended merger talks after the companies failed to agree on the terms for a deal.",
+        "image_search_query": "failed merger talks United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Share Prices",
+        "text": "Tesla's share price dropped by 11.8% after the announcement of the merger talks ending.",
+        "image_search_query": "Tesla share price United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-07T14:50:45+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/36eb103e08f0e90d/video.mp4"
 }
