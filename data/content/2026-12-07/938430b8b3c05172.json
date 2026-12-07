@@ -1,63 +1,66 @@
 {
-    "news_id": "938430b8b3c05172",
+  "news_id": "938430b8b3c05172",
+  "country": "US",
+  "main_subject": {
+    "name": "US military",
+    "type": "organization",
+    "image_search_query": "US military"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "US military",
-        "type": "organization",
+    "category": "technology",
+    "subcategory": "defense",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "US military",
+      "friendly fire",
+      "Iran"
+    ],
+    "classification_reason": "The article primarily discusses the US military's incident involving a fighter jet downed near Hormuz due to incorrect targeting.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "US Military Claims Fighter Jet Downed Near Hormuz Was a 'Friendly Fire' Incident",
+    "caption": "The US military claims a fighter jet downed near Hormuz was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
+    "hashtags": [
+      "#USmilitary",
+      "#friendlyfire",
+      "#Hormuz"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Military Claims Fighter Jet Downed Near Hormuz Was a",
+        "text": "The US military claims a fighter jet downed near Hormuz was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
         "image_search_query": "US military"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "defense",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "US military",
-            "friendly fire",
-            "Iran"
-        ],
-        "classification_reason": "The article primarily discusses the US military's incident involving a fighter jet downed near Hormuz due to incorrect targeting.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "US Military Claims Fighter Jet Downed Near Hormuz Was a 'Friendly Fire' Incident",
-        "caption": "The US military claims a fighter jet downed near Hormuz was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
-        "hashtags": [
-            "#USmilitary",
-            "#friendlyfire",
-            "#Hormuz"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Military Claims Fighter Jet Downed Near Hormuz Was a",
-                "text": "The US military claims a fighter jet downed near Hormuz was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
-                "image_search_query": "US military"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Context",
-                "text": "A US fighter jet went down near the Strait of Hormuz on Friday, and the US military claims it was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
-                "image_search_query": "US military fighter jet Hormuz United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Details",
-                "text": "The pilot conducted an emergency ejection from the F-16 fighter jet due to incorrect targeting by another US aircraft, and a drone boat rescued the pilot from the water.",
-                "image_search_query": "US military fighter jet rescue United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-07T00:45:21+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Context",
+        "text": "A US fighter jet went down near the Strait of Hormuz on Friday, and the US military claims it was a 'friendly fire' incident due to incorrect targeting by another US aircraft.",
+        "image_search_query": "US military fighter jet Hormuz United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Details",
+        "text": "The pilot conducted an emergency ejection from the F-16 fighter jet due to incorrect targeting by another US aircraft, and a drone boat rescued the pilot from the water.",
+        "image_search_query": "US military fighter jet rescue United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-07T00:45:21+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/938430b8b3c05172/video.mp4"
 }

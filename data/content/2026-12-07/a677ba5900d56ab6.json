@@ -1,62 +1,65 @@
 {
-    "news_id": "a677ba5900d56ab6",
+  "news_id": "a677ba5900d56ab6",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "India",
+    "type": "other",
+    "image_search_query": "India"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "India",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "semiconductor industry",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "India",
+    "tags": [
+      "semiconductor industry",
+      "chip manufacturing",
+      "AI race"
+    ],
+    "classification_reason": "The article is primarily about India's semiconductor industry and its efforts to become a global manufacturing hub.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "India's Semiconductor Industry: A Journey from Policy Intent to Execution",
+    "caption": "India is attempting to build a semiconductor industry from scratch, aiming to reduce reliance on imported chips and become a global manufacturing hub.",
+    "hashtags": [
+      "#IndiaSemiconductor",
+      "#SemiconductorIndustry"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "India's Semiconductor Industry: A Journey from Policy Intent to Execution",
+        "text": "India is attempting to build a semiconductor industry from scratch, aiming to reduce reliance on imported chips and become a global manufacturing hub.",
         "image_search_query": "India"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "semiconductor industry",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "India",
-        "tags": [
-            "semiconductor industry",
-            "chip manufacturing",
-            "AI race"
-        ],
-        "classification_reason": "The article is primarily about India's semiconductor industry and its efforts to become a global manufacturing hub.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "India's Semiconductor Industry: A Journey from Policy Intent to Execution",
-        "caption": "India is attempting to build a semiconductor industry from scratch, aiming to reduce reliance on imported chips and become a global manufacturing hub.",
-        "hashtags": [
-            "#IndiaSemiconductor",
-            "#SemiconductorIndustry"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "India's Semiconductor Industry: A Journey from Policy Intent to Execution",
-                "text": "India is attempting to build a semiconductor industry from scratch, aiming to reduce reliance on imported chips and become a global manufacturing hub.",
-                "image_search_query": "India"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "India launched a $10bn semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
-                "image_search_query": "India semiconductor mission"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "India's semiconductor industry was stymied by decades of neglect, but the government's push has allowed the country to make strides in a short span.",
-                "image_search_query": "India semiconductor industry progress"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-07T00:28:13+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "India launched a $10bn semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
+        "image_search_query": "India semiconductor mission"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "India's semiconductor industry was stymied by decades of neglect, but the government's push has allowed the country to make strides in a short span.",
+        "image_search_query": "India semiconductor industry progress"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-07T00:28:13+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/a677ba5900d56ab6/video.mp4"
 }
