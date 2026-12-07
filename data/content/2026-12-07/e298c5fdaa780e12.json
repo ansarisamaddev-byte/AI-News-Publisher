@@ -1,0 +1,64 @@
+{
+    "news_id": "e298c5fdaa780e12",
+    "country": "UK",
+    "main_subject": {
+        "name": "Norse Atlantic Airways",
+        "type": "company",
+        "image_search_query": "Norse Atlantic Airways"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "technology",
+        "subcategory": "business",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "airline",
+            "fuel",
+            "cost",
+            "bankruptcy"
+        ],
+        "classification_reason": "The article is about a specific airline company that went bankrupt due to rising fuel costs.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Norse Atlantic Airways: The Struggle to Survive",
+        "caption": "A detailed look at the challenges faced by Norse Atlantic Airways and the broader impact on the aviation industry.",
+        "hashtags": [
+            "#airline",
+            "#fuelcosts",
+            "#bankruptcy"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Norse Atlantic Airways: The Struggle to Survive",
+                "text": "A detailed look at the challenges faced by Norse Atlantic Airways and the broader impact on the aviation industry.",
+                "image_search_query": "Norse Atlantic Airways"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Catalyst: Fuel Costs",
+                "text": "The conflict in the Middle East led to a steep and sustained increase in the cost of aviation fuel, causing Norse Atlantic Airways to go bankrupt.",
+                "image_search_query": "Middle East conflict United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Impact: Higher Ticket Prices",
+                "text": "Passengers are likely to face higher ticket prices as airlines pass on the increased costs of fuel.",
+                "image_search_query": "higher ticket prices United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T00:05:38+00:00"
+}

@@ -1,0 +1,63 @@
+{
+    "news_id": "bb4d5605ba5dc990",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Mike Humphreys",
+        "type": "person",
+        "image_search_query": "Mike Humphreys"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "endurance running",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Colombia",
+        "tags": [
+            "endurance running",
+            "British runner",
+            "medical research"
+        ],
+        "classification_reason": "Mike Humphreys is a British endurance runner who was critically injured in Colombia and is showing signs of improvement.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "British Endurance Runner Mike Humphreys Improving After Colombia Crash",
+        "caption": "British endurance runner Mike Humphreys is showing signs of improvement after being critically injured in a motorcycle crash in Colombia.",
+        "hashtags": [
+            "#BritishEnduranceRunner",
+            "#EnduranceRunning",
+            "#MikeHumphreys"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "British Endurance Runner Mike Humphreys Improving After Colombia Crash",
+                "text": "British endurance runner Mike Humphreys is showing signs of improvement after being critically injured in a motorcycle crash in Colombia.",
+                "image_search_query": "Mike Humphreys"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "British endurance runner Mike Humphreys was critically injured when he was hit by a motorbike in Colombia.",
+                "image_search_query": "Colombia motorcycle crash India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "Humphreys was just five days from completing his journey along the length of South America when he was injured in the city of Riohacha on 30 November.",
+                "image_search_query": "Mike Humphreys South America journey India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-06T19:42:03+00:00"
+}
