@@ -1,0 +1,63 @@
+{
+    "news_id": "3875bf0db33bb24d",
+    "country": "NIGERIA",
+    "main_subject": {
+        "name": "Nigeria",
+        "type": "other",
+        "image_search_query": "Nigeria"
+    },
+    "classification": {
+        "country": "NIGERIA",
+        "category": "health",
+        "subcategory": "Ebola outbreak",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Nigeria",
+        "tags": [
+            "Ebola outbreak",
+            "Nigeria",
+            "health"
+        ],
+        "classification_reason": "The article is about Nigeria's declaration of free of Ebola after a 42-day monitoring period.",
+        "selected_channels": [
+            "health-news"
+        ]
+    },
+    "content": {
+        "title": "Nigeria declares free of Ebola after 42-day monitoring period",
+        "caption": "Nigeria successfully contained the Ebola outbreak and declared it free of the virus after a 42-day monitoring period.",
+        "hashtags": [
+            "#Nigeria",
+            "#EbolaOutbreak",
+            "#NigeriaFree"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Nigeria declares free of Ebola after 42-day monitoring period",
+                "text": "Nigeria successfully contained the Ebola outbreak and declared it free of the virus after a 42-day monitoring period.",
+                "image_search_query": "Nigeria"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "Nigeria detected its first Ebola case in more than a decade in October, triggering an emergency public health response.",
+                "image_search_query": "Nigeria Ebola case"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "The declaration reflects a swift response by the government and frontline health workers, demonstrating the importance of early detection and strong public health systems in saving lives.",
+                "image_search_query": "Nigeria Ebola response"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T11:52:50+00:00"
+}

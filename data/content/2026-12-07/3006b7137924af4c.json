@@ -1,0 +1,63 @@
+{
+    "news_id": "3006b7137924af4c",
+    "country": "US",
+    "main_subject": {
+        "name": "Liang Jie Cai",
+        "type": "person",
+        "image_search_query": "Liang Jie Cai"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "human rights",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York",
+        "tags": [
+            "human rights",
+            "Chinese immigrant",
+            "New York City"
+        ],
+        "classification_reason": "The article focuses on the brutal attack and killing of a Chinese immigrant on the New York City subway, highlighting human rights issues and the impact on the community.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "New York Subway Killing of Chinese Immigrant Liang Jie Cai",
+        "caption": "A Chinese immigrant chef, Liang Jie Cai, was brutally attacked on the New York City subway and died from his injuries.",
+        "hashtags": [
+            "#humanrights",
+            "#ChineseImmigrant",
+            "#NewYorkCity"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "New York Subway Killing of Chinese Immigrant Liang Jie Cai",
+                "text": "A Chinese immigrant chef, Liang Jie Cai, was brutally attacked on the New York City subway and died from his injuries.",
+                "image_search_query": "Liang Jie Cai"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened?",
+                "text": "Liang Jie Cai, a 42-year-old Chinese immigrant, was attacked on the New York City subway and died from his injuries.",
+                "image_search_query": "Liang Jie Cai subway attack United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter?",
+                "text": "The attack on Liang Jie Cai highlights human rights issues and the impact on the community.",
+                "image_search_query": "human rights issues United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T16:30:23+00:00"
+}

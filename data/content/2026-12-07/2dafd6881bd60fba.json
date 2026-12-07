@@ -1,0 +1,61 @@
+{
+    "news_id": "2dafd6881bd60fba",
+    "country": "ISRAEL",
+    "main_subject": {
+        "name": "Gadi Eisenkot",
+        "type": "person",
+        "image_search_query": "Gadi Eisenkot"
+    },
+    "classification": {
+        "country": "ISRAEL",
+        "category": "politics",
+        "subcategory": "opposition leader",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Israel",
+        "tags": [
+            "opposition leader",
+            "Gadi Eisenkot"
+        ],
+        "classification_reason": "Gadi Eisenkot is the central figure in the article, representing the main subject of the news.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Gadi Eisenkot Steps Up Efforts to Broaden Coalition Ahead of Key Vote",
+        "caption": "Gadi Eisenkot, Israel's opposition leader, is negotiating with former coalition partners to form an 'emergency' minority government.",
+        "hashtags": [
+            "#GadiEisenkot",
+            "#oppositionleader"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Gadi Eisenkot Steps Up Efforts to Broaden Coalition Ahead of",
+                "text": "Gadi Eisenkot, Israel's opposition leader, is negotiating with former coalition partners to form an 'emergency' minority government.",
+                "image_search_query": "Gadi Eisenkot"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "Gadi Eisenkot is the opposition leader in Israel and is negotiating with former coalition partners to form an 'emergency' minority government.",
+                "image_search_query": "Israel opposition leader"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "Gadi Eisenkot is stepping up efforts to broaden his coalition ahead of a key vote of approval in parliament, which is expected to end Netanyahu's rule.",
+                "image_search_query": "Gadi Eisenkot coalition Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-07T15:21:07+00:00"
+}
