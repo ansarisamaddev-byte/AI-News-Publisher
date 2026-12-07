@@ -1,0 +1,63 @@
+{
+    "news_id": "e62fb43ae96eaa54",
+    "country": "FRANCE",
+    "main_subject": {
+        "name": "Marine Le Pen",
+        "type": "person",
+        "image_search_query": "Marine Le Pen"
+    },
+    "classification": {
+        "country": "FRANCE",
+        "category": "politics",
+        "subcategory": "European politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Europe",
+        "tags": [
+            "Marine Le Pen",
+            "Marine Le Pen",
+            "Marine Le Pen"
+        ],
+        "classification_reason": "Marine Le Pen is the central figure in the article, focusing on her political activities and the events surrounding her.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Marine Le Pen Joins Italy's Meloni for Right-Wing Festival",
+        "caption": "Marine Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister ahead of the Atreju festival.",
+        "hashtags": [
+            "#MarineLePen",
+            "#MarineLePen",
+            "#MarineLePen"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Marine Le Pen Joins Italy's Meloni for Right-Wing Festival",
+                "text": "Marine Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister ahead of the Atreju festival.",
+                "image_search_query": "Marine Le Pen"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The National Rally leader's presence reflects Atreju's growing importance as a meeting point for Europe's conservative and nationalist movements.",
+                "image_search_query": "Atreju, Italy, National Rally France"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "Le Pen called for a European Renaissance, recalling that the original cultural transformation had begun in Italy, its 'cradle'.",
+                "image_search_query": "Marine Le Pen, Atreju, Italy France"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-06T17:18:09+00:00"
+}
