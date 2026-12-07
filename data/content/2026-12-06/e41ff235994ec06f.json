@@ -1,61 +1,64 @@
 {
-    "news_id": "e41ff235994ec06f",
+  "news_id": "e41ff235994ec06f",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Hamas",
+    "type": "organization",
+    "image_search_query": "Hamas"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Hamas",
-        "type": "organization",
+    "category": "business",
+    "subcategory": "terrorism",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Gaza Strip",
+    "tags": [
+      "terrorist group",
+      "Gaza conflict"
+    ],
+    "classification_reason": "The article is about the Hamas military chief killed in a Gaza strike, which is a significant event in the ongoing conflict between Israel and Hamas.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Hamas military chief killed in Gaza strike",
+    "caption": "Hamas military chief Nafez Sabih killed in overnight Gaza operation.",
+    "hashtags": [
+      "#Hamas",
+      "#GazaWar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Hamas military chief killed in Gaza strike",
+        "text": "Hamas military chief Nafez Sabih killed in overnight Gaza operation.",
         "image_search_query": "Hamas"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "business",
-        "subcategory": "terrorism",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Gaza Strip",
-        "tags": [
-            "terrorist group",
-            "Gaza conflict"
-        ],
-        "classification_reason": "The article is about the Hamas military chief killed in a Gaza strike, which is a significant event in the ongoing conflict between Israel and Hamas.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Hamas military chief killed in Gaza strike",
-        "caption": "Hamas military chief Nafez Sabih killed in overnight Gaza operation.",
-        "hashtags": [
-            "#Hamas",
-            "#GazaWar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Hamas military chief killed in Gaza strike",
-                "text": "Hamas military chief Nafez Sabih killed in overnight Gaza operation.",
-                "image_search_query": "Hamas"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant context",
-                "text": "The IDF and Shin Bet conducted a joint operation targeting Hamas's military wing leader Nafez Sabih in Gaza.",
-                "image_search_query": "IDF and Shin Bet joint operation Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important details",
-                "text": "The operation aimed to eliminate the leader of Hamas's military wing, Nafez Sabih, in an effort to disrupt the group's capabilities in Gaza.",
-                "image_search_query": "Hamas military leader killed Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T12:09:25+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant context",
+        "text": "The IDF and Shin Bet conducted a joint operation targeting Hamas's military wing leader Nafez Sabih in Gaza.",
+        "image_search_query": "IDF and Shin Bet joint operation Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important details",
+        "text": "The operation aimed to eliminate the leader of Hamas's military wing, Nafez Sabih, in an effort to disrupt the group's capabilities in Gaza.",
+        "image_search_query": "Hamas military leader killed Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T12:09:25+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-06/e41ff235994ec06f/video.mp4"
 }

@@ -1,63 +1,66 @@
 {
-    "news_id": "0848c223f1b11cbc",
+  "news_id": "0848c223f1b11cbc",
+  "country": "UK",
+  "main_subject": {
+    "name": "JK Rowling",
+    "type": "person",
+    "image_search_query": "JK Rowling"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "JK Rowling",
-        "type": "person",
+    "category": "business",
+    "subcategory": "publishing",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "JK Rowling",
+      "Harry Potter",
+      "publishing"
+    ],
+    "classification_reason": "JK Rowling is the central figure in the article, focusing on her involvement in the Harry Potter series.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "JK Rowling on Harry Potter TV Series",
+    "caption": "JK Rowling discusses the new Harry Potter TV series and the importance of the franchise.",
+    "hashtags": [
+      "#JKRowling",
+      "#HarryPotter",
+      "#publishing"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "JK Rowling on Harry Potter TV Series",
+        "text": "JK Rowling discusses the new Harry Potter TV series and the importance of the franchise.",
         "image_search_query": "JK Rowling"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "publishing",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "JK Rowling",
-            "Harry Potter",
-            "publishing"
-        ],
-        "classification_reason": "JK Rowling is the central figure in the article, focusing on her involvement in the Harry Potter series.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "JK Rowling on Harry Potter TV Series",
-        "caption": "JK Rowling discusses the new Harry Potter TV series and the importance of the franchise.",
-        "hashtags": [
-            "#JKRowling",
-            "#HarryPotter",
-            "#publishing"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "JK Rowling on Harry Potter TV Series",
-                "text": "JK Rowling discusses the new Harry Potter TV series and the importance of the franchise.",
-                "image_search_query": "JK Rowling"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Harry Potter Series",
-                "text": "JK Rowling's seven Harry Potter stories are being turned into TV series, starting with The Philosopher's Stone.",
-                "image_search_query": "JK Rowling, Harry Potter United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The New Series",
-                "text": "The new series includes new plot lines and corners of Hogwarts, with adaptations of stories not in the books.",
-                "image_search_query": "JK Rowling, Harry Potter, new series United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-07T01:20:04+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Harry Potter Series",
+        "text": "JK Rowling's seven Harry Potter stories are being turned into TV series, starting with The Philosopher's Stone.",
+        "image_search_query": "JK Rowling, Harry Potter United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The New Series",
+        "text": "The new series includes new plot lines and corners of Hogwarts, with adaptations of stories not in the books.",
+        "image_search_query": "JK Rowling, Harry Potter, new series United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-07T01:20:04+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/0848c223f1b11cbc/video.mp4"
 }

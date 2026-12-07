@@ -1,0 +1,75 @@
+{
+  "news_id": "d9e7646d830c6a25",
+  "title": "New Yorkers March to Honor Immigrant Chef Killed in Subway Attack",
+  "main_subject": {
+    "name": "Liang Jie Cai",
+    "type": "person",
+    "image_search_query": "Liang Jie Cai"
+  },
+  "category": "business",
+  "tags": [
+    "Asian American",
+    "Asian immigrant",
+    "hate crime",
+    "justice"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T16:45:33+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "New Yorkers March to Honor Immigrant Chef Killed in Subway",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Liang Jie Cai"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Relevant Context",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Liang Jie Cai killed in subway attack United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Important Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Three teenagers arrested for attack United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}
