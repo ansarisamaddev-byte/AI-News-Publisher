@@ -1,63 +1,66 @@
 {
-    "news_id": "49da557deb91c6cb",
+  "news_id": "49da557deb91c6cb",
+  "country": "NIGERIA",
+  "main_subject": {
+    "name": "Berom Youth Moulders Association",
+    "type": "organization",
+    "image_search_query": "Berom Youth Moulders Association"
+  },
+  "classification": {
     "country": "NIGERIA",
-    "main_subject": {
-        "name": "Berom Youth Moulders Association",
-        "type": "organization",
+    "category": "politics",
+    "subcategory": "ethnic and religious conflicts",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Middle Belt of Nigeria",
+    "tags": [
+      "ethnic conflict",
+      "religious conflict",
+      "security challenges"
+    ],
+    "classification_reason": "The article discusses ongoing ethnic and religious conflicts in Nigeria's Middle Belt, with the Berom Youth Moulders Association being a key player in the conflict.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Berom Youth Moulders Association Responds to Attacks",
+    "caption": "The Berom Youth Moulders Association (BYM) has accused Fulani herders of attacking members of their community, leading to casualties and destruction of properties.",
+    "hashtags": [
+      "#NigerianConflict",
+      "#EthnicTensions",
+      "#ReligiousTensions"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Berom Youth Moulders Association Responds to Attacks",
+        "text": "The Berom Youth Moulders Association (BYM) has accused Fulani herders of attacking members of their community, leading to casualties and destruction of properties.",
         "image_search_query": "Berom Youth Moulders Association"
-    },
-    "classification": {
-        "country": "NIGERIA",
-        "category": "politics",
-        "subcategory": "ethnic and religious conflicts",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Middle Belt of Nigeria",
-        "tags": [
-            "ethnic conflict",
-            "religious conflict",
-            "security challenges"
-        ],
-        "classification_reason": "The article discusses ongoing ethnic and religious conflicts in Nigeria's Middle Belt, with the Berom Youth Moulders Association being a key player in the conflict.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Berom Youth Moulders Association Responds to Attacks",
-        "caption": "The Berom Youth Moulders Association (BYM) has accused Fulani herders of attacking members of their community, leading to casualties and destruction of properties.",
-        "hashtags": [
-            "#NigerianConflict",
-            "#EthnicTensions",
-            "#ReligiousTensions"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Berom Youth Moulders Association Responds to Attacks",
-                "text": "The Berom Youth Moulders Association (BYM) has accused Fulani herders of attacking members of their community, leading to casualties and destruction of properties.",
-                "image_search_query": "Berom Youth Moulders Association"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Attacks on Villages",
-                "text": "The attacks have spread across at least 11 villages in Nigeria's central Plateau State, leaving houses destroyed and residents fleeing their homes.",
-                "image_search_query": "Attacks on Villages Nigeria"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Perpetrators and Victims",
-                "text": "The attacks are believed to have been carried out by Fulani herders, with the Berom Youth Moulders Association accusing them of attacking members of their community.",
-                "image_search_query": "Perpetrators and Victims Nigeria"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T17:18:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Attacks on Villages",
+        "text": "The attacks have spread across at least 11 villages in Nigeria's central Plateau State, leaving houses destroyed and residents fleeing their homes.",
+        "image_search_query": "Attacks on Villages Nigeria"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Perpetrators and Victims",
+        "text": "The attacks are believed to have been carried out by Fulani herders, with the Berom Youth Moulders Association accusing them of attacking members of their community.",
+        "image_search_query": "Perpetrators and Victims Nigeria"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T17:18:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-06/49da557deb91c6cb/video.mp4"
 }

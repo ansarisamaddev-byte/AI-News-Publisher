@@ -1,63 +1,66 @@
 {
-    "news_id": "8506ae9e444a904e",
+  "news_id": "8506ae9e444a904e",
+  "country": "IRAN",
+  "main_subject": {
+    "name": "Iran",
+    "type": "other",
+    "image_search_query": "Iran"
+  },
+  "classification": {
     "country": "IRAN",
-    "main_subject": {
-        "name": "Iran",
-        "type": "other",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "Iran",
+    "tags": [
+      "Iran",
+      "technology",
+      "politics"
+    ],
+    "classification_reason": "The article discusses the launch of a programme allowing women to receive a motorcycle licence in Iran, with conditions related to hijab and engine capacity.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Iran Launches Motorcycle Licence Programme for Women",
+    "caption": "Iran has officially launched a programme allowing women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
+    "hashtags": [
+      "#Iran",
+      "#WomenMotorcycle",
+      "#HijabRule"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Iran Launches Motorcycle Licence Programme for Women",
+        "text": "Iran has officially launched a programme allowing women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
         "image_search_query": "Iran"
-    },
-    "classification": {
-        "country": "IRAN",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "Iran",
-        "tags": [
-            "Iran",
-            "technology",
-            "politics"
-        ],
-        "classification_reason": "The article discusses the launch of a programme allowing women to receive a motorcycle licence in Iran, with conditions related to hijab and engine capacity.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Iran Launches Motorcycle Licence Programme for Women",
-        "caption": "Iran has officially launched a programme allowing women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
-        "hashtags": [
-            "#Iran",
-            "#WomenMotorcycle",
-            "#HijabRule"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Iran Launches Motorcycle Licence Programme for Women",
-                "text": "Iran has officially launched a programme allowing women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
-                "image_search_query": "Iran"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Programme Details",
-                "text": "The programme allows women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
-                "image_search_query": "Iran motorcycle licence programme details"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The programme has sparked debate and controversy in Iran, with some women feeling empowered and others feeling restricted.",
-                "image_search_query": "Iran motorcycle licence programme impact"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T16:45:42+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Programme Details",
+        "text": "The programme allows women to receive a motorcycle licence, with conditions related to hijab and engine capacity.",
+        "image_search_query": "Iran motorcycle licence programme details"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The programme has sparked debate and controversy in Iran, with some women feeling empowered and others feeling restricted.",
+        "image_search_query": "Iran motorcycle licence programme impact"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T16:45:42+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-06/8506ae9e444a904e/video.mp4"
 }

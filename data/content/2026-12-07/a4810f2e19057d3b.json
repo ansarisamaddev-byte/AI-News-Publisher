@@ -1,63 +1,66 @@
 {
-    "news_id": "a4810f2e19057d3b",
+  "news_id": "a4810f2e19057d3b",
+  "country": "GAMBIA",
+  "main_subject": {
+    "name": "Adama Barrow",
+    "type": "person",
+    "image_search_query": "Adama Barrow"
+  },
+  "classification": {
     "country": "GAMBIA",
-    "main_subject": {
-        "name": "Adama Barrow",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "elections",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Gambia",
+    "tags": [
+      "elections",
+      "Gambia",
+      "president"
+    ],
+    "classification_reason": "Adama Barrow is the central figure in the article, focusing on his election as the new president of the Gambia.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Gambian President Adama Barrow Wins Third Term",
+    "caption": "Adama Barrow, the new president of the Gambia, narrowly beats his main rival and former vice-president Ousainu Darboe.",
+    "hashtags": [
+      "#GambianElection",
+      "#AdamaBarrow",
+      "#OusainuDarboe"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Gambian President Adama Barrow Wins Third Term",
+        "text": "Adama Barrow, the new president of the Gambia, narrowly beats his main rival and former vice-president Ousainu Darboe.",
         "image_search_query": "Adama Barrow"
-    },
-    "classification": {
-        "country": "GAMBIA",
-        "category": "politics",
-        "subcategory": "elections",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Gambia",
-        "tags": [
-            "elections",
-            "Gambia",
-            "president"
-        ],
-        "classification_reason": "Adama Barrow is the central figure in the article, focusing on his election as the new president of the Gambia.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Gambian President Adama Barrow Wins Third Term",
-        "caption": "Adama Barrow, the new president of the Gambia, narrowly beats his main rival and former vice-president Ousainu Darboe.",
-        "hashtags": [
-            "#GambianElection",
-            "#AdamaBarrow",
-            "#OusainuDarboe"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Gambian President Adama Barrow Wins Third Term",
-                "text": "Adama Barrow, the new president of the Gambia, narrowly beats his main rival and former vice-president Ousainu Darboe.",
-                "image_search_query": "Adama Barrow"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Key Election Facts",
-                "text": "Adama Barrow, 61, narrowly beats Ousainu Darboe, 34.5%, to win the Gambia's third term as president.",
-                "image_search_query": "Gambia election results"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Barrow's Campaign",
-                "text": "Barrow's decision to seek a third term drew criticism. He pledged to introduce a two-term limit to prevent a rule similar to Yahya Jammeh's.",
-                "image_search_query": "Adama Barrow campaign Gambia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T18:53:33+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Key Election Facts",
+        "text": "Adama Barrow, 61, narrowly beats Ousainu Darboe, 34.5%, to win the Gambia's third term as president.",
+        "image_search_query": "Gambia election results"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Barrow's Campaign",
+        "text": "Barrow's decision to seek a third term drew criticism. He pledged to introduce a two-term limit to prevent a rule similar to Yahya Jammeh's.",
+        "image_search_query": "Adama Barrow campaign Gambia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T18:53:33+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-07/a4810f2e19057d3b/video.mp4"
 }

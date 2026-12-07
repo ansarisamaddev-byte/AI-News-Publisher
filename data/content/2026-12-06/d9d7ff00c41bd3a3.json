@@ -1,62 +1,65 @@
 {
-    "news_id": "d9d7ff00c41bd3a3",
+  "news_id": "d9d7ff00c41bd3a3",
+  "country": "US",
+  "main_subject": {
+    "name": "Chuck Schumer",
+    "type": "person",
+    "image_search_query": "Chuck Schumer"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Chuck Schumer",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "politician",
+      "senator",
+      "re-election"
+    ],
+    "classification_reason": "The article is primarily about Chuck Schumer, a prominent politician, and his decision not to seek re-election.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Chuck Schumer Declares He Will Not Seek Re-Election in 2028",
+    "caption": "Democratic Senator Chuck Schumer announces his decision not to seek re-election in 2028, marking the end of his tenure as Senate's majority leader.",
+    "hashtags": [
+      "#ChuckSchumer",
+      "#ReelectionDecision"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Chuck Schumer Declares He Will Not Seek Re-Election in 2028",
+        "text": "Democratic Senator Chuck Schumer announces his decision not to seek re-election in 2028, marking the end of his tenure as Senate's majority leader.",
         "image_search_query": "Chuck Schumer"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "politician",
-            "senator",
-            "re-election"
-        ],
-        "classification_reason": "The article is primarily about Chuck Schumer, a prominent politician, and his decision not to seek re-election.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Chuck Schumer Declares He Will Not Seek Re-Election in 2028",
-        "caption": "Democratic Senator Chuck Schumer announces his decision not to seek re-election in 2028, marking the end of his tenure as Senate's majority leader.",
-        "hashtags": [
-            "#ChuckSchumer",
-            "#ReelectionDecision"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Chuck Schumer Declares He Will Not Seek Re-Election in 2028",
-                "text": "Democratic Senator Chuck Schumer announces his decision not to seek re-election in 2028, marking the end of his tenure as Senate's majority leader.",
-                "image_search_query": "Chuck Schumer"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Context",
-                "text": "Democratic Senator Chuck Schumer, who has served in the Senate since 1974, announces his decision not to seek re-election in 2028. This marks the end of his tenure as Senate's majority leader.",
-                "image_search_query": "Democratic Senator Chuck Schumer United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Details",
-                "text": "The decision comes after Democratic victories in the 2022 midterm elections, leading to the Senate taking control of both the House and the Senate. This marks the end of Schumer's tenure as Senate's majority leader.",
-                "image_search_query": "Democratic victories, Senate control United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-06T18:02:44+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Context",
+        "text": "Democratic Senator Chuck Schumer, who has served in the Senate since 1974, announces his decision not to seek re-election in 2028. This marks the end of his tenure as Senate's majority leader.",
+        "image_search_query": "Democratic Senator Chuck Schumer United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Details",
+        "text": "The decision comes after Democratic victories in the 2022 midterm elections, leading to the Senate taking control of both the House and the Senate. This marks the end of Schumer's tenure as Senate's majority leader.",
+        "image_search_query": "Democratic victories, Senate control United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-06T18:02:44+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-06/d9d7ff00c41bd3a3/video.mp4"
 }
