@@ -1,0 +1,63 @@
+{
+    "news_id": "a02694a2cf602976",
+    "country": "NORTH KOREA",
+    "main_subject": {
+        "name": "North Korea",
+        "type": "other",
+        "image_search_query": "North Korea"
+    },
+    "classification": {
+        "country": "NORTH KOREA",
+        "category": "technology",
+        "subcategory": "mobile payments",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "North Korea",
+        "tags": [
+            "North Korea",
+            "mobile payments",
+            "tax system"
+        ],
+        "classification_reason": "The article discusses North Korea's mobile payments system for fundraising, which is a significant technological development in the country.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "North Koreans told to use app to donate for warships",
+        "caption": "North Koreans are told to use a mobile phone app to donate for warships, according to footage aired on North Korean state broadcaster Korean Central Television.",
+        "hashtags": [
+            "#NorthKorea",
+            "#mobilepayments",
+            "#warships"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "North Koreans told to use app to donate for warships",
+                "text": "North Koreans are told to use a mobile phone app to donate for warships, according to footage aired on North Korean state broadcaster Korean Central Television.",
+                "image_search_query": "North Korea"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "North Korea officially abolished its tax system in 1974, but in practice, the government imposes fundraising contributions on its citizens.",
+                "image_search_query": "North Korea tax system"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "Smartphones are a common sight in the capital Pyongyang - though the phones are heavily monitored by the government for illicit activities.",
+                "image_search_query": "North Korea smartphones"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-08T04:19:33+00:00"
+}

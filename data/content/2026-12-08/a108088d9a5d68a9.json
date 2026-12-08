@@ -1,0 +1,63 @@
+{
+    "news_id": "a108088d9a5d68a9",
+    "country": "UK",
+    "main_subject": {
+        "name": "Brad Smith",
+        "type": "person",
+        "image_search_query": "Brad Smith"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "UK",
+        "tags": [
+            "AI safety",
+            "Microsoft",
+            "regulation"
+        ],
+        "classification_reason": "Brad Smith is the main subject of the article, focusing on his warnings about AI safety and regulation.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Brad Smith Warns on AI Safety and Regulation",
+        "caption": "Brad Smith, Microsoft President, calls for urgent global action on AI safety and regulation.",
+        "hashtags": [
+            "#BradSmith",
+            "#AISafety",
+            "#Regulation"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Brad Smith Warns on AI Safety and Regulation",
+                "text": "Brad Smith, Microsoft President, calls for urgent global action on AI safety and regulation.",
+                "image_search_query": "Brad Smith"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Brad Smith's Warnings",
+                "text": "Brad Smith warns of AI risks and calls for global action.",
+                "image_search_query": "AI risks, global action United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Brad Smith's Recommendations",
+                "text": "Brad Smith recommends tighter regulation and controls for AI.",
+                "image_search_query": "tighter regulation, controls, AI United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-08T16:51:37+00:00"
+}
