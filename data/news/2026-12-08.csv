@@ -1,1 +1,1 @@
-news_id,title,description,url,source,country,published_at,category,subcategory,importance_score,relevance_score,selected_channels,classified,ai_done,image_done,post_done
+news_id,title,description,url,source,country,published_at,category,subcategory,importance_score,relevance_score,selected_channels,classified,ai_done,image_done,post_done,tags
