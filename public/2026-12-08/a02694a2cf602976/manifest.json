@@ -1,0 +1,74 @@
+{
+  "news_id": "a02694a2cf602976",
+  "title": "North Koreans told to use app to donate for warships",
+  "main_subject": {
+    "name": "North Korea",
+    "type": "other",
+    "image_search_query": "North Korea"
+  },
+  "category": "technology",
+  "tags": [
+    "North Korea",
+    "mobile payments",
+    "tax system"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T04:19:33+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "North Koreans told to use app to donate for warships",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "North Korea"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Relevant context",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "North Korea tax system"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Important details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "North Korea smartphones"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "news_id": "ff1d22b157083b40",
+  "title": "Molly Morse's seesaw marriage: How she balances career and family life",
+  "main_subject": {
+    "name": "Molly Morse",
+    "type": "person",
+    "image_search_query": "Molly Morse"
+  },
+  "category": "business",
+  "tags": [
+    "seesaw marriage",
+    "career balance",
+    "partnership"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T08:53:27+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Molly Morse's seesaw marriage: How she balances career and family",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Molly Morse"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "How they balance career and family life",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Sean working full-time United Kingdom"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why it matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Molly and Sean United Kingdom"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

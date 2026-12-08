@@ -1,63 +1,66 @@
 {
-    "news_id": "881b34dbb2639003",
+  "news_id": "881b34dbb2639003",
+  "country": "US",
+  "main_subject": {
+    "name": "Tim Teter",
+    "type": "person",
+    "image_search_query": "Tim Teter"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Tim Teter",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "company",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "Nvidia",
+      "technology",
+      "China"
+    ],
+    "classification_reason": "Tim Teter is the main subject of the article, a key figure in the Nvidia-China deal.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Tim Teter Testimony Reveals Nvidia's 'Non-Public' Agreement with China",
+    "caption": "Tim Teter, Nvidia's top lawyer, testified about a 'non-public' agreement with Chinese regulators.",
+    "hashtags": [
+      "#Nvidia",
+      "#China",
+      "#TimTeter"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Tim Teter Testimony Reveals Nvidia's 'Non-Public' Agreement with China",
+        "text": "Tim Teter, Nvidia's top lawyer, testified about a 'non-public' agreement with Chinese regulators.",
         "image_search_query": "Tim Teter"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "company",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "Nvidia",
-            "technology",
-            "China"
-        ],
-        "classification_reason": "Tim Teter is the main subject of the article, a key figure in the Nvidia-China deal.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Tim Teter Testimony Reveals Nvidia's 'Non-Public' Agreement with China",
-        "caption": "Tim Teter, Nvidia's top lawyer, testified about a 'non-public' agreement with Chinese regulators.",
-        "hashtags": [
-            "#Nvidia",
-            "#China",
-            "#TimTeter"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Tim Teter Testimony Reveals Nvidia's 'Non-Public' Agreement with China",
-                "text": "Tim Teter, Nvidia's top lawyer, testified about a 'non-public' agreement with Chinese regulators.",
-                "image_search_query": "Tim Teter"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Nvidia's Deal with China",
-                "text": "Nvidia acquired an Israeli firm, Mellanox, that did business in China, and agreed to 'non-public' conditions to win approval from Chinese regulators.",
-                "image_search_query": "Mellanox, China, regulators United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Teter's Testimony",
-                "text": "Tim Teter testified that Nvidia made a secret agreement with the Chinese Communist Party, and that he did not know of Jensen Huang's affair with Alice Huang until after the media reported about it.",
-                "image_search_query": "Tim Teter, Jensen Huang, Alice Huang United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-08T10:17:17+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Nvidia's Deal with China",
+        "text": "Nvidia acquired an Israeli firm, Mellanox, that did business in China, and agreed to 'non-public' conditions to win approval from Chinese regulators.",
+        "image_search_query": "Mellanox, China, regulators United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Teter's Testimony",
+        "text": "Tim Teter testified that Nvidia made a secret agreement with the Chinese Communist Party, and that he did not know of Jensen Huang's affair with Alice Huang until after the media reported about it.",
+        "image_search_query": "Tim Teter, Jensen Huang, Alice Huang United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T10:17:17+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-08/881b34dbb2639003/video.mp4"
 }

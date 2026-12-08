@@ -1,63 +1,66 @@
 {
-    "news_id": "35bebc41092bb514",
+  "news_id": "35bebc41092bb514",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Megaspeed",
+    "type": "company",
+    "image_search_query": "Megaspeed"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Megaspeed",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Singapore",
+    "tags": [
+      "Singaporean company",
+      "Nvidia chips",
+      "China"
+    ],
+    "classification_reason": "The article is centered around Megaspeed, a Singaporean company involved in the scandal surrounding Nvidia's executive.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Megaspeed Linked to Nvidia Chips Diversion",
+    "caption": "Singaporean firm Megaspeed is accused of illegally sending Nvidia chips to China.",
+    "hashtags": [
+      "#Megaspeed",
+      "#NvidiaChips",
+      "#China"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Megaspeed Linked to Nvidia Chips Diversion",
+        "text": "Singaporean firm Megaspeed is accused of illegally sending Nvidia chips to China.",
         "image_search_query": "Megaspeed"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Singapore",
-        "tags": [
-            "Singaporean company",
-            "Nvidia chips",
-            "China"
-        ],
-        "classification_reason": "The article is centered around Megaspeed, a Singaporean company involved in the scandal surrounding Nvidia's executive.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Megaspeed Linked to Nvidia Chips Diversion",
-        "caption": "Singaporean firm Megaspeed is accused of illegally sending Nvidia chips to China.",
-        "hashtags": [
-            "#Megaspeed",
-            "#NvidiaChips",
-            "#China"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Megaspeed Linked to Nvidia Chips Diversion",
-                "text": "Singaporean firm Megaspeed is accused of illegally sending Nvidia chips to China.",
-                "image_search_query": "Megaspeed"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Legal Filing",
-                "text": "US Department of Justice files new legal document alleging Megaspeed's involvement in Nvidia chip diversion.",
-                "image_search_query": "US Department of Justice India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Executive Allegation",
-                "text": "Executive from Megaspeed accused of working with Shuwei 'Sam' Shao to divert Nvidia chips into China.",
-                "image_search_query": "Shuwei 'Sam' Shao India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-08T17:10:12+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Legal Filing",
+        "text": "US Department of Justice files new legal document alleging Megaspeed's involvement in Nvidia chip diversion.",
+        "image_search_query": "US Department of Justice India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Executive Allegation",
+        "text": "Executive from Megaspeed accused of working with Shuwei 'Sam' Shao to divert Nvidia chips into China.",
+        "image_search_query": "Shuwei 'Sam' Shao India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T17:10:12+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-08/35bebc41092bb514/video.mp4"
 }

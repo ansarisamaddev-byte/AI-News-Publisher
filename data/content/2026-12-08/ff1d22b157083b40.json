@@ -1,63 +1,66 @@
 {
-    "news_id": "ff1d22b157083b40",
+  "news_id": "ff1d22b157083b40",
+  "country": "UK",
+  "main_subject": {
+    "name": "Molly Morse",
+    "type": "person",
+    "image_search_query": "Molly Morse"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Molly Morse",
-        "type": "person",
+    "category": "business",
+    "subcategory": "seesaw marriage",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "seesaw marriage",
+      "career balance",
+      "partnership"
+    ],
+    "classification_reason": "The article is centered around Molly Morse and her seesaw marriage arrangement with her husband Sean.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Molly Morse's seesaw marriage: How she balances career and family life",
+    "caption": "Molly Morse, a 37-year-old businesswoman, and her husband Sean, a 42-year-old sales manager, have a seesaw marriage arrangement where they take turns focusing on their careers. Molly runs Recess, an online marketplace for after-school care and holiday clubs, while Sean works full-time in a sales job.",
+    "hashtags": [
+      "#seesawmarriage",
+      "#careerbalance",
+      "#partnership"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Molly Morse's seesaw marriage: How she balances career and family",
+        "text": "Molly Morse, a 37-year-old businesswoman, and her husband Sean, a 42-year-old sales manager, have a seesaw marriage arrangement where they take turns focusing on their careers. Molly runs Recess, an online marketplace for after-school care",
         "image_search_query": "Molly Morse"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "seesaw marriage",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "seesaw marriage",
-            "career balance",
-            "partnership"
-        ],
-        "classification_reason": "The article is centered around Molly Morse and her seesaw marriage arrangement with her husband Sean.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Molly Morse's seesaw marriage: How she balances career and family life",
-        "caption": "Molly Morse, a 37-year-old businesswoman, and her husband Sean, a 42-year-old sales manager, have a seesaw marriage arrangement where they take turns focusing on their careers. Molly runs Recess, an online marketplace for after-school care and holiday clubs, while Sean works full-time in a sales job.",
-        "hashtags": [
-            "#seesawmarriage",
-            "#careerbalance",
-            "#partnership"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Molly Morse's seesaw marriage: How she balances career and family",
-                "text": "Molly Morse, a 37-year-old businesswoman, and her husband Sean, a 42-year-old sales manager, have a seesaw marriage arrangement where they take turns focusing on their careers. Molly runs Recess, an online marketplace for after-school care",
-                "image_search_query": "Molly Morse"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "How they balance career and family life",
-                "text": "Molly runs Recess, an online marketplace for after-school care and holiday clubs, while Sean works full-time in a sales job.",
-                "image_search_query": "Sean working full-time United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why it matters",
-                "text": "Molly believes that seesaw marriages can be tough for many couples, but she and her husband have found a way to maintain balance.",
-                "image_search_query": "Molly and Sean United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-08T08:53:27+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "How they balance career and family life",
+        "text": "Molly runs Recess, an online marketplace for after-school care and holiday clubs, while Sean works full-time in a sales job.",
+        "image_search_query": "Sean working full-time United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why it matters",
+        "text": "Molly believes that seesaw marriages can be tough for many couples, but she and her husband have found a way to maintain balance.",
+        "image_search_query": "Molly and Sean United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T08:53:27+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-08/ff1d22b157083b40/video.mp4"
 }
