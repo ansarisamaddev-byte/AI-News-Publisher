@@ -1,0 +1,63 @@
+{
+    "news_id": "6d0092230c09a859",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Tropical Cyclones",
+        "type": "other",
+        "image_search_query": "Tropical Cyclones"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "science",
+        "subcategory": "weather",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Indian Ocean",
+        "tags": [
+            "tropical cyclones",
+            "Indian Ocean",
+            "weather"
+        ],
+        "classification_reason": "The article discusses rare twin tropical cyclones in the Indian Ocean, which is a scientific and weather-related topic.",
+        "selected_channels": [
+            "science-news"
+        ]
+    },
+    "content": {
+        "title": "Rare Twin Tropical Cyclones Form in Indian Ocean",
+        "caption": "Rare twin tropical cyclones have formed in the Indian Ocean, with Bertrand being the stronger storm.",
+        "hashtags": [
+            "#tropicalcyclones",
+            "#IndianOcean",
+            "#weather"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rare Twin Tropical Cyclones Form in Indian Ocean",
+                "text": "Rare twin tropical cyclones have formed in the Indian Ocean, with Bertrand being the stronger storm.",
+                "image_search_query": "Tropical Cyclones"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Formation of Tropical Cyclones",
+                "text": "The formation of tropical cyclones in the Indian Ocean is a rare occurrence due to the storms being on opposite sides of the equator with their winds circulating in different directions.",
+                "image_search_query": "Formation of tropical cyclones in the Indian Ocean India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details of Bertrand and Kaani",
+                "text": "Bertrand is the stronger of the two storms, and will stay over the open waters of the Indian Ocean as it moves south-westwards. Kaani is forecast to track across the southern Maldives on Friday.",
+                "image_search_query": "Details of Bertrand and Kaani India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-09T13:41:24+00:00"
+}

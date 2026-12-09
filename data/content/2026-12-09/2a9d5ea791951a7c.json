@@ -1,0 +1,63 @@
+{
+    "news_id": "2a9d5ea791951a7c",
+    "country": "US",
+    "main_subject": {
+        "name": "Diana, Princess of Wales",
+        "type": "person",
+        "image_search_query": "Diana, Princess of Wales"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "fashion",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York City",
+        "tags": [
+            "fashion",
+            "royalty",
+            "auction"
+        ],
+        "classification_reason": "The article is about the iconic 'revenge dress' sold by Diana, Princess of Wales, which is a significant fashion and royalty event.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Diana, Princess of Wales' 'Revenge Dress' Sold for $5.8m",
+        "caption": "The iconic 'revenge dress' worn by Diana, Princess of Wales, sold for $5.8m at auction in New York City.",
+        "hashtags": [
+            "#DianaRevengeDress",
+            "#FashionAuction",
+            "#PrincessWales"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Diana, Princess of Wales' 'Revenge Dress' Sold for $5.8m",
+                "text": "The iconic 'revenge dress' worn by Diana, Princess of Wales, sold for $5.8m at auction in New York City.",
+                "image_search_query": "Diana, Princess of Wales"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The 'Revenge Dress'",
+                "text": "The iconic 'revenge dress' worn by Diana, Princess of Wales, was a strapless evening dress.",
+                "image_search_query": "Diana Princess of Wales dress United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Event",
+                "text": "The dress was worn by Diana to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+                "image_search_query": "Diana Princess of Wales Prince Charles United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-09T16:55:04+00:00"
+}
