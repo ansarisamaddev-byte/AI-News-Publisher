@@ -1,0 +1,72 @@
+{
+  "news_id": "f9e09f50a23d32d3",
+  "title": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "category": "politics",
+  "tags": [
+    "Israeli politician"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T18:53:01+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gadi Eisenkot"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Key Coalition Agreement",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Israeli coalition agreements Israel"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Israel's Government",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Israeli government impact Israel"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

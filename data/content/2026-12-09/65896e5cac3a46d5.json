@@ -1,63 +1,66 @@
 {
-    "news_id": "65896e5cac3a46d5",
+  "news_id": "65896e5cac3a46d5",
+  "country": "GERMANY",
+  "main_subject": {
+    "name": "Ulrich Siegmund",
+    "type": "person",
+    "image_search_query": "Ulrich Siegmund"
+  },
+  "classification": {
     "country": "GERMANY",
-    "main_subject": {
-        "name": "Ulrich Siegmund",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "far-right",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Eastern Germany",
+    "tags": [
+      "far-right",
+      "politics",
+      "Germany"
+    ],
+    "classification_reason": "The article is about Ulrich Siegmund, the state premier of Saxony-Anhalt, who took control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Ulrich Siegmund Takes Control of Far-Right AfD in Saxony-Anhalt",
+    "caption": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
+    "hashtags": [
+      "#UlrichSiegmund",
+      "#AfD",
+      "#SaxonyAnhalt"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ulrich Siegmund Takes Control of Far-Right AfD in Saxony-Anhalt",
+        "text": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
         "image_search_query": "Ulrich Siegmund"
-    },
-    "classification": {
-        "country": "GERMANY",
-        "category": "politics",
-        "subcategory": "far-right",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Eastern Germany",
-        "tags": [
-            "far-right",
-            "politics",
-            "Germany"
-        ],
-        "classification_reason": "The article is about Ulrich Siegmund, the state premier of Saxony-Anhalt, who took control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Ulrich Siegmund Takes Control of Far-Right AfD in Saxony-Anhalt",
-        "caption": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
-        "hashtags": [
-            "#UlrichSiegmund",
-            "#AfD",
-            "#SaxonyAnhalt"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ulrich Siegmund Takes Control of Far-Right AfD in Saxony-Anhalt",
-                "text": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken control of the far-right AfD party in the eastern state of Saxony-Anhalt.",
-                "image_search_query": "Ulrich Siegmund"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "AfD Wins Control in Saxony-Anhalt",
-                "text": "The far-right AfD party has won control of Saxony-Anhalt, the eastern state of Germany.",
-                "image_search_query": "AfD wins control Germany"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Siegmund's Government Takes Office",
-                "text": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken office with the far-right AfD party in the eastern state of Saxony-Anhalt.",
-                "image_search_query": "Siegmund takes office Germany"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T15:45:58+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "AfD Wins Control in Saxony-Anhalt",
+        "text": "The far-right AfD party has won control of Saxony-Anhalt, the eastern state of Germany.",
+        "image_search_query": "AfD wins control Germany"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Siegmund's Government Takes Office",
+        "text": "Ulrich Siegmund, the state premier of Saxony-Anhalt, has taken office with the far-right AfD party in the eastern state of Saxony-Anhalt.",
+        "image_search_query": "Siegmund takes office Germany"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T15:45:58+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-09/65896e5cac3a46d5/video.mp4"
 }

@@ -1,63 +1,66 @@
 {
-    "news_id": "245c981f48d89547",
+  "news_id": "245c981f48d89547",
+  "country": "US",
+  "main_subject": {
+    "name": "Prof David Braun",
+    "type": "person",
+    "image_search_query": "Prof David Braun"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Prof David Braun",
-        "type": "person",
+    "category": "science",
+    "subcategory": "human evolution",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "human evolution",
+      "anthropology",
+      "early humans"
+    ],
+    "classification_reason": "The article is primarily about Prof David Braun's research on early human evolution and the discovery of stone tools used by early humans to butcher large animals like elephants.",
+    "selected_channels": [
+      "science-news"
+    ]
+  },
+  "content": {
+    "title": "Prof David Braun's Discovery of Stone Tools and Butchery",
+    "caption": "Prof David Braun leads a team of international researchers in Ethiopia that discovered the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
+    "hashtags": [
+      "#human_evolution",
+      "#anthropology",
+      "#early_humans"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Prof David Braun's Discovery of Stone Tools and Butchery",
+        "text": "Prof David Braun leads a team of international researchers in Ethiopia that discovered the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
         "image_search_query": "Prof David Braun"
-    },
-    "classification": {
-        "country": "US",
-        "category": "science",
-        "subcategory": "human evolution",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "human evolution",
-            "anthropology",
-            "early humans"
-        ],
-        "classification_reason": "The article is primarily about Prof David Braun's research on early human evolution and the discovery of stone tools used by early humans to butcher large animals like elephants.",
-        "selected_channels": [
-            "science-news"
-        ]
-    },
-    "content": {
-        "title": "Prof David Braun's Discovery of Stone Tools and Butchery",
-        "caption": "Prof David Braun leads a team of international researchers in Ethiopia that discovered the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
-        "hashtags": [
-            "#human_evolution",
-            "#anthropology",
-            "#early_humans"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Prof David Braun's Discovery of Stone Tools and Butchery",
-                "text": "Prof David Braun leads a team of international researchers in Ethiopia that discovered the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
-                "image_search_query": "Prof David Braun"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Discovery",
-                "text": "The discovery was made in Ethiopia and involved the analysis of stone tools and marks on animal bones and surrounding stone tools.",
-                "image_search_query": "stone tools, animal bones, stone tools United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Significance",
-                "text": "The discovery provides a rare window into the lives of early humans and shows how co-operation and the use of technology, in a basic form, were important even for the earliest humans.",
-                "image_search_query": "human evolution, early humans, co-operation United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T16:15:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Discovery",
+        "text": "The discovery was made in Ethiopia and involved the analysis of stone tools and marks on animal bones and surrounding stone tools.",
+        "image_search_query": "stone tools, animal bones, stone tools United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Significance",
+        "text": "The discovery provides a rare window into the lives of early humans and shows how co-operation and the use of technology, in a basic form, were important even for the earliest humans.",
+        "image_search_query": "human evolution, early humans, co-operation United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T16:15:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-09/245c981f48d89547/video.mp4"
 }

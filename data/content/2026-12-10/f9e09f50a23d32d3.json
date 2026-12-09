@@ -1,60 +1,63 @@
 {
-    "news_id": "f9e09f50a23d32d3",
+  "news_id": "f9e09f50a23d32d3",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Gadi Eisenkot",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "Israeli politician"
+    ],
+    "classification_reason": "Gadi Eisenkot is the central figure in the article, representing the main subject of the news story.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
+    "caption": "Israeli opposition leader Gadi Eisenkot signs a coalition agreement with the United Torah Judaism party, expanding his minority government.",
+    "hashtags": [
+      "#IsraeliPolitics",
+      "#GadiEisenkot"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
+        "text": "Israeli opposition leader Gadi Eisenkot signs a coalition agreement with the United Torah Judaism party, expanding his minority government.",
         "image_search_query": "Gadi Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "Israeli politician"
-        ],
-        "classification_reason": "Gadi Eisenkot is the central figure in the article, representing the main subject of the news story.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
-        "caption": "Israeli opposition leader Gadi Eisenkot signs a coalition agreement with the United Torah Judaism party, expanding his minority government.",
-        "hashtags": [
-            "#IsraeliPolitics",
-            "#GadiEisenkot"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Gadi Eisenkot Announces Coalition Agreement with Ultra-Orthodox Party",
-                "text": "Israeli opposition leader Gadi Eisenkot signs a coalition agreement with the United Torah Judaism party, expanding his minority government.",
-                "image_search_query": "Gadi Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Key Coalition Agreement",
-                "text": "The coalition agreement includes commitments on security failures, military conscription, and the destruction of Hamas's military and governing capabilities in Gaza.",
-                "image_search_query": "Israeli coalition agreements Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Israel's Government",
-                "text": "The coalition agreement will strengthen Jewish settlements in the occupied West Bank and work actively to destroy Hamas's military and governing capabilities in Gaza.",
-                "image_search_query": "Israeli government impact Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T18:53:01+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Key Coalition Agreement",
+        "text": "The coalition agreement includes commitments on security failures, military conscription, and the destruction of Hamas's military and governing capabilities in Gaza.",
+        "image_search_query": "Israeli coalition agreements Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Israel's Government",
+        "text": "The coalition agreement will strengthen Jewish settlements in the occupied West Bank and work actively to destroy Hamas's military and governing capabilities in Gaza.",
+        "image_search_query": "Israeli government impact Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T18:53:01+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-10/f9e09f50a23d32d3/video.mp4"
 }
