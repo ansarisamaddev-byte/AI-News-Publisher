@@ -1,0 +1,74 @@
+{
+  "news_id": "87316a6794ea4314",
+  "title": "Ecuador's Government Launches Security Operation Against Drug Gangs",
+  "main_subject": {
+    "name": "Ecuador's government",
+    "type": "organization",
+    "image_search_query": "Ecuador's government"
+  },
+  "category": "business",
+  "tags": [
+    "security operations",
+    "drug trafficking",
+    "governance"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T10:18:59+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Ecuador's Government Launches Security Operation Against Drug Gangs",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ecuador's government"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Security Operation Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "details of security operation India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact and Consequences",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "impact and consequences of security operation India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a1f8/live/7949d580-f47c-11f1-a84a-317f12e8f123.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

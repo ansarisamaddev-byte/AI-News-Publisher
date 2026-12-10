@@ -1,0 +1,75 @@
+{
+  "news_id": "14b7715b6ea730d9",
+  "title": "Nairobi Water Warns of 'Day Zero' as Reservoirs Decline",
+  "main_subject": {
+    "name": "Nairobi Water",
+    "type": "company",
+    "image_search_query": "Nairobi Water"
+  },
+  "category": "technology",
+  "tags": [
+    "water supply",
+    "reservoirs",
+    "rivers",
+    "water rationing"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T11:18:16+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Nairobi Water Warns of 'Day Zero' as Reservoirs Decline",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Nairobi Water"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Reservoir Decline",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Nairobi Water reservoirs Kenya"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Water Shortage",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Nairobi Water rationing Kenya"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/3c05bff0-f48a-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}
