@@ -1,0 +1,63 @@
+{
+    "news_id": "87316a6794ea4314",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Ecuador's government",
+        "type": "organization",
+        "image_search_query": "Ecuador's government"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "security operations",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "Ecuador",
+        "tags": [
+            "security operations",
+            "drug trafficking",
+            "governance"
+        ],
+        "classification_reason": "The article discusses Ecuador's government's security operations against drug gangs, which is a significant business and governance issue.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ecuador's Government Launches Security Operation Against Drug Gangs",
+        "caption": "Ecuador's government launched a security operation against drug gangs after murder rates soared.",
+        "hashtags": [
+            "#SecurityOperation",
+            "#DrugGangs",
+            "#Governance"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ecuador's Government Launches Security Operation Against Drug Gangs",
+                "text": "Ecuador's government launched a security operation against drug gangs after murder rates soared.",
+                "image_search_query": "Ecuador's government"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Security Operation Details",
+                "text": "The government launched a security operation against drug gangs after murder rates soared.",
+                "image_search_query": "details of security operation India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact and Consequences",
+                "text": "The security operation had dismantled a 'torture centre' and accused the gang of feeding the bodies of people its members had killed to the animals.",
+                "image_search_query": "impact and consequences of security operation India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T10:18:59+00:00"
+}

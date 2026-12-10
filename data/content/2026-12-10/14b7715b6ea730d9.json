@@ -1,0 +1,64 @@
+{
+    "news_id": "14b7715b6ea730d9",
+    "country": "KENYA",
+    "main_subject": {
+        "name": "Nairobi Water",
+        "type": "company",
+        "image_search_query": "Nairobi Water"
+    },
+    "classification": {
+        "country": "KENYA",
+        "category": "technology",
+        "subcategory": "water supply",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Kenya",
+        "tags": [
+            "water supply",
+            "reservoirs",
+            "rivers",
+            "water rationing"
+        ],
+        "classification_reason": "The article is primarily about Nairobi Water, a water utility, and its water supply issues in Kenya.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Nairobi Water Warns of 'Day Zero' as Reservoirs Decline",
+        "caption": "Nairobi Water warns of a potential 'Day Zero' due to declining reservoirs and low inflows.",
+        "hashtags": [
+            "#NairobiWater",
+            "#DayZero",
+            "#WaterShortage"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Nairobi Water Warns of 'Day Zero' as Reservoirs Decline",
+                "text": "Nairobi Water warns of a potential 'Day Zero' due to declining reservoirs and low inflows.",
+                "image_search_query": "Nairobi Water"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Reservoir Decline",
+                "text": "Nairobi Water's main reservoir, Ndakaini Dam, is at 47.5% capacity, compared to 84% last year.",
+                "image_search_query": "Nairobi Water reservoirs Kenya"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Water Shortage",
+                "text": "The utility has introduced a new rationing scheme, allowing residents to receive water for up to 16 hours each week.",
+                "image_search_query": "Nairobi Water rationing Kenya"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T11:18:16+00:00"
+}

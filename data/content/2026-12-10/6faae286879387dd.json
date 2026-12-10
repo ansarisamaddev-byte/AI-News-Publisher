@@ -1,0 +1,63 @@
+{
+    "news_id": "6faae286879387dd",
+    "country": "SINGAPORE",
+    "main_subject": {
+        "name": "Singapore Changi Airport",
+        "type": "place",
+        "image_search_query": "Singapore Changi Airport"
+    },
+    "classification": {
+        "country": "SINGAPORE",
+        "category": "technology",
+        "subcategory": "security",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Singapore",
+        "tags": [
+            "airport",
+            "security",
+            "data theft"
+        ],
+        "classification_reason": "The article is primarily about a security incident at Singapore Changi Airport.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Singapore Changi Airport Data Theft: 1.7 Million Passengers Affected",
+        "caption": "Singapore Changi Airport warns passengers about a data theft incident affecting 1.7 million passengers.",
+        "hashtags": [
+            "#SingaporeChangi",
+            "#DataTheft",
+            "#PassengerSecurity"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Singapore Changi Airport Data Theft: 1.7 Million Passengers Affected",
+                "text": "Singapore Changi Airport warns passengers about a data theft incident affecting 1.7 million passengers.",
+                "image_search_query": "Singapore Changi Airport"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incident Details",
+                "text": "The data theft incident at Singapore Changi Airport affects 1.7 million passengers.",
+                "image_search_query": "data theft incident Singapore"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The incident has caused a data theft affecting 1.7 million passengers.",
+                "image_search_query": "impact of data theft Singapore"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T11:25:53+00:00"
+}

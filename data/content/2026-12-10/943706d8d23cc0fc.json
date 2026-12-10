@@ -1,0 +1,63 @@
+{
+    "news_id": "943706d8d23cc0fc",
+    "country": "US",
+    "main_subject": {
+        "name": "Zohran Mamdani",
+        "type": "person",
+        "image_search_query": "Zohran Mamdani"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York",
+        "tags": [
+            "politics",
+            "government",
+            "New York City"
+        ],
+        "classification_reason": "The article is about the New York City mayor's response to a subway attack and his apology.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "New York City Mayor Zohran Mamdani Apologises for Response to Subway Attack",
+        "caption": "New York City Mayor Zohran Mamdani apologises for his initial response to the deadly attack on a man on the city's subway system, according to Asian-American community leaders who met him privately on Wednesday.",
+        "hashtags": [
+            "#NewYorkCityMayor",
+            "#ZohranMamdani",
+            "#Apology"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "New York City Mayor Zohran Mamdani Apologises for Response to",
+                "text": "New York City Mayor Zohran Mamdani apologises for his initial response to the deadly attack on a man on the city's subway system, according to Asian-American community leaders who met him privately on Wednesday.",
+                "image_search_query": "Zohran Mamdani"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The mayor met with Asian-American community leaders on Wednesday evening to discuss his initial response to the attack.",
+                "image_search_query": "Asian-American community leaders United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "The attack occurred on 25 November, and the victim, Liang Jie Cai, died days later.",
+                "image_search_query": "Liang Jie Cai United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T10:27:49+00:00"
+}

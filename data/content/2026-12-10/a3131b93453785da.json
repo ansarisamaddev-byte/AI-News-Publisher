@@ -1,0 +1,63 @@
+{
+    "news_id": "a3131b93453785da",
+    "country": "US",
+    "main_subject": {
+        "name": "Vance",
+        "type": "person",
+        "image_search_query": "Vance"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "presidential primary",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Washington, DC",
+        "tags": [
+            "Vance",
+            "2028 presidential primary",
+            "Republican Party"
+        ],
+        "classification_reason": "The article is centered around Vice President JD Vance's statements after the 2022 midterm elections and the ongoing debate about his 2028 presidential candidacy.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Vance's Statements After Midterm Elections Spark Controversy",
+        "caption": "Vance's recent statements after the 2022 midterm elections have raised questions about his loyalty to President Trump and his stance on Israel.",
+        "hashtags": [
+            "#Vance2028",
+            "#2028presidentialprimary",
+            "#RepublicanParty"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Vance's Statements After Midterm Elections Spark Controversy",
+                "text": "Vance's recent statements after the 2022 midterm elections have raised questions about his loyalty to President Trump and his stance on Israel.",
+                "image_search_query": "Vance"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Controversial Statements",
+                "text": "Vance's statements include a post-election post blaming the Iran war and questioning US support for Israel.",
+                "image_search_query": "Vance 2022 statements United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The statements have raised concerns about Vance's loyalty to Trump and his stance on Israel, leading some to question his candidacy for the 2028 presidential race.",
+                "image_search_query": "Vance 2022 impact United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T00:30:51+00:00"
+}
