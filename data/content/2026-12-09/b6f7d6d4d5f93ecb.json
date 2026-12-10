@@ -1,0 +1,65 @@
+{
+    "news_id": "b6f7d6d4d5f93ecb",
+    "country": "IRAN",
+    "main_subject": {
+        "name": "Iran",
+        "type": "other",
+        "image_search_query": "Iran"
+    },
+    "classification": {
+        "country": "IRAN",
+        "category": "technology",
+        "subcategory": "energy",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Iran",
+        "tags": [
+            "Iran",
+            "gas infrastructure",
+            "flu outbreak",
+            "war"
+        ],
+        "classification_reason": "The article is primarily about Iran's energy crisis, including gas shortages, flu outbreak, and war with the US and Israel.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Iran's Energy Crisis: Gas Shortages, Flu Outbreak, and War",
+        "caption": "Iran faces severe energy shortages due to gas infrastructure attacks, flu outbreak, and ongoing war with the US and Israel.",
+        "hashtags": [
+            "#Iran",
+            "#EnergyShortages",
+            "#FluOutbreak",
+            "#War"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Iran's Energy Crisis: Gas Shortages, Flu Outbreak, and War",
+                "text": "Iran faces severe energy shortages due to gas infrastructure attacks, flu outbreak, and ongoing war with the US and Israel.",
+                "image_search_query": "Iran"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Gas Shortages",
+                "text": "Iran's gas infrastructure has been targeted by US and Israeli strikes, leading to severe shortages.",
+                "image_search_query": "Iran gas infrastructure attacks, flu outbreak, war"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Flu Outbreak",
+                "text": "The flu outbreak has exacerbated the energy crisis, with tens of millions of people observing impromptu shutdowns.",
+                "image_search_query": "Iran flu outbreak, gas shortages, war"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-09T12:49:43+00:00"
+}

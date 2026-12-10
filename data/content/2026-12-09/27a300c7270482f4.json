@@ -1,0 +1,61 @@
+{
+    "news_id": "27a300c7270482f4",
+    "country": "US",
+    "main_subject": {
+        "name": "Alexandria Ocasio-Cortez",
+        "type": "person",
+        "image_search_query": "Alexandria Ocasio-Cortez"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "politician",
+            "democratic congresswoman"
+        ],
+        "classification_reason": "Alexandria Ocasio-Cortez is the central figure in the article about her Senate run.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ocasio-Cortez Announces 2028 Senate Run",
+        "caption": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the US Senate seat that will be vacated by retiring Senator Chuck Schumer in 2028.",
+        "hashtags": [
+            "#OcasioCortez",
+            "#2028SenateRun"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ocasio-Cortez Announces 2028 Senate Run",
+                "text": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the US Senate seat that will be vacated by retiring Senator Chuck Schumer in 2028.",
+                "image_search_query": "Alexandria Ocasio-Cortez"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Ocasio-Cortez, 37, announced her candidacy for the US Senate seat that will be vacated by retiring Senator Chuck Schumer in 2028, countering prior speculation that she could run for president in two years.",
+                "image_search_query": "Ocasio-Cortez announces Senate run United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "Ocasio-Cortez's announcement signals a shift in the Democratic Party's strategy, as she is the youngest woman elected to the US Congress at 29 years old.",
+                "image_search_query": "Ocasio-Cortez's impact on Democratic Party United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-08T21:24:03+00:00"
+}
