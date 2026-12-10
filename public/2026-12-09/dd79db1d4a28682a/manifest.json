@@ -1,0 +1,72 @@
+{
+  "news_id": "dd79db1d4a28682a",
+  "title": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of one of Russia's deadliest attacks on Ukraine",
+  "main_subject": {
+    "name": "Sarah Rainsford",
+    "type": "person",
+    "image_search_query": "Sarah Rainsford"
+  },
+  "category": "business",
+  "tags": [
+    "BBC Eastern Europe correspondent"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T09:31:05+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Sarah Rainsford"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Tracing the victims",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "friends and relatives of those killed United Kingdom"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "The attack",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Komyshuvakha, Ukraine, Russian forces, bombs, underground school United Kingdom"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

@@ -1,63 +1,66 @@
 {
-    "news_id": "72e7b3cb4a532606",
+  "news_id": "72e7b3cb4a532606",
+  "country": "US",
+  "main_subject": {
+    "name": "Trump",
+    "type": "person",
+    "image_search_query": "Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Trump",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Washington, DC",
+    "tags": [
+      "president",
+      "AI",
+      "promenade"
+    ],
+    "classification_reason": "The article is about President Trump's plans for a promenade in Washington, DC, which is a significant business and technology-related initiative.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated Designs",
+    "caption": "President Trump has posted several AI-generated images of a proposed promenade connecting the Lincoln Memorial to the Potomac River in Washington DC. This is the latest of several projects he wants to build in the US capital.",
+    "hashtags": [
+      "#TrumpPromenade",
+      "#LincolnMemorial",
+      "#DCPlan"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated",
+        "text": "President Trump has posted several AI-generated images of a proposed promenade connecting the Lincoln Memorial to the Potomac River in Washington DC. This is the latest of several projects he wants to build in the",
         "image_search_query": "Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Washington, DC",
-        "tags": [
-            "president",
-            "AI",
-            "promenade"
-        ],
-        "classification_reason": "The article is about President Trump's plans for a promenade in Washington, DC, which is a significant business and technology-related initiative.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated Designs",
-        "caption": "President Trump has posted several AI-generated images of a proposed promenade connecting the Lincoln Memorial to the Potomac River in Washington DC. This is the latest of several projects he wants to build in the US capital.",
-        "hashtags": [
-            "#TrumpPromenade",
-            "#LincolnMemorial",
-            "#DCPlan"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated",
-                "text": "President Trump has posted several AI-generated images of a proposed promenade connecting the Lincoln Memorial to the Potomac River in Washington DC. This is the latest of several projects he wants to build in the",
-                "image_search_query": "Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Historic Plans vs. AI Designs",
-                "text": "This is the latest of several projects he wants to build in the US capital.",
-                "image_search_query": "historic plans AI designs United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "President Trump's Promenade Proposal",
-                "text": "In a post on Truth Social, Trump said the promenade was originally planned in 1902.",
-                "image_search_query": "President Trump 1902 promenade United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-08T22:09:55+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Historic Plans vs. AI Designs",
+        "text": "This is the latest of several projects he wants to build in the US capital.",
+        "image_search_query": "historic plans AI designs United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "President Trump's Promenade Proposal",
+        "text": "In a post on Truth Social, Trump said the promenade was originally planned in 1902.",
+        "image_search_query": "President Trump 1902 promenade United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T22:09:55+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-09/72e7b3cb4a532606/video.mp4"
 }

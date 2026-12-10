@@ -1,62 +1,65 @@
 {
-    "news_id": "8e959b660b7ea589",
+  "news_id": "8e959b660b7ea589",
+  "country": "US",
+  "main_subject": {
+    "name": "Alexandria Ocasio-Cortez",
+    "type": "person",
+    "image_search_query": "Alexandria Ocasio-Cortez"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Alexandria Ocasio-Cortez",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "Democratic Party",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "Democratic Party",
+      "New York",
+      "Congress"
+    ],
+    "classification_reason": "Alexandria Ocasio-Cortez is the central figure in the article, focusing on her political ambitions and the Democratic Party's leadership transition.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Alexandria Ocasio-Cortez Announces Senate Run",
+    "caption": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the Senate seat in New York.",
+    "hashtags": [
+      "#AlexandriaOcasioCortez",
+      "#SenateRun"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Alexandria Ocasio-Cortez Announces Senate Run",
+        "text": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the Senate seat in New York.",
         "image_search_query": "Alexandria Ocasio-Cortez"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "Democratic Party",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "Democratic Party",
-            "New York",
-            "Congress"
-        ],
-        "classification_reason": "Alexandria Ocasio-Cortez is the central figure in the article, focusing on her political ambitions and the Democratic Party's leadership transition.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Alexandria Ocasio-Cortez Announces Senate Run",
-        "caption": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the Senate seat in New York.",
-        "hashtags": [
-            "#AlexandriaOcasioCortez",
-            "#SenateRun"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Alexandria Ocasio-Cortez Announces Senate Run",
-                "text": "Democratic congresswoman Alexandria Ocasio-Cortez announces her candidacy for the Senate seat in New York.",
-                "image_search_query": "Alexandria Ocasio-Cortez"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Democratic Party Leadership Transition",
-                "text": "The Democratic Party is facing a leadership transition, with Senate Minority Leader Chuck Schumer announcing his retirement.",
-                "image_search_query": "Democratic Party leadership transition United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Ocasio-Cortez's Political Ambitions",
-                "text": "Alexandria Ocasio-Cortez, a 37-year-old congresswoman, announces her candidacy for the Senate seat in New York.",
-                "image_search_query": "Ocasio-Cortez political ambitions United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T02:54:35+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Democratic Party Leadership Transition",
+        "text": "The Democratic Party is facing a leadership transition, with Senate Minority Leader Chuck Schumer announcing his retirement.",
+        "image_search_query": "Democratic Party leadership transition United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Ocasio-Cortez's Political Ambitions",
+        "text": "Alexandria Ocasio-Cortez, a 37-year-old congresswoman, announces her candidacy for the Senate seat in New York.",
+        "image_search_query": "Ocasio-Cortez political ambitions United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T02:54:35+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-09/8e959b660b7ea589/video.mp4"
 }

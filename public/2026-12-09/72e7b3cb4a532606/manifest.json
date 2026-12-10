@@ -1,0 +1,74 @@
+{
+  "news_id": "72e7b3cb4a532606",
+  "title": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated Designs",
+  "main_subject": {
+    "name": "Trump",
+    "type": "person",
+    "image_search_query": "Trump"
+  },
+  "category": "business",
+  "tags": [
+    "president",
+    "AI",
+    "promenade"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-08T22:09:55+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Trump's Lincoln Memorial Promenade Proposal: A Century-Old Vision vs. AI-Generated",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Trump"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Historic Plans vs. AI Designs",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "historic plans AI designs United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "President Trump's Promenade Proposal",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "President Trump 1902 promenade United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

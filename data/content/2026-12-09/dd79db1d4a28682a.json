@@ -1,60 +1,63 @@
 {
-    "news_id": "dd79db1d4a28682a",
+  "news_id": "dd79db1d4a28682a",
+  "country": "UK",
+  "main_subject": {
+    "name": "Sarah Rainsford",
+    "type": "person",
+    "image_search_query": "Sarah Rainsford"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Sarah Rainsford",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "UK",
+    "tags": [
+      "BBC Eastern Europe correspondent"
+    ],
+    "classification_reason": "Sarah Rainsford is the BBC's Eastern Europe correspondent who covered the attack.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of one of Russia's deadliest attacks on Ukraine",
+    "caption": "Sarah Rainsford, BBC Eastern Europe correspondent, speaks to friends and relatives of those killed in the attack.",
+    "hashtags": [
+      "#BBCEasternEurope",
+      "#RussiaUkraineWar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of",
+        "text": "Sarah Rainsford, BBC Eastern Europe correspondent, speaks to friends and relatives of those killed in the attack.",
         "image_search_query": "Sarah Rainsford"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "UK",
-        "tags": [
-            "BBC Eastern Europe correspondent"
-        ],
-        "classification_reason": "Sarah Rainsford is the BBC's Eastern Europe correspondent who covered the attack.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of one of Russia's deadliest attacks on Ukraine",
-        "caption": "Sarah Rainsford, BBC Eastern Europe correspondent, speaks to friends and relatives of those killed in the attack.",
-        "hashtags": [
-            "#BBCEasternEurope",
-            "#RussiaUkraineWar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "BBC Eastern Europe correspondent Sarah Rainsford traces the victims of",
-                "text": "Sarah Rainsford, BBC Eastern Europe correspondent, speaks to friends and relatives of those killed in the attack.",
-                "image_search_query": "Sarah Rainsford"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Tracing the victims",
-                "text": "Sarah Rainsford speaks to friends and relatives of those killed in the attack.",
-                "image_search_query": "friends and relatives of those killed United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The attack",
-                "text": "The attack on Komyshuvakha, Ukraine, on 2 November, where Russian forces dropped multiple bombs directly on an underground school, resulted in at least 72 deaths.",
-                "image_search_query": "Komyshuvakha, Ukraine, Russian forces, bombs, underground school United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T09:31:05+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Tracing the victims",
+        "text": "Sarah Rainsford speaks to friends and relatives of those killed in the attack.",
+        "image_search_query": "friends and relatives of those killed United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The attack",
+        "text": "The attack on Komyshuvakha, Ukraine, on 2 November, where Russian forces dropped multiple bombs directly on an underground school, resulted in at least 72 deaths.",
+        "image_search_query": "Komyshuvakha, Ukraine, Russian forces, bombs, underground school United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-09T09:31:05+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-09/dd79db1d4a28682a/video.mp4"
 }
