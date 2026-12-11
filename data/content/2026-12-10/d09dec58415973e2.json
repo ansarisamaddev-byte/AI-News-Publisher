@@ -1,63 +1,66 @@
 {
-    "news_id": "d09dec58415973e2",
+  "news_id": "d09dec58415973e2",
+  "country": "RUSSIA",
+  "main_subject": {
+    "name": "Putin",
+    "type": "person",
+    "image_search_query": "Putin"
+  },
+  "classification": {
     "country": "RUSSIA",
-    "main_subject": {
-        "name": "Putin",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "foreign policy",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Russia",
+    "tags": [
+      "Putin",
+      "Ukraine",
+      "war"
+    ],
+    "classification_reason": "Putin is the central figure in the article, discussing the ongoing war in Ukraine and his stance on its resolution.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Putin's War Update: Conquest of Eastern Ukraine 'Inevitable' Amid Public Questions",
+    "caption": "Russia's President Vladimir Putin discusses the ongoing war in Ukraine and his stance on its resolution.",
+    "hashtags": [
+      "#Putin",
+      "#Ukraine",
+      "#War"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Putin's War Update: Conquest of Eastern Ukraine 'Inevitable' Amid Public",
+        "text": "Russia's President Vladimir Putin discusses the ongoing war in Ukraine and his stance on its resolution.",
         "image_search_query": "Putin"
-    },
-    "classification": {
-        "country": "RUSSIA",
-        "category": "politics",
-        "subcategory": "foreign policy",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Russia",
-        "tags": [
-            "Putin",
-            "Ukraine",
-            "war"
-        ],
-        "classification_reason": "Putin is the central figure in the article, discussing the ongoing war in Ukraine and his stance on its resolution.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Putin's War Update: Conquest of Eastern Ukraine 'Inevitable' Amid Public Questions",
-        "caption": "Russia's President Vladimir Putin discusses the ongoing war in Ukraine and his stance on its resolution.",
-        "hashtags": [
-            "#Putin",
-            "#Ukraine",
-            "#War"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Putin's War Update: Conquest of Eastern Ukraine 'Inevitable' Amid Public",
-                "text": "Russia's President Vladimir Putin discusses the ongoing war in Ukraine and his stance on its resolution.",
-                "image_search_query": "Putin"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Conquest of Eastern Ukraine 'Inevitable'",
-                "text": "Putin asserts that the conquest of the eastern Donbas region is 'inevitable' amidst public questions about the war's end.",
-                "image_search_query": "Putin, conquest, Donbas, Ukraine Russia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "War's Resolution",
-                "text": "Putin seeks to explain the reasons for the full-scale invasion and asserts that the conflict will end in a few months if Western sponsors stop supporting Ukraine.",
-                "image_search_query": "Putin, war, resolution, Ukraine Russia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T13:44:50+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Conquest of Eastern Ukraine 'Inevitable'",
+        "text": "Putin asserts that the conquest of the eastern Donbas region is 'inevitable' amidst public questions about the war's end.",
+        "image_search_query": "Putin, conquest, Donbas, Ukraine Russia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "War's Resolution",
+        "text": "Putin seeks to explain the reasons for the full-scale invasion and asserts that the conflict will end in a few months if Western sponsors stop supporting Ukraine.",
+        "image_search_query": "Putin, war, resolution, Ukraine Russia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T13:44:50+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-10/d09dec58415973e2/video.mp4"
 }
