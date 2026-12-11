@@ -1,0 +1,62 @@
+{
+    "news_id": "72478cf7fc76db50",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Zelensky",
+        "type": "person",
+        "image_search_query": "Zelensky"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "politics",
+        "subcategory": "war and conflict",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Ukraine",
+        "tags": [
+            "war",
+            "Ukraine",
+            "Zelensky"
+        ],
+        "classification_reason": "Zelensky is the central figure in the article, addressing the war and conflict in Ukraine.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Ukraine's President Zelensky Calls Russian Attacks on Buses 'Insane, Savage'",
+        "caption": "Ukraine's President Volodymyr Zelensky condemns Russian strikes on buses as 'insane' and 'savage'.",
+        "hashtags": [
+            "#Zelensky",
+            "#UkraineWar"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukraine's President Zelensky Calls Russian Attacks on Buses 'Insane, Savage'",
+                "text": "Ukraine's President Volodymyr Zelensky condemns Russian strikes on buses as 'insane' and 'savage'.",
+                "image_search_query": "Zelensky"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Russian Strikes",
+                "text": "Russian strikes on buses in Ukraine have killed 29 people, including three senior military officers.",
+                "image_search_query": "Russian strikes on buses Ukraine"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "Zelensky supports ceasefires proposed by the US president, but Russia has not commented.",
+                "image_search_query": "Ceasefires proposed by US president Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T22:21:56+00:00"
+}

@@ -1,0 +1,65 @@
+{
+    "news_id": "801e61d3358db9db",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Eritreans",
+        "type": "person",
+        "image_search_query": "Eritreans"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Horn of Africa",
+        "tags": [
+            "Eritreans",
+            "military service",
+            "draft",
+            "migrant crisis"
+        ],
+        "classification_reason": "The article primarily discusses Eritreans fleeing to the mountains due to military call-up efforts, which is a business and technology-related issue.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Eritreans Flee to the Mountains as Military Call-up Intensifies",
+        "caption": "Eritreans are fleeing to the mountains due to military call-up efforts, prompting a diplomatic row over migrant returns.",
+        "hashtags": [
+            "#Eritreans",
+            "#militarycallup",
+            "#draft",
+            "#migrantcrisis"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Eritreans Flee to the Mountains as Military Call-up Intensifies",
+                "text": "Eritreans are fleeing to the mountains due to military call-up efforts, prompting a diplomatic row over migrant returns.",
+                "image_search_query": "Eritreans"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Military Call-up Efforts",
+                "text": "The Eritrean authorities are doubling down on efforts to call up as many people as possible for active military service, prompting many to go into hiding to escape the draft.",
+                "image_search_query": "Military call-up efforts India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Migrant Crisis",
+                "text": "The military call-up efforts have prompted a diplomatic row over migrant returns, with Eritreans already leaving the country in droves and accounting for nearly one in six arrivals in the UK.",
+                "image_search_query": "Impact on migrant crisis India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T18:56:18+00:00"
+}
