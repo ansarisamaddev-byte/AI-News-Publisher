@@ -1,0 +1,63 @@
+{
+    "news_id": "47012cb6681a5784",
+    "country": "AUSTRALIA",
+    "main_subject": {
+        "name": "Sir Elton John",
+        "type": "person",
+        "image_search_query": "Sir Elton John"
+    },
+    "classification": {
+        "country": "AUSTRALIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Australia",
+        "tags": [
+            "music",
+            "AI",
+            "copyright"
+        ],
+        "classification_reason": "Sir Elton John's involvement in the music industry and his strong stance against AI training of copyrighted material.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Sir Elton John Calls for Change in Australia's Copyright Laws",
+        "caption": "Sir Elton John urges the Australian government to reconsider changes to copyright laws that would allow AI companies to train their models on copyrighted material without artists' permission.",
+        "hashtags": [
+            "#EltonJohn",
+            "#AIcopyright",
+            "#Australia"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Sir Elton John Calls for Change in Australia's Copyright Laws",
+                "text": "Sir Elton John urges the Australian government to reconsider changes to copyright laws that would allow AI companies to train their models on copyrighted material without artists' permission.",
+                "image_search_query": "Sir Elton John"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Sir Elton John, a prominent Australian artist, has called for changes to Australia's copyright laws to prevent AI companies from training their models on copyrighted material without artists' permission.",
+                "image_search_query": "Australian copyright laws Australia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "If changes to Australia's copyright laws are implemented, it would make it easier for AI companies to train their models on copyrighted material, potentially weakening copyright laws and limiting artists' control over their work.",
+                "image_search_query": "AI training on copyrighted material Australia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T19:28:58+00:00"
+}
