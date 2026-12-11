@@ -1,63 +1,66 @@
 {
-    "news_id": "1178ce5bc27c2669",
+  "news_id": "1178ce5bc27c2669",
+  "country": "RUSSIA",
+  "main_subject": {
+    "name": "Ukraine",
+    "type": "person",
+    "image_search_query": "Ukraine"
+  },
+  "classification": {
     "country": "RUSSIA",
-    "main_subject": {
-        "name": "Ukraine",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "war",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Russia",
+    "tags": [
+      "war",
+      "Russia",
+      "Ukraine"
+    ],
+    "classification_reason": "The article primarily discusses the conflict between Ukraine and Russia, focusing on the recent strikes and casualties.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Ukraine Strikes Taganrog, Killing 14, Authorities Say",
+    "caption": "Ukraine has carried out a deadly strike on the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
+    "hashtags": [
+      "#Ukraine",
+      "#Taganrog",
+      "#Russia"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ukraine Strikes Taganrog, Killing 14, Authorities Say",
+        "text": "Ukraine has carried out a deadly strike on the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
         "image_search_query": "Ukraine"
-    },
-    "classification": {
-        "country": "RUSSIA",
-        "category": "technology",
-        "subcategory": "war",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Russia",
-        "tags": [
-            "war",
-            "Russia",
-            "Ukraine"
-        ],
-        "classification_reason": "The article primarily discusses the conflict between Ukraine and Russia, focusing on the recent strikes and casualties.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Ukraine Strikes Taganrog, Killing 14, Authorities Say",
-        "caption": "Ukraine has carried out a deadly strike on the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
-        "hashtags": [
-            "#Ukraine",
-            "#Taganrog",
-            "#Russia"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ukraine Strikes Taganrog, Killing 14, Authorities Say",
-                "text": "Ukraine has carried out a deadly strike on the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
-                "image_search_query": "Ukraine"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Details of the Strike",
-                "text": "The strike targeted the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
-                "image_search_query": "Details of the strike Russia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact of the Strike",
-                "text": "The strike has significant implications for the ongoing conflict between Ukraine and Russia.",
-                "image_search_query": "Impact of the strike Russia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T19:23:11+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Details of the Strike",
+        "text": "The strike targeted the southern Russian city of Taganrog, killing 14 people and leaving 69 hospitalized.",
+        "image_search_query": "Details of the strike Russia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact of the Strike",
+        "text": "The strike has significant implications for the ongoing conflict between Ukraine and Russia.",
+        "image_search_query": "Impact of the strike Russia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T19:23:11+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/1178ce5bc27c2669/video.mp4"
 }

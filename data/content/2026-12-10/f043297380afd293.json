@@ -1,64 +1,67 @@
 {
-    "news_id": "f043297380afd293",
+  "news_id": "f043297380afd293",
+  "country": "US",
+  "main_subject": {
+    "name": "New York City",
+    "type": "place",
+    "image_search_query": "New York City"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "New York City",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "crime",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York City",
+    "tags": [
+      "crime",
+      "subway",
+      "transit",
+      "murder"
+    ],
+    "classification_reason": "The article is primarily about crime in New York City's transit system.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "New York City Subway Crime Rates Surge",
+    "caption": "New York City's subway system has experienced a significant increase in crime rates.",
+    "hashtags": [
+      "#NewYorkCity",
+      "#SubwayCrime",
+      "#CrimeRates"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "New York City Subway Crime Rates Surge",
+        "text": "New York City's subway system has experienced a significant increase in crime rates.",
         "image_search_query": "New York City"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "crime",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York City",
-        "tags": [
-            "crime",
-            "subway",
-            "transit",
-            "murder"
-        ],
-        "classification_reason": "The article is primarily about crime in New York City's transit system.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "New York City Subway Crime Rates Surge",
-        "caption": "New York City's subway system has experienced a significant increase in crime rates.",
-        "hashtags": [
-            "#NewYorkCity",
-            "#SubwayCrime",
-            "#CrimeRates"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "New York City Subway Crime Rates Surge",
-                "text": "New York City's subway system has experienced a significant increase in crime rates.",
-                "image_search_query": "New York City"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "The death of Liang Jie Cai, a 42-year-old Chinese immigrant, led to a renewed focus on crime in the city's transit system.",
-                "image_search_query": "Liang Jie Cai death United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The number of murders within the New York transit system has fluctuated over the last decade, with a significant increase in 2026.",
-                "image_search_query": "murders within transit system United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T16:46:44+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "The death of Liang Jie Cai, a 42-year-old Chinese immigrant, led to a renewed focus on crime in the city's transit system.",
+        "image_search_query": "Liang Jie Cai death United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The number of murders within the New York transit system has fluctuated over the last decade, with a significant increase in 2026.",
+        "image_search_query": "murders within transit system United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T16:46:44+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-10/f043297380afd293/video.mp4"
 }

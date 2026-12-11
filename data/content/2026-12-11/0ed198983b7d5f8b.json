@@ -1,63 +1,66 @@
 {
-    "news_id": "0ed198983b7d5f8b",
+  "news_id": "0ed198983b7d5f8b",
+  "country": "UK",
+  "main_subject": {
+    "name": "Steve Rosenberg",
+    "type": "person",
+    "image_search_query": "Steve Rosenberg"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Steve Rosenberg",
-        "type": "person",
+    "category": "business",
+    "subcategory": "press conference",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "Steve Rosenberg",
+      "BBC",
+      "Russia"
+    ],
+    "classification_reason": "Steve Rosenberg is the main subject of the article, a BBC journalist who was interviewed during the annual press conference with Vladimir Putin.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "BBC journalist Steve Rosenberg interviewed Putin in Russia",
+    "caption": "A BBC journalist, Steve Rosenberg, was interviewed by Vladimir Putin during the annual press conference in Russia.",
+    "hashtags": [
+      "#SteveRosenberg",
+      "#BBCRussia",
+      "#PutinPressConference"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "BBC journalist Steve Rosenberg interviewed Putin in Russia",
+        "text": "A BBC journalist, Steve Rosenberg, was interviewed by Vladimir Putin during the annual press conference in Russia.",
         "image_search_query": "Steve Rosenberg"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "press conference",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "Steve Rosenberg",
-            "BBC",
-            "Russia"
-        ],
-        "classification_reason": "Steve Rosenberg is the main subject of the article, a BBC journalist who was interviewed during the annual press conference with Vladimir Putin.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "BBC journalist Steve Rosenberg interviewed Putin in Russia",
-        "caption": "A BBC journalist, Steve Rosenberg, was interviewed by Vladimir Putin during the annual press conference in Russia.",
-        "hashtags": [
-            "#SteveRosenberg",
-            "#BBCRussia",
-            "#PutinPressConference"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "BBC journalist Steve Rosenberg interviewed Putin in Russia",
-                "text": "A BBC journalist, Steve Rosenberg, was interviewed by Vladimir Putin during the annual press conference in Russia.",
-                "image_search_query": "Steve Rosenberg"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Press conference details",
-                "text": "The annual press conference with Vladimir Putin was held in Russia, featuring a four-hour programme.",
-                "image_search_query": "annual press conference Vladimir Putin United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key interview details",
-                "text": "Steve Rosenberg was interviewed by Putin, who was relaxed and confident, despite the losses in Ukraine and economic pressure.",
-                "image_search_query": "Steve Rosenberg Putin United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T21:37:53+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Press conference details",
+        "text": "The annual press conference with Vladimir Putin was held in Russia, featuring a four-hour programme.",
+        "image_search_query": "annual press conference Vladimir Putin United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key interview details",
+        "text": "Steve Rosenberg was interviewed by Putin, who was relaxed and confident, despite the losses in Ukraine and economic pressure.",
+        "image_search_query": "Steve Rosenberg Putin United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T21:37:53+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/0ed198983b7d5f8b/video.mp4"
 }

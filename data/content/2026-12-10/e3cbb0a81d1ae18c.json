@@ -1,63 +1,66 @@
 {
-    "news_id": "e3cbb0a81d1ae18c",
+  "news_id": "e3cbb0a81d1ae18c",
+  "country": "CANADA",
+  "main_subject": {
+    "name": "Mark Carney",
+    "type": "person",
+    "image_search_query": "Mark Carney"
+  },
+  "classification": {
     "country": "CANADA",
-    "main_subject": {
-        "name": "Mark Carney",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "foreign intelligence",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Canada",
+    "tags": [
+      "foreign intelligence",
+      "spy service",
+      "Canadian security"
+    ],
+    "classification_reason": "Mark Carney is the Prime Minister of Canada and the main subject of the article.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Canada's Prime Minister Reveals Plans for First Ever Foreign Spy Service",
+    "caption": "Mark Carney, Prime Minister of Canada, discusses Canada's new foreign intelligence network.",
+    "hashtags": [
+      "#CanadaSpyService",
+      "#ForeignIntelligence",
+      "#CanadianSecurity"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Canada's Prime Minister Reveals Plans for First Ever Foreign Spy",
+        "text": "Mark Carney, Prime Minister of Canada, discusses Canada's new foreign intelligence network.",
         "image_search_query": "Mark Carney"
-    },
-    "classification": {
-        "country": "CANADA",
-        "category": "technology",
-        "subcategory": "foreign intelligence",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Canada",
-        "tags": [
-            "foreign intelligence",
-            "spy service",
-            "Canadian security"
-        ],
-        "classification_reason": "Mark Carney is the Prime Minister of Canada and the main subject of the article.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Canada's Prime Minister Reveals Plans for First Ever Foreign Spy Service",
-        "caption": "Mark Carney, Prime Minister of Canada, discusses Canada's new foreign intelligence network.",
-        "hashtags": [
-            "#CanadaSpyService",
-            "#ForeignIntelligence",
-            "#CanadianSecurity"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Canada's Prime Minister Reveals Plans for First Ever Foreign Spy",
-                "text": "Mark Carney, Prime Minister of Canada, discusses Canada's new foreign intelligence network.",
-                "image_search_query": "Mark Carney"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Canada's New Foreign Spy Service",
-                "text": "Canada is building its first ever foreign intelligence network to protect Canadians from threats abroad.",
-                "image_search_query": "Canada foreign spy service"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Details",
-                "text": "Canada is the only G7 country without a dedicated foreign human intelligence service and has relied on allies like the UK's MI6 and the CIA in the US.",
-                "image_search_query": "Canada foreign spy service details"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T18:01:01+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Canada's New Foreign Spy Service",
+        "text": "Canada is building its first ever foreign intelligence network to protect Canadians from threats abroad.",
+        "image_search_query": "Canada foreign spy service"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Details",
+        "text": "Canada is the only G7 country without a dedicated foreign human intelligence service and has relied on allies like the UK's MI6 and the CIA in the US.",
+        "image_search_query": "Canada foreign spy service details"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-10T18:01:01+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-10/e3cbb0a81d1ae18c/video.mp4"
 }
