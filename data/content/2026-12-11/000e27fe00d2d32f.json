@@ -1,61 +1,64 @@
 {
-    "news_id": "000e27fe00d2d32f",
+  "news_id": "000e27fe00d2d32f",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Maldives",
+    "type": "place",
+    "image_search_query": "Maldives"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Maldives",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "natural disaster",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "Indian Ocean",
+    "tags": [
+      "cyclone",
+      "disaster"
+    ],
+    "classification_reason": "The Maldives is a small island nation affected by a cyclone, which is a natural disaster.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Maldives Declares State of National Disaster After Cyclone Kaani",
+    "caption": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani, which hit the country on Friday.",
+    "hashtags": [
+      "#Maldives",
+      "#CycloneKaani"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Maldives Declares State of National Disaster After Cyclone Kaani",
+        "text": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani, which hit the country on Friday.",
         "image_search_query": "Maldives"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "natural disaster",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "Indian Ocean",
-        "tags": [
-            "cyclone",
-            "disaster"
-        ],
-        "classification_reason": "The Maldives is a small island nation affected by a cyclone, which is a natural disaster.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Maldives Declares State of National Disaster After Cyclone Kaani",
-        "caption": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani, which hit the country on Friday.",
-        "hashtags": [
-            "#Maldives",
-            "#CycloneKaani"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Maldives Declares State of National Disaster After Cyclone Kaani",
-                "text": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani, which hit the country on Friday.",
-                "image_search_query": "Maldives"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Cyclone Kaani Hits Maldives",
-                "text": "Cyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts.",
-                "image_search_query": "Cyclone Kaani Maldives India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Maldives",
-                "text": "Around 4,000 people were moved to temporary shelters while others were advised to stay indoors during the storm.",
-                "image_search_query": "Maldives Cyclone Kaani Impact India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T17:03:26+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Cyclone Kaani Hits Maldives",
+        "text": "Cyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts.",
+        "image_search_query": "Cyclone Kaani Maldives India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Maldives",
+        "text": "Around 4,000 people were moved to temporary shelters while others were advised to stay indoors during the storm.",
+        "image_search_query": "Maldives Cyclone Kaani Impact India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T17:03:26+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/000e27fe00d2d32f/video.mp4"
 }

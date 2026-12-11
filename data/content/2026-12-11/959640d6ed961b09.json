@@ -1,61 +1,64 @@
 {
-    "news_id": "959640d6ed961b09",
+  "news_id": "959640d6ed961b09",
+  "country": "UK",
+  "main_subject": {
+    "name": "Dan Johnson",
+    "type": "person",
+    "image_search_query": "Dan Johnson"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Dan Johnson",
-        "type": "person",
+    "category": "business",
+    "subcategory": "correspondent",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "correspondent",
+      "Ukraine"
+    ],
+    "classification_reason": "Dan Johnson is the primary news source and correspondent in the article.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Dan Johnson: Ukraine Correspondent Reports on Car Bomb Attack",
+    "caption": "Dan Johnson, Ukraine correspondent, reports on the car bomb attack that killed four people in Kyiv.",
+    "hashtags": [
+      "#DanJohnson",
+      "#UkraineCorrespondent"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Dan Johnson: Ukraine Correspondent Reports on Car Bomb Attack",
+        "text": "Dan Johnson, Ukraine correspondent, reports on the car bomb attack that killed four people in Kyiv.",
         "image_search_query": "Dan Johnson"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "correspondent",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "correspondent",
-            "Ukraine"
-        ],
-        "classification_reason": "Dan Johnson is the primary news source and correspondent in the article.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Dan Johnson: Ukraine Correspondent Reports on Car Bomb Attack",
-        "caption": "Dan Johnson, Ukraine correspondent, reports on the car bomb attack that killed four people in Kyiv.",
-        "hashtags": [
-            "#DanJohnson",
-            "#UkraineCorrespondent"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Dan Johnson: Ukraine Correspondent Reports on Car Bomb Attack",
-                "text": "Dan Johnson, Ukraine correspondent, reports on the car bomb attack that killed four people in Kyiv.",
-                "image_search_query": "Dan Johnson"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Car Bomb Attack",
-                "text": "A car bomb attack in Kyiv, Ukraine, killed four people and damaged surrounding buildings.",
-                "image_search_query": "car bomb attack in Kyiv United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Details",
-                "text": "Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk, and Maj Viktor Romaniuk were among the four killed.",
-                "image_search_query": "key details of the attack United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T16:43:48+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Car Bomb Attack",
+        "text": "A car bomb attack in Kyiv, Ukraine, killed four people and damaged surrounding buildings.",
+        "image_search_query": "car bomb attack in Kyiv United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Details",
+        "text": "Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk, and Maj Viktor Romaniuk were among the four killed.",
+        "image_search_query": "key details of the attack United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T16:43:48+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/959640d6ed961b09/video.mp4"
 }
