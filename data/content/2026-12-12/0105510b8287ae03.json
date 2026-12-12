@@ -1,0 +1,62 @@
+{
+    "news_id": "0105510b8287ae03",
+    "country": "CANADA",
+    "main_subject": {
+        "name": "Mark Carney",
+        "type": "person",
+        "image_search_query": "Mark Carney"
+    },
+    "classification": {
+        "country": "CANADA",
+        "category": "business",
+        "subcategory": "trade and diplomacy",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Canada",
+        "tags": [
+            "trade",
+            "diplomacy",
+            "Canada"
+        ],
+        "classification_reason": "Mark Carney is the Canadian Prime Minister who led the country's efforts to mend ties with India.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Mark Carney Leads Canada in Mending Ties with India",
+        "caption": "Mark Carney, Canadian Prime Minister, leads the country in repairing strained diplomatic and trade relations with India.",
+        "hashtags": [
+            "#MarkCarney",
+            "#CanadaIndiaTrade"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Mark Carney Leads Canada in Mending Ties with India",
+                "text": "Mark Carney, Canadian Prime Minister, leads the country in repairing strained diplomatic and trade relations with India.",
+                "image_search_query": "Mark Carney"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "India's Modi Begins Visit",
+                "text": "Indian Prime Minister Narendra Modi begins his first official visit to Canada since 2015, marking a major step in repairing the ruptured ties.",
+                "image_search_query": "Modi visit Canada"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Carney's Visit",
+                "text": "Carney visited India in March, where the two prime ministers agreed to push towards an economic partnership agreement by the end of this year.",
+                "image_search_query": "Carney visit India Canada"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T23:37:14+00:00"
+}

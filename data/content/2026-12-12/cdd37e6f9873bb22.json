@@ -1,0 +1,63 @@
+{
+    "news_id": "cdd37e6f9873bb22",
+    "country": "SPAIN",
+    "main_subject": {
+        "name": "Carles Puigdemont",
+        "type": "person",
+        "image_search_query": "Carles Puigdemont"
+    },
+    "classification": {
+        "country": "SPAIN",
+        "category": "politics",
+        "subcategory": "former separatist leader",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Barcelona, Spain",
+        "tags": [
+            "exile",
+            "Catalan independence",
+            "Spain"
+        ],
+        "classification_reason": "The article is primarily about Carles Puigdemont, a former separatist leader who returned to Spain after nine years of self-imposed exile.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Carles Puigdemont Returns to Spain After Nine Years of Exile",
+        "caption": "Former separatist leader Carles Puigdemont returns to Barcelona after nine years of self-imposed exile.",
+        "hashtags": [
+            "#CarlesPuigdemont",
+            "#Exile",
+            "#CatalanIndependence"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Carles Puigdemont Returns to Spain After Nine Years of Exile",
+                "text": "Former separatist leader Carles Puigdemont returns to Barcelona after nine years of self-imposed exile.",
+                "image_search_query": "Carles Puigdemont"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Puigdemont's Return",
+                "text": "Puigdemont returns to Barcelona after nine years of self-imposed exile, following Spain's Supreme Court ruling.",
+                "image_search_query": "Carles Puigdemont Supreme Court Spain"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Puigdemont's Journey",
+                "text": "Puigdemont's journey from self-imposed exile to return to Barcelona, including his support from supporters and his hopes for no-one having to return from exile again.",
+                "image_search_query": "Carles Puigdemont supporters Spain"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T12:33:50+00:00"
+}
