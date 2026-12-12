@@ -1,63 +1,66 @@
 {
-    "news_id": "50366b7f7c561a56",
+  "news_id": "50366b7f7c561a56",
+  "country": "US",
+  "main_subject": {
+    "name": "Donald Trump",
+    "type": "person",
+    "image_search_query": "Donald Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Donald Trump",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "USA",
+    "tags": [
+      "president",
+      "Ukraine",
+      "Russia",
+      "Trump"
+    ],
+    "classification_reason": "The article is primarily about the political actions of Donald Trump regarding the ceasefires in Ukraine and Russia.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "caption": "Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
+    "hashtags": [
+      "#TrumpCeasefires",
+      "#UkraineRussiaCeasefires"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ukraine and Russia signal support for Trump-backed Christmas and New",
+        "text": "Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
         "image_search_query": "Donald Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "USA",
-        "tags": [
-            "president",
-            "Ukraine",
-            "Russia",
-            "Trump"
-        ],
-        "classification_reason": "The article is primarily about the political actions of Donald Trump regarding the ceasefires in Ukraine and Russia.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "caption": "Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
-        "hashtags": [
-            "#TrumpCeasefires",
-            "#UkraineRussiaCeasefires"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ukraine and Russia signal support for Trump-backed Christmas and New",
-                "text": "Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
-                "image_search_query": "Donald Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant context",
-                "text": "Both Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
-                "image_search_query": "Ukraine, Russia, Trump, ceasefires United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important details",
-                "text": "Trump supported the ceasefires proposed by the American president, with Ukraine and Russia signaling their support for the ceasefire proposals.",
-                "image_search_query": "Trump, ceasefires, Ukraine, Russia United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T22:08:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant context",
+        "text": "Both Ukraine and Russia have signaled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump.",
+        "image_search_query": "Ukraine, Russia, Trump, ceasefires United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important details",
+        "text": "Trump supported the ceasefires proposed by the American president, with Ukraine and Russia signaling their support for the ceasefire proposals.",
+        "image_search_query": "Trump, ceasefires, Ukraine, Russia United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T22:08:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-12/50366b7f7c561a56/video.mp4"
 }

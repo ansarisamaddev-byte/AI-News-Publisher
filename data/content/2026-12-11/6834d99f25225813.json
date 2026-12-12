@@ -1,64 +1,67 @@
 {
-    "news_id": "6834d99f25225813",
+  "news_id": "6834d99f25225813",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Cubans",
+    "type": "person",
+    "image_search_query": "Cubans"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Cubans",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "mental health",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "cuba",
+      "mental health",
+      "covid-19",
+      "covid-19"
+    ],
+    "classification_reason": "The article discusses the mental health of Cubans during the US blockade and the impact on their physical and mental health.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Cubans' Mental Health at Breaking Point Amid US Blockade",
+    "caption": "Cubans struggle with food shortages, blackouts, and uncertainty over the future, leading to a mental health crisis.",
+    "hashtags": [
+      "#cubans",
+      "#mentalhealth",
+      "#covid19"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cubans' Mental Health at Breaking Point Amid US Blockade",
+        "text": "Cubans struggle with food shortages, blackouts, and uncertainty over the future, leading to a mental health crisis.",
         "image_search_query": "Cubans"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "mental health",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "cuba",
-            "mental health",
-            "covid-19",
-            "covid-19"
-        ],
-        "classification_reason": "The article discusses the mental health of Cubans during the US blockade and the impact on their physical and mental health.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Cubans' Mental Health at Breaking Point Amid US Blockade",
-        "caption": "Cubans struggle with food shortages, blackouts, and uncertainty over the future, leading to a mental health crisis.",
-        "hashtags": [
-            "#cubans",
-            "#mentalhealth",
-            "#covid19"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cubans' Mental Health at Breaking Point Amid US Blockade",
-                "text": "Cubans struggle with food shortages, blackouts, and uncertainty over the future, leading to a mental health crisis.",
-                "image_search_query": "Cubans"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Impact of US Blockade",
-                "text": "The US blockade on Cuba has worsened an already dire energy crisis, leading to blackouts and food shortages.",
-                "image_search_query": "US blockade, Cuba, blackouts, food shortages India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Mental Health Crisis",
-                "text": "Cubans are experiencing a mental health crisis due to the US blockade, food shortages, and blackouts.",
-                "image_search_query": "Cuban people, mental health, blackouts, food shortages India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T06:03:06+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Impact of US Blockade",
+        "text": "The US blockade on Cuba has worsened an already dire energy crisis, leading to blackouts and food shortages.",
+        "image_search_query": "US blockade, Cuba, blackouts, food shortages India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Mental Health Crisis",
+        "text": "Cubans are experiencing a mental health crisis due to the US blockade, food shortages, and blackouts.",
+        "image_search_query": "Cuban people, mental health, blackouts, food shortages India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T06:03:06+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/6834d99f25225813/video.mp4"
 }

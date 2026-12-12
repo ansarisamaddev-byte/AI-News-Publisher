@@ -1,63 +1,66 @@
 {
-    "news_id": "649407d2a7231464",
+  "news_id": "649407d2a7231464",
+  "country": "KENYA",
+  "main_subject": {
+    "name": "54gene",
+    "type": "company",
+    "image_search_query": "54gene"
+  },
+  "classification": {
     "country": "KENYA",
-    "main_subject": {
-        "name": "54gene",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "health-tech",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "",
+    "tags": [
+      "startup",
+      "Kenya",
+      "genetic research"
+    ],
+    "classification_reason": "The article is primarily about the startup 54gene, which is based in Kenya and focused on genetic research.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "54gene's Shutdown Leaves Africa's Biotechnology Sector in Jeopardy",
+    "caption": "A startup focused on genetic research in Kenya has shut down, leaving the biotechnology sector in Africa vulnerable.",
+    "hashtags": [
+      "#54gene",
+      "#KenyaStartup",
+      "#Biotechnology"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "54gene's Shutdown Leaves Africa's Biotechnology Sector in Jeopardy",
+        "text": "A startup focused on genetic research in Kenya has shut down, leaving the biotechnology sector in Africa vulnerable.",
         "image_search_query": "54gene"
-    },
-    "classification": {
-        "country": "KENYA",
-        "category": "technology",
-        "subcategory": "health-tech",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "",
-        "tags": [
-            "startup",
-            "Kenya",
-            "genetic research"
-        ],
-        "classification_reason": "The article is primarily about the startup 54gene, which is based in Kenya and focused on genetic research.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "54gene's Shutdown Leaves Africa's Biotechnology Sector in Jeopardy",
-        "caption": "A startup focused on genetic research in Kenya has shut down, leaving the biotechnology sector in Africa vulnerable.",
-        "hashtags": [
-            "#54gene",
-            "#KenyaStartup",
-            "#Biotechnology"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "54gene's Shutdown Leaves Africa's Biotechnology Sector in Jeopardy",
-                "text": "A startup focused on genetic research in Kenya has shut down, leaving the biotechnology sector in Africa vulnerable.",
-                "image_search_query": "54gene"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Startup's Focus",
-                "text": "54gene aimed to increase African representation in genetic research and develop medicines and treatments better suited to African populations.",
-                "image_search_query": "54gene genetic research African populations Kenya"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Shutdown",
-                "text": "54gene shut down operations in 2023, leaving thousands of employees without jobs, creditors unpaid, and investors facing losses.",
-                "image_search_query": "54gene Kenyan startup shutdown Kenya"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T04:57:17+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Startup's Focus",
+        "text": "54gene aimed to increase African representation in genetic research and develop medicines and treatments better suited to African populations.",
+        "image_search_query": "54gene genetic research African populations Kenya"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Shutdown",
+        "text": "54gene shut down operations in 2023, leaving thousands of employees without jobs, creditors unpaid, and investors facing losses.",
+        "image_search_query": "54gene Kenyan startup shutdown Kenya"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T04:57:17+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-11/649407d2a7231464/video.mp4"
 }
