@@ -1,0 +1,73 @@
+{
+  "news_id": "4170dbe39dfe476e",
+  "title": "Stray Kids Reflect on Nine Years in K-Pop",
+  "main_subject": {
+    "name": "Stray Kids",
+    "type": "person",
+    "image_search_query": "Stray Kids"
+  },
+  "category": "entertainment",
+  "tags": [
+    "K-pop",
+    "entertainment"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T23:09:01+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Stray Kids Reflect on Nine Years in K-Pop",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Stray Kids"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Stray Kids' Journey",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "K-pop, Stray Kids Korea"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Military Service",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Stray Kids, military service Korea"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5872/live/40800b20-f553-11f1-a3b0-edb0cfb0b68a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "cinema film entertainment"
+      }
+    }
+  ]
+}

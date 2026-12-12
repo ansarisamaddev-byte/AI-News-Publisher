@@ -1,0 +1,73 @@
+{
+  "news_id": "3dc512f6ed40f902",
+  "title": "Gotye Sues Doechii Over Sample from Somebody That I Used To Know",
+  "main_subject": {
+    "name": "Gotye",
+    "type": "person",
+    "image_search_query": "Gotye"
+  },
+  "category": "business",
+  "tags": [
+    "copyright infringement",
+    "music industry"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T07:42:08+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Gotye Sues Doechii Over Sample from Somebody That I Used",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gotye"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Sample from Somebody That I Used To Know",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "sample from Somebody That I Used To Know United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Anxiety and Sample",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Anxiety and Sample United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

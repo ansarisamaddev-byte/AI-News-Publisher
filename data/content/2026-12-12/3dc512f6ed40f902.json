@@ -1,61 +1,64 @@
 {
-    "news_id": "3dc512f6ed40f902",
+  "news_id": "3dc512f6ed40f902",
+  "country": "US",
+  "main_subject": {
+    "name": "Gotye",
+    "type": "person",
+    "image_search_query": "Gotye"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Gotye",
-        "type": "person",
+    "category": "business",
+    "subcategory": "copyright",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "copyright infringement",
+      "music industry"
+    ],
+    "classification_reason": "Gotye is the central figure in the copyright dispute.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Gotye Sues Doechii Over Sample from Somebody That I Used To Know",
+    "caption": "Gotye, the singer who sued Doechii over a sample from his song Somebody That I Used To Know, has filed a lawsuit claiming he has not received a single dollar from the rapper whose hit Anxiety samples his song.",
+    "hashtags": [
+      "#GotyeSues",
+      "#MusicIndustry"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Gotye Sues Doechii Over Sample from Somebody That I Used",
+        "text": "Gotye, the singer who sued Doechii over a sample from his song Somebody That I Used To Know, has filed a lawsuit claiming he has not received a single dollar from the rapper whose hit",
         "image_search_query": "Gotye"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "copyright",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "copyright infringement",
-            "music industry"
-        ],
-        "classification_reason": "Gotye is the central figure in the copyright dispute.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Gotye Sues Doechii Over Sample from Somebody That I Used To Know",
-        "caption": "Gotye, the singer who sued Doechii over a sample from his song Somebody That I Used To Know, has filed a lawsuit claiming he has not received a single dollar from the rapper whose hit Anxiety samples his song.",
-        "hashtags": [
-            "#GotyeSues",
-            "#MusicIndustry"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Gotye Sues Doechii Over Sample from Somebody That I Used",
-                "text": "Gotye, the singer who sued Doechii over a sample from his song Somebody That I Used To Know, has filed a lawsuit claiming he has not received a single dollar from the rapper whose hit",
-                "image_search_query": "Gotye"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Sample from Somebody That I Used To Know",
-                "text": "Gotye's song Somebody That I Used To Know, which features New Zealand singer Kimbra, was a massive hit and has now been streamed more than 2.6bn times on Spotify.",
-                "image_search_query": "sample from Somebody That I Used To Know United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Anxiety and Sample",
-                "text": "Anxiety, which relies heavily on Gotye's 2012 hit, has made millions of dollars, and the lawsuit claims that the sampled song was never properly licensed and negotiations between representatives for the artists never concluded.",
-                "image_search_query": "Anxiety and Sample United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T07:42:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Sample from Somebody That I Used To Know",
+        "text": "Gotye's song Somebody That I Used To Know, which features New Zealand singer Kimbra, was a massive hit and has now been streamed more than 2.6bn times on Spotify.",
+        "image_search_query": "sample from Somebody That I Used To Know United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Anxiety and Sample",
+        "text": "Anxiety, which relies heavily on Gotye's 2012 hit, has made millions of dollars, and the lawsuit claims that the sampled song was never properly licensed and negotiations between representatives for the artists never concluded.",
+        "image_search_query": "Anxiety and Sample United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T07:42:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-12/3dc512f6ed40f902/video.mp4"
 }

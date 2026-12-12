@@ -1,62 +1,65 @@
 {
-    "news_id": "4170dbe39dfe476e",
+  "news_id": "4170dbe39dfe476e",
+  "country": "KOREA",
+  "main_subject": {
+    "name": "Stray Kids",
+    "type": "person",
+    "image_search_query": "Stray Kids"
+  },
+  "classification": {
     "country": "KOREA",
-    "main_subject": {
-        "name": "Stray Kids",
-        "type": "person",
+    "category": "entertainment",
+    "subcategory": "K-pop",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Korea",
+    "tags": [
+      "K-pop",
+      "entertainment"
+    ],
+    "classification_reason": "The article is centered around the K-pop group Stray Kids.",
+    "selected_channels": [
+      "entertainment-news"
+    ]
+  },
+  "content": {
+    "title": "Stray Kids Reflect on Nine Years in K-Pop",
+    "caption": "K-pop group Stray Kids discuss their meteoric rise and upcoming military service.",
+    "hashtags": [
+      "#StrayKids",
+      "#Kpop",
+      "#Entertainment"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Stray Kids Reflect on Nine Years in K-Pop",
+        "text": "K-pop group Stray Kids discuss their meteoric rise and upcoming military service.",
         "image_search_query": "Stray Kids"
-    },
-    "classification": {
-        "country": "KOREA",
-        "category": "entertainment",
-        "subcategory": "K-pop",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Korea",
-        "tags": [
-            "K-pop",
-            "entertainment"
-        ],
-        "classification_reason": "The article is centered around the K-pop group Stray Kids.",
-        "selected_channels": [
-            "entertainment-news"
-        ]
-    },
-    "content": {
-        "title": "Stray Kids Reflect on Nine Years in K-Pop",
-        "caption": "K-pop group Stray Kids discuss their meteoric rise and upcoming military service.",
-        "hashtags": [
-            "#StrayKids",
-            "#Kpop",
-            "#Entertainment"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Stray Kids Reflect on Nine Years in K-Pop",
-                "text": "K-pop group Stray Kids discuss their meteoric rise and upcoming military service.",
-                "image_search_query": "Stray Kids"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Stray Kids' Journey",
-                "text": "The group has topped US album charts for the ninth time and announced another global tour.",
-                "image_search_query": "K-pop, Stray Kids Korea"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Military Service",
-                "text": "One of the group's members is about to enlist for South Korea's mandatory military service.",
-                "image_search_query": "Stray Kids, military service Korea"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T23:09:01+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Stray Kids' Journey",
+        "text": "The group has topped US album charts for the ninth time and announced another global tour.",
+        "image_search_query": "K-pop, Stray Kids Korea"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Military Service",
+        "text": "One of the group's members is about to enlist for South Korea's mandatory military service.",
+        "image_search_query": "Stray Kids, military service Korea"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-11T23:09:01+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-12/4170dbe39dfe476e/video.mp4"
 }

@@ -1,63 +1,66 @@
 {
-    "news_id": "896a178419f20f3c",
+  "news_id": "896a178419f20f3c",
+  "country": "SERBIA",
+  "main_subject": {
+    "name": "Serbia",
+    "type": "place",
+    "image_search_query": "Serbia"
+  },
+  "classification": {
     "country": "SERBIA",
-    "main_subject": {
-        "name": "Serbia",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "explosives",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "south-west of the capital",
+    "tags": [
+      "explosives",
+      "blast",
+      "Serbia"
+    ],
+    "classification_reason": "The article is about a massive blast at an explosives factory in Serbia, which is a significant event related to the country's technology and safety.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Serbia Explosives Factory Blast Kills and Injures Hundreds",
+    "caption": "A massive explosion at a Serbia explosives factory killed and injured hundreds, prompting evacuation of thousands.",
+    "hashtags": [
+      "#SerbiaExplosives",
+      "#BlastKills",
+      "#ExplosivesSafety"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Serbia Explosives Factory Blast Kills and Injures Hundreds",
+        "text": "A massive explosion at a Serbia explosives factory killed and injured hundreds, prompting evacuation of thousands.",
         "image_search_query": "Serbia"
-    },
-    "classification": {
-        "country": "SERBIA",
-        "category": "technology",
-        "subcategory": "explosives",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "south-west of the capital",
-        "tags": [
-            "explosives",
-            "blast",
-            "Serbia"
-        ],
-        "classification_reason": "The article is about a massive blast at an explosives factory in Serbia, which is a significant event related to the country's technology and safety.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Serbia Explosives Factory Blast Kills and Injures Hundreds",
-        "caption": "A massive explosion at a Serbia explosives factory killed and injured hundreds, prompting evacuation of thousands.",
-        "hashtags": [
-            "#SerbiaExplosives",
-            "#BlastKills",
-            "#ExplosivesSafety"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Serbia Explosives Factory Blast Kills and Injures Hundreds",
-                "text": "A massive explosion at a Serbia explosives factory killed and injured hundreds, prompting evacuation of thousands.",
-                "image_search_query": "Serbia"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "A massive explosion at an explosives factory in Serbia killed and injured hundreds, prompting evacuation of thousands.",
-                "image_search_query": "Serbia explosives factory explosion"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The explosion at the explosives factory in Serbia is a significant event related to the country's technology and safety.",
-                "image_search_query": "Serbia explosives factory safety"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T11:33:13+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "A massive explosion at an explosives factory in Serbia killed and injured hundreds, prompting evacuation of thousands.",
+        "image_search_query": "Serbia explosives factory explosion"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The explosion at the explosives factory in Serbia is a significant event related to the country's technology and safety.",
+        "image_search_query": "Serbia explosives factory safety"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T11:33:13+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-12/896a178419f20f3c/video.mp4"
 }
