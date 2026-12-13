@@ -1,0 +1,65 @@
+{
+    "news_id": "d20510b778b486d6",
+    "country": "SERBIA",
+    "main_subject": {
+        "name": "Slobodan MariÄiÄ",
+        "type": "person",
+        "image_search_query": "Slobodan MariÄiÄ"
+    },
+    "classification": {
+        "country": "SERBIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Serbia",
+        "tags": [
+            "explosion",
+            "Serbia",
+            "explosives",
+            "Belgrade"
+        ],
+        "classification_reason": "journalist reporting on a major industrial accident",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "BBC journalist Slobodan MariÄiÄ reports from the scene of the blast",
+        "caption": "A massive explosion in Serbia has killed 11 people and injured nearly 1,800 others. BBC journalist Slobodan MariÄiÄ is reporting from the scene.",
+        "hashtags": [
+            "#explosion",
+            "#Serbia",
+            "#explosives",
+            "#Belgrade"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "BBC journalist Slobodan MariÄiÄ reports from the scene of the",
+                "text": "A massive explosion in Serbia has killed 11 people and injured nearly 1,800 others. BBC journalist Slobodan MariÄiÄ is reporting from the scene.",
+                "image_search_query": "Slobodan MariÄiÄ"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The cause of the explosion",
+                "text": "The cause of the explosion in Baric, a town near the capital Belgrade, is not yet clear and an investigation is in progress.",
+                "image_search_query": "Baric, Belgrade, Belgrade, Serbia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The impact of the explosion",
+                "text": "Thousands of people have been evacuated from the area and were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+                "image_search_query": "evacuation, Belgrade, Serbia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T17:59:21+00:00"
+}

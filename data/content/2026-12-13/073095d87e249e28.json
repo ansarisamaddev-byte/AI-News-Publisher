@@ -1,0 +1,62 @@
+{
+    "news_id": "073095d87e249e28",
+    "country": "SERBIA",
+    "main_subject": {
+        "name": "Serbian explosives factory",
+        "type": "place",
+        "image_search_query": "Serbian explosives factory"
+    },
+    "classification": {
+        "country": "SERBIA",
+        "category": "technology",
+        "subcategory": "explosives",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Bari, Serbia",
+        "tags": [
+            "explosives",
+            "disaster",
+            "displacement"
+        ],
+        "classification_reason": "The article focuses on the location of the explosion and the immediate aftermath.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Serbian Explosives Factory Blast Displaces Thousands",
+        "caption": "A massive explosion at a Serbian explosives factory has displaced thousands of people.",
+        "hashtags": [
+            "#ExplosivesDisaster",
+            "#Displacement"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Serbian Explosives Factory Blast Displaces Thousands",
+                "text": "A massive explosion at a Serbian explosives factory has displaced thousands of people.",
+                "image_search_query": "Serbian explosives factory"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Immediate Impact",
+                "text": "The blast has caused significant displacement and casualties.",
+                "image_search_query": "Serbian explosives factory aftermath Serbia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Detailed Impact",
+                "text": "At least 11 people have been killed and 1,772 injured.",
+                "image_search_query": "Serbian explosives factory casualties Serbia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T00:02:27+00:00"
+}
