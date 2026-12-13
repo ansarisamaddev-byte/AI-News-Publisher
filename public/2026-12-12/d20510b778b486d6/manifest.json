@@ -1,0 +1,75 @@
+{
+  "news_id": "d20510b778b486d6",
+  "title": "BBC journalist Slobodan MariÄiÄ reports from the scene of the blast",
+  "main_subject": {
+    "name": "Slobodan MariÄiÄ",
+    "type": "person",
+    "image_search_query": "Slobodan MariÄiÄ"
+  },
+  "category": "business",
+  "tags": [
+    "explosion",
+    "Serbia",
+    "explosives",
+    "Belgrade"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T17:59:21+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "BBC journalist Slobodan MariÄiÄ reports from the scene of the",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Slobodan MariÄiÄ"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "The cause of the explosion",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Baric, Belgrade, Belgrade, Serbia"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "The impact of the explosion",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "evacuation, Belgrade, Serbia"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

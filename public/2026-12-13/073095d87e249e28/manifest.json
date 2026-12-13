@@ -1,0 +1,74 @@
+{
+  "news_id": "073095d87e249e28",
+  "title": "Serbian Explosives Factory Blast Displaces Thousands",
+  "main_subject": {
+    "name": "Serbian explosives factory",
+    "type": "place",
+    "image_search_query": "Serbian explosives factory"
+  },
+  "category": "technology",
+  "tags": [
+    "explosives",
+    "disaster",
+    "displacement"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T00:02:27+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Serbian Explosives Factory Blast Displaces Thousands",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Serbian explosives factory"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Immediate Impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Serbian explosives factory aftermath Serbia"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Detailed Impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Serbian explosives factory casualties Serbia"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8ab8/live/3b3c6b00-f683-11f1-8d30-ad70e5403788.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}
