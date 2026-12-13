@@ -1,0 +1,74 @@
+{
+  "news_id": "8d645032e189785d",
+  "title": "Belgium's Prime Minister Resigns After Failed Budget Negotiations",
+  "main_subject": {
+    "name": "Bart De Wever",
+    "type": "person",
+    "image_search_query": "Bart De Wever"
+  },
+  "category": "politics",
+  "tags": [
+    "Belgium",
+    "prime minister",
+    "government"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T19:03:04+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Belgium's Prime Minister Resigns After Failed Budget Negotiations",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Bart De Wever"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Failed Budget Negotiations",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Failed Budget Negotiations Belgium"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why It Matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Why It Matters Belgium"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

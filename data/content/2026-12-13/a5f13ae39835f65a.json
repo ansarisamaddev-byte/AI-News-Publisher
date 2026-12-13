@@ -1,63 +1,66 @@
 {
-    "news_id": "a5f13ae39835f65a",
+  "news_id": "a5f13ae39835f65a",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Karan Johar",
+    "type": "person",
+    "image_search_query": "Karan Johar"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Karan Johar",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "",
+    "tags": [
+      "business",
+      "film",
+      "director"
+    ],
+    "classification_reason": "The article is about Karan Johar's film career and personal life, focusing on his impact on Bollywood and his perspective on family and gender roles.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Karan Johar Celebrates 25th Anniversary of 'Kabhi Khushi Kabhie Gham'",
+    "caption": "Karan Johar, the director of 'Kabhi Khushi Kabhie Gham', reflects on the film's impact on family dynamics and gender roles.",
+    "hashtags": [
+      "#KaranJohar",
+      "#KabhiKhushiKabhieGham",
+      "#Bollywood"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Karan Johar Celebrates 25th Anniversary of 'Kabhi Khushi Kabhie Gham'",
+        "text": "Karan Johar, the director of 'Kabhi Khushi Kabhie Gham', reflects on the film's impact on family dynamics and gender roles.",
         "image_search_query": "Karan Johar"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "",
-        "tags": [
-            "business",
-            "film",
-            "director"
-        ],
-        "classification_reason": "The article is about Karan Johar's film career and personal life, focusing on his impact on Bollywood and his perspective on family and gender roles.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Karan Johar Celebrates 25th Anniversary of 'Kabhi Khushi Kabhie Gham'",
-        "caption": "Karan Johar, the director of 'Kabhi Khushi Kabhie Gham', reflects on the film's impact on family dynamics and gender roles.",
-        "hashtags": [
-            "#KaranJohar",
-            "#KabhiKhushiKabhieGham",
-            "#Bollywood"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Karan Johar Celebrates 25th Anniversary of 'Kabhi Khushi Kabhie Gham'",
-                "text": "Karan Johar, the director of 'Kabhi Khushi Kabhie Gham', reflects on the film's impact on family dynamics and gender roles.",
-                "image_search_query": "Karan Johar"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Kabhi Khushi Kabhie Gham",
-                "text": "Kabhi Khushi Kabhie Gham, released in 2001, was a blockbuster Bollywood film that became a cultural phenomenon.",
-                "image_search_query": "Kabhi Khushi Kabhie Gham India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Family Dynamics",
-                "text": "The film's portrayal of traditional Indian families, led by the powerful patriarch, the dutiful wife, and the weight of parental expectations, has been widely discussed.",
-                "image_search_query": "Impact on Family Dynamics India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T00:33:20+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Kabhi Khushi Kabhie Gham",
+        "text": "Kabhi Khushi Kabhie Gham, released in 2001, was a blockbuster Bollywood film that became a cultural phenomenon.",
+        "image_search_query": "Kabhi Khushi Kabhie Gham India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Family Dynamics",
+        "text": "The film's portrayal of traditional Indian families, led by the powerful patriarch, the dutiful wife, and the weight of parental expectations, has been widely discussed.",
+        "image_search_query": "Impact on Family Dynamics India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T00:33:20+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/a5f13ae39835f65a/video.mp4"
 }

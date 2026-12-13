@@ -1,62 +1,65 @@
 {
-    "news_id": "2c79a68c8c5de59c",
+  "news_id": "2c79a68c8c5de59c",
+  "country": "CHINA",
+  "main_subject": {
+    "name": "Xiao Zhang",
+    "type": "person",
+    "image_search_query": "Xiao Zhang"
+  },
+  "classification": {
     "country": "CHINA",
-    "main_subject": {
-        "name": "Xiao Zhang",
-        "type": "person",
+    "category": "business",
+    "subcategory": "job search",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "northeast of China",
+    "tags": [
+      "job search",
+      "China",
+      "graduates"
+    ],
+    "classification_reason": "The article is primarily about Xiao Zhang's job search experience in China.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Xiao Zhang's Battle to Find a Job in China",
+    "caption": "A young graduate's journey to find a job in China's job market.",
+    "hashtags": [
+      "#jobsearch",
+      "#graduates"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Xiao Zhang's Battle to Find a Job in China",
+        "text": "A young graduate's journey to find a job in China's job market.",
         "image_search_query": "Xiao Zhang"
-    },
-    "classification": {
-        "country": "CHINA",
-        "category": "business",
-        "subcategory": "job search",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "northeast of China",
-        "tags": [
-            "job search",
-            "China",
-            "graduates"
-        ],
-        "classification_reason": "The article is primarily about Xiao Zhang's job search experience in China.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Xiao Zhang's Battle to Find a Job in China",
-        "caption": "A young graduate's journey to find a job in China's job market.",
-        "hashtags": [
-            "#jobsearch",
-            "#graduates"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Xiao Zhang's Battle to Find a Job in China",
-                "text": "A young graduate's journey to find a job in China's job market.",
-                "image_search_query": "Xiao Zhang"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Xiao Zhang's Job Search Experience",
-                "text": "Xiao Zhang's journey to find a job in China's job market.",
-                "image_search_query": "job search experience China"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Xiao Zhang's Job Search Challenges",
-                "text": "The challenges Xiao Zhang faced during her job search.",
-                "image_search_query": "job search challenges China"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T22:59:55+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Xiao Zhang's Job Search Experience",
+        "text": "Xiao Zhang's journey to find a job in China's job market.",
+        "image_search_query": "job search experience China"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Xiao Zhang's Job Search Challenges",
+        "text": "The challenges Xiao Zhang faced during her job search.",
+        "image_search_query": "job search challenges China"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-12T22:59:55+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/2c79a68c8c5de59c/video.mp4"
 }

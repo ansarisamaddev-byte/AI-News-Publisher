@@ -1,60 +1,63 @@
 {
-    "news_id": "f0c222c9eb51bbb7",
+  "news_id": "f0c222c9eb51bbb7",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "GFD22",
+    "type": "person",
+    "image_search_query": "GFD22"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "GFD22",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "wildlife",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Vandalur, Tamil Nadu",
+    "tags": [
+      "tiger, escape, recapture"
+    ],
+    "classification_reason": "The main subject is a Bengal tiger that escaped and was recaptured, which is a significant wildlife event.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Tiger GFD22 Recaptured After 7 Days of Loose",
+    "caption": "Bengal tiger GFD22 was recaptured alive after a week on loose in Vandalur, Tamil Nadu.",
+    "hashtags": [
+      "#tigerrecapture",
+      "#GFD22"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Tiger GFD22 Recaptured After 7 Days of Loose",
+        "text": "Bengal tiger GFD22 was recaptured alive after a week on loose in Vandalur, Tamil Nadu.",
         "image_search_query": "GFD22"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "wildlife",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Vandalur, Tamil Nadu",
-        "tags": [
-            "tiger, escape, recapture"
-        ],
-        "classification_reason": "The main subject is a Bengal tiger that escaped and was recaptured, which is a significant wildlife event.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Tiger GFD22 Recaptured After 7 Days of Loose",
-        "caption": "Bengal tiger GFD22 was recaptured alive after a week on loose in Vandalur, Tamil Nadu.",
-        "hashtags": [
-            "#tigerrecapture",
-            "#GFD22"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Tiger GFD22 Recaptured After 7 Days of Loose",
-                "text": "Bengal tiger GFD22 was recaptured alive after a week on loose in Vandalur, Tamil Nadu.",
-                "image_search_query": "GFD22"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Escape and Search",
-                "text": "GFD22 escaped from a wildlife rescue centre in Vandalur, Tamil Nadu, after a week on loose.",
-                "image_search_query": "GFD22 escape search India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Recapture Details",
-                "text": "GFD22 was recaptured alive after a week on loose, with details of the recapture operation.",
-                "image_search_query": "GFD22 recapture details India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T02:25:54+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Escape and Search",
+        "text": "GFD22 escaped from a wildlife rescue centre in Vandalur, Tamil Nadu, after a week on loose.",
+        "image_search_query": "GFD22 escape search India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Recapture Details",
+        "text": "GFD22 was recaptured alive after a week on loose, with details of the recapture operation.",
+        "image_search_query": "GFD22 recapture details India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T02:25:54+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/f0c222c9eb51bbb7/video.mp4"
 }
