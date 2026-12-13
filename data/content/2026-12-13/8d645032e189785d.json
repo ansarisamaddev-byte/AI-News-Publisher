@@ -1,0 +1,63 @@
+{
+    "news_id": "8d645032e189785d",
+    "country": "BELGIUM",
+    "main_subject": {
+        "name": "Bart De Wever",
+        "type": "person",
+        "image_search_query": "Bart De Wever"
+    },
+    "classification": {
+        "country": "BELGIUM",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 9,
+        "relevance_score": 9,
+        "region": "Belgium",
+        "tags": [
+            "Belgium",
+            "prime minister",
+            "government"
+        ],
+        "classification_reason": "The article is about Bart De Wever's resignation as Prime Minister of Belgium.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Belgium's Prime Minister Resigns After Failed Budget Negotiations",
+        "caption": "Bart De Wever, Belgium's Prime Minister, resigns after months of failed budget negotiations.",
+        "hashtags": [
+            "#Belgium",
+            "#PrimeMinister",
+            "#BudgetNegotiations"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Belgium's Prime Minister Resigns After Failed Budget Negotiations",
+                "text": "Bart De Wever, Belgium's Prime Minister, resigns after months of failed budget negotiations.",
+                "image_search_query": "Bart De Wever"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Failed Budget Negotiations",
+                "text": "Bart De Wever, Belgium's Prime Minister, has resigned after months of failed budget negotiations.",
+                "image_search_query": "Failed Budget Negotiations Belgium"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "De Wever's resignation signals the collapse of the government and the need for new negotiations.",
+                "image_search_query": "Why It Matters Belgium"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T19:03:04+00:00"
+}

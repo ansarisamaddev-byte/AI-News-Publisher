@@ -1,0 +1,62 @@
+{
+    "news_id": "6c0c3bf527b1d3c8",
+    "country": "US",
+    "main_subject": {
+        "name": "Cuban migrant",
+        "type": "person",
+        "image_search_query": "Cuban migrant"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "immigration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "immigration",
+            "deportation",
+            "Third Country Deportation Program"
+        ],
+        "classification_reason": "The story is about a specific individual (Cuban migrant) being deported under a controversial immigration program.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Cuban Migrant Deported to Central African Republic",
+        "caption": "A Cuban migrant's story of deportation to Central African Republic.",
+        "hashtags": [
+            "#ImmigrationDeportation",
+            "#ThirdCountryDeportation"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Cuban Migrant Deported to Central African Republic",
+                "text": "A Cuban migrant's story of deportation to Central African Republic.",
+                "image_search_query": "Cuban migrant"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Deportation Program",
+                "text": "The Trump administration's so-called third country deportations programme.",
+                "image_search_query": "Trump administration deportation program United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The impact of the programme on the migrant's life.",
+                "image_search_query": "Cuban migrant deported to Central African Republic impact United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T04:13:21+00:00"
+}
