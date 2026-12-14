@@ -1,61 +1,64 @@
 {
-    "news_id": "d6174dd29332604f",
+  "news_id": "d6174dd29332604f",
+  "country": "UK",
+  "main_subject": {
+    "name": "Andy Burnham",
+    "type": "person",
+    "image_search_query": "Andy Burnham"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Andy Burnham",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "UK politician",
+      "government official"
+    ],
+    "classification_reason": "The article is about Andy Burnham, a UK politician, and his statements regarding Putin and the G20 summit.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Burnham to Call Out Putin at G20 Summit",
+    "caption": "Andy Burnham, UK Prime Minister, vows to demand an immediate ceasefire in Ukraine during any meeting with Russian President Vladimir Putin at the G20 summit.",
+    "hashtags": [
+      "#BurnhamG20",
+      "#UKPolitician"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Burnham to Call Out Putin at G20 Summit",
+        "text": "Andy Burnham, UK Prime Minister, vows to demand an immediate ceasefire in Ukraine during any meeting with Russian President Vladimir Putin at the G20 summit.",
         "image_search_query": "Andy Burnham"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "UK politician",
-            "government official"
-        ],
-        "classification_reason": "The article is about Andy Burnham, a UK politician, and his statements regarding Putin and the G20 summit.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Burnham to Call Out Putin at G20 Summit",
-        "caption": "Andy Burnham, UK Prime Minister, vows to demand an immediate ceasefire in Ukraine during any meeting with Russian President Vladimir Putin at the G20 summit.",
-        "hashtags": [
-            "#BurnhamG20",
-            "#UKPolitician"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Burnham to Call Out Putin at G20 Summit",
-                "text": "Andy Burnham, UK Prime Minister, vows to demand an immediate ceasefire in Ukraine during any meeting with Russian President Vladimir Putin at the G20 summit.",
-                "image_search_query": "Andy Burnham"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Context",
-                "text": "Burnham will demand an immediate ceasefire in Ukraine during any meeting with Putin at the G20 summit.",
-                "image_search_query": "G20 summit, Ukraine, ceasefire United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Details",
-                "text": "Burnham will refer explicitly to the number of Russians killed in the conflict and demand an immediate ceasefire in Ukraine.",
-                "image_search_query": "Burnham, Ukraine, ceasefire United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T01:18:38+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Context",
+        "text": "Burnham will demand an immediate ceasefire in Ukraine during any meeting with Putin at the G20 summit.",
+        "image_search_query": "G20 summit, Ukraine, ceasefire United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Details",
+        "text": "Burnham will refer explicitly to the number of Russians killed in the conflict and demand an immediate ceasefire in Ukraine.",
+        "image_search_query": "Burnham, Ukraine, ceasefire United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T01:18:38+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-14/d6174dd29332604f/video.mp4"
 }

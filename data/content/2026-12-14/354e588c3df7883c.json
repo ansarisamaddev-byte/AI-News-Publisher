@@ -1,63 +1,66 @@
 {
-    "news_id": "354e588c3df7883c",
+  "news_id": "354e588c3df7883c",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Navin",
+    "type": "person",
+    "image_search_query": "Navin"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Navin",
-        "type": "person",
+    "category": "business",
+    "subcategory": "banking and financial services",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "India",
+    "tags": [
+      "cybersecurity",
+      "banking",
+      "fraud"
+    ],
+    "classification_reason": "The article is primarily about cyber threats and frauds targeting banks and financial institutions in India.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "India's Banks Face Cybersecurity Threats Amid Rising Scams",
+    "caption": "Navin, a retired banker, expresses concern about cyber-threats and scams targeting banks in India.",
+    "hashtags": [
+      "#Cybersecurity",
+      "#Banks",
+      "#Fraud"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "India's Banks Face Cybersecurity Threats Amid Rising Scams",
+        "text": "Navin, a retired banker, expresses concern about cyber-threats and scams targeting banks in India.",
         "image_search_query": "Navin"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "banking and financial services",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "India",
-        "tags": [
-            "cybersecurity",
-            "banking",
-            "fraud"
-        ],
-        "classification_reason": "The article is primarily about cyber threats and frauds targeting banks and financial institutions in India.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "India's Banks Face Cybersecurity Threats Amid Rising Scams",
-        "caption": "Navin, a retired banker, expresses concern about cyber-threats and scams targeting banks in India.",
-        "hashtags": [
-            "#Cybersecurity",
-            "#Banks",
-            "#Fraud"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "India's Banks Face Cybersecurity Threats Amid Rising Scams",
-                "text": "Navin, a retired banker, expresses concern about cyber-threats and scams targeting banks in India.",
-                "image_search_query": "Navin"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Risks of Cybersecurity",
-                "text": "Navin highlights the risks of cyber-threats and scams targeting banks in India.",
-                "image_search_query": "Risks of Cybersecurity India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Banking",
-                "text": "Navin discusses the impact of cyber-threats and scams on banking systems.",
-                "image_search_query": "Impact on Banking India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T23:34:11+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Risks of Cybersecurity",
+        "text": "Navin highlights the risks of cyber-threats and scams targeting banks in India.",
+        "image_search_query": "Risks of Cybersecurity India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Banking",
+        "text": "Navin discusses the impact of cyber-threats and scams on banking systems.",
+        "image_search_query": "Impact on Banking India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T23:34:11+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-14/354e588c3df7883c/video.mp4"
 }

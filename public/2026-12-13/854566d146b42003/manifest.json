@@ -1,0 +1,74 @@
+{
+  "news_id": "854566d146b42003",
+  "title": "Canada and India Reach Historic Trade Deal",
+  "main_subject": {
+    "name": "Mark Carney",
+    "type": "person",
+    "image_search_query": "Mark Carney"
+  },
+  "category": "business",
+  "tags": [
+    "trade agreements",
+    "prime minister",
+    "Canada"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T03:36:30+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Canada and India Reach Historic Trade Deal",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mark Carney"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Trade Agreement Reached",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Canada India trade agreement"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Significance",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "historic trade agreement Canada"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

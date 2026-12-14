@@ -1,61 +1,64 @@
 {
-    "news_id": "25aad6f57aa5e4a1",
+  "news_id": "25aad6f57aa5e4a1",
+  "country": "CANADA",
+  "main_subject": {
+    "name": "Paul Martin",
+    "type": "person",
+    "image_search_query": "Paul Martin"
+  },
+  "classification": {
     "country": "CANADA",
-    "main_subject": {
-        "name": "Paul Martin",
-        "type": "person",
+    "category": "business",
+    "subcategory": "former prime minister",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Canada",
+    "tags": [
+      "former prime minister",
+      "Paul Martin"
+    ],
+    "classification_reason": "The article is primarily about Paul Martin's life and legacy as a former Canadian Prime Minister.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Paul Martin Dies at 88: Former Canadian Prime Minister",
+    "caption": "Paul Martin, who served as the 21st Prime Minister of Canada from 2003 to 2006, has passed away at the age of 88.",
+    "hashtags": [
+      "#PaulMartin",
+      "#formerPM"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Paul Martin Dies at 88: Former Canadian Prime Minister",
+        "text": "Paul Martin, who served as the 21st Prime Minister of Canada from 2003 to 2006, has passed away at the age of 88.",
         "image_search_query": "Paul Martin"
-    },
-    "classification": {
-        "country": "CANADA",
-        "category": "business",
-        "subcategory": "former prime minister",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Canada",
-        "tags": [
-            "former prime minister",
-            "Paul Martin"
-        ],
-        "classification_reason": "The article is primarily about Paul Martin's life and legacy as a former Canadian Prime Minister.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Paul Martin Dies at 88: Former Canadian Prime Minister",
-        "caption": "Paul Martin, who served as the 21st Prime Minister of Canada from 2003 to 2006, has passed away at the age of 88.",
-        "hashtags": [
-            "#PaulMartin",
-            "#formerPM"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Paul Martin Dies at 88: Former Canadian Prime Minister",
-                "text": "Paul Martin, who served as the 21st Prime Minister of Canada from 2003 to 2006, has passed away at the age of 88.",
-                "image_search_query": "Paul Martin"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Former Canadian Prime Minister",
-                "text": "Paul Martin was a former Canadian Prime Minister who served from 2003 to 2006.",
-                "image_search_query": "former Canadian Prime Minister Canada"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Contributions",
-                "text": "Paul Martin made significant contributions to Canadian politics, including budgeting, indigenous issues, and the legalization of same-sex marriage.",
-                "image_search_query": "Paul Martin contributions Canada"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T01:08:02+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Former Canadian Prime Minister",
+        "text": "Paul Martin was a former Canadian Prime Minister who served from 2003 to 2006.",
+        "image_search_query": "former Canadian Prime Minister Canada"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Contributions",
+        "text": "Paul Martin made significant contributions to Canadian politics, including budgeting, indigenous issues, and the legalization of same-sex marriage.",
+        "image_search_query": "Paul Martin contributions Canada"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T01:08:02+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-14/25aad6f57aa5e4a1/video.mp4"
 }

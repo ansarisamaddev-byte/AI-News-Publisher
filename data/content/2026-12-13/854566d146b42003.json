@@ -1,63 +1,66 @@
 {
-    "news_id": "854566d146b42003",
+  "news_id": "854566d146b42003",
+  "country": "CANADA",
+  "main_subject": {
+    "name": "Mark Carney",
+    "type": "person",
+    "image_search_query": "Mark Carney"
+  },
+  "classification": {
     "country": "CANADA",
-    "main_subject": {
-        "name": "Mark Carney",
-        "type": "person",
+    "category": "business",
+    "subcategory": "trade agreements",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Canada",
+    "tags": [
+      "trade agreements",
+      "prime minister",
+      "Canada"
+    ],
+    "classification_reason": "Mark Carney is the Canadian Prime Minister who led negotiations on a trade deal between Canada and India.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Canada and India Reach Historic Trade Deal",
+    "caption": "Mark Carney, Canada's Prime Minister, announced a historic trade agreement with India.",
+    "hashtags": [
+      "#MarkCarney",
+      "#CanadaIndiaTrade",
+      "#TradeAgreement"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Canada and India Reach Historic Trade Deal",
+        "text": "Mark Carney, Canada's Prime Minister, announced a historic trade agreement with India.",
         "image_search_query": "Mark Carney"
-    },
-    "classification": {
-        "country": "CANADA",
-        "category": "business",
-        "subcategory": "trade agreements",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Canada",
-        "tags": [
-            "trade agreements",
-            "prime minister",
-            "Canada"
-        ],
-        "classification_reason": "Mark Carney is the Canadian Prime Minister who led negotiations on a trade deal between Canada and India.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Canada and India Reach Historic Trade Deal",
-        "caption": "Mark Carney, Canada's Prime Minister, announced a historic trade agreement with India.",
-        "hashtags": [
-            "#MarkCarney",
-            "#CanadaIndiaTrade",
-            "#TradeAgreement"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Canada and India Reach Historic Trade Deal",
-                "text": "Mark Carney, Canada's Prime Minister, announced a historic trade agreement with India.",
-                "image_search_query": "Mark Carney"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Trade Agreement Reached",
-                "text": "Canada and India reach a historic trade agreement on tariffs.",
-                "image_search_query": "Canada India trade agreement"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Significance",
-                "text": "The agreement is significant as it opens up markets and creates opportunities for generations.",
-                "image_search_query": "historic trade agreement Canada"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T03:36:30+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Trade Agreement Reached",
+        "text": "Canada and India reach a historic trade agreement on tariffs.",
+        "image_search_query": "Canada India trade agreement"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Significance",
+        "text": "The agreement is significant as it opens up markets and creates opportunities for generations.",
+        "image_search_query": "historic trade agreement Canada"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T03:36:30+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/854566d146b42003/video.mp4"
 }
