@@ -1,0 +1,63 @@
+{
+    "news_id": "f9884ee7c775223f",
+    "country": "US",
+    "main_subject": {
+        "name": "Republican Party",
+        "type": "organization",
+        "image_search_query": "Republican Party"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "midterm elections",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "midterm elections",
+            "Republican Party",
+            "Democrats"
+        ],
+        "classification_reason": "The article is about the Republican Party's victory in the midterm elections, which is a significant political event.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Republican Party Wins Midterm Elections in Louisiana",
+        "caption": "The Republican Party has won the last two congressional contests in the US midterm elections following a runoff election in Louisiana.",
+        "hashtags": [
+            "#RepublicanParty",
+            "#midtermelections",
+            "#Louisiana"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Republican Party Wins Midterm Elections in Louisiana",
+                "text": "The Republican Party has won the last two congressional contests in the US midterm elections following a runoff election in Louisiana.",
+                "image_search_query": "Republican Party"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "The Republican Party won the last two congressional contests in the US midterm elections following a runoff election in Louisiana.",
+                "image_search_query": "Republican Party wins Louisiana runoff United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter",
+                "text": "The Republican Party's victory in the midterm elections is significant as it secured a majority in the House of Representatives.",
+                "image_search_query": "Republican Party wins majority in House United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T11:33:40+00:00"
+}

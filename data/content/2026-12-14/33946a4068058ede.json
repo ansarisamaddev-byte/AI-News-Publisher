@@ -1,0 +1,63 @@
+{
+    "news_id": "33946a4068058ede",
+    "country": "ISRAEL",
+    "main_subject": {
+        "name": "Yair Lapid",
+        "type": "person",
+        "image_search_query": "Yair Lapid"
+    },
+    "classification": {
+        "country": "ISRAEL",
+        "category": "politics",
+        "subcategory": "foreign minister",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Israel",
+        "tags": [
+            "foreign minister",
+            "Gaza",
+            "Palestinians"
+        ],
+        "classification_reason": "Yair Lapid is the central figure in the article, focusing on his speech and the Palestinian issue.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Israel's New Foreign Minister Calls Gaza Suffering a 'Human Tragedy'",
+        "caption": "Yair Lapid, Israel's new foreign minister, addresses the plight of Palestinians in Gaza.",
+        "hashtags": [
+            "#Israel",
+            "#ForeignMinister",
+            "#Gaza"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Israel's New Foreign Minister Calls Gaza Suffering a 'Human Tragedy'",
+                "text": "Yair Lapid, Israel's new foreign minister, addresses the plight of Palestinians in Gaza.",
+                "image_search_query": "Yair Lapid"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Speech at Foreign Ministry Handover Ceremony",
+                "text": "Yair Lapid delivers a speech at the handover ceremony of the foreign ministry in Jerusalem.",
+                "image_search_query": "Israel foreign ministry handover ceremony"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Points",
+                "text": "Lapid criticizes violence by Jewish settlers and calls for a Palestinian state.",
+                "image_search_query": "Jewish settlers, Palestinian state Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T18:45:13+00:00"
+}
