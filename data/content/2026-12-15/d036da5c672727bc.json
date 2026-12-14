@@ -1,0 +1,64 @@
+{
+    "news_id": "d036da5c672727bc",
+    "country": "UK",
+    "main_subject": {
+        "name": "Air Chief Marshall Sir Richard Knighton",
+        "type": "person",
+        "image_search_query": "Air Chief Marshall Sir Richard Knighton"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "business",
+        "subcategory": "defense",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "UK",
+        "tags": [
+            "defense",
+            "UK",
+            "Russia",
+            "hybrid warfare"
+        ],
+        "classification_reason": "The article is primarily about Air Chief Marshall Sir Richard Knighton's speech and his warnings about the UK's defense capabilities.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "UK Defense Chief Warns of 'Gaps' in Capabilities",
+        "caption": "Air Chief Marshall Sir Richard Knighton warns of 'gaps' in the UK's defense capabilities, saying Russia is likely to intensify its hybrid warfare against Europe.",
+        "hashtags": [
+            "#UKDefense",
+            "#Knighton",
+            "#RussiaHybridWarfare"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "UK Defense Chief Warns of 'Gaps' in Capabilities",
+                "text": "Air Chief Marshall Sir Richard Knighton warns of 'gaps' in the UK's defense capabilities, saying Russia is likely to intensify its hybrid warfare against Europe.",
+                "image_search_query": "Air Chief Marshall Sir Richard Knighton"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Russia's Hybrid Warfare",
+                "text": "Russia is likely to intensify its hybrid warfare against Europe, with strikes on Ukraine and cyber-attacks on the British energy sector.",
+                "image_search_query": "Russia's hybrid warfare United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "UK's Defense Capabilities",
+                "text": "The UK's defense capabilities are at their lowest point, with old equipment being retired and replacements not ready to be deployed.",
+                "image_search_query": "UK's defense capabilities United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T19:37:42+00:00"
+}

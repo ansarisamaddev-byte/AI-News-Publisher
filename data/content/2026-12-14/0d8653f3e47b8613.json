@@ -1,0 +1,63 @@
+{
+    "news_id": "0d8653f3e47b8613",
+    "country": "CO",
+    "main_subject": {
+        "name": "Abelardo de la Espriella",
+        "type": "person",
+        "image_search_query": "Abelardo de la Espriella"
+    },
+    "classification": {
+        "country": "CO",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "south-western Colombia",
+        "tags": [
+            "Colombian president",
+            "armed attack",
+            "narcoterrorism"
+        ],
+        "classification_reason": "The article is about Abelardo de la Espriella, the Colombian president, and his response to an armed attack in Colombia.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Abelardo de la Espriella Responds to Armed Attack in Colombia",
+        "caption": "Abelardo de la Espriella, the Colombian president, addresses the latest armed attack in south-western Colombia.",
+        "hashtags": [
+            "#ColombianPresident",
+            "#AbelardoDeLaEspriella",
+            "#ArmedAttack"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Abelardo de la Espriella Responds to Armed Attack in Colombia",
+                "text": "Abelardo de la Espriella, the Colombian president, addresses the latest armed attack in south-western Colombia.",
+                "image_search_query": "Abelardo de la Espriella"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Armed Attack in Yarumales",
+                "text": "An armed attack on a village in Yarumales, south of Cali, has killed at least 13 people and injured seven others.",
+                "image_search_query": "Armed attack in Yarumales Co"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Response from President",
+                "text": "Abelardo de la Espriella, the president, calls for justice and retaliation against those responsible for the attack.",
+                "image_search_query": "Response from President Co"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T18:16:02+00:00"
+}
