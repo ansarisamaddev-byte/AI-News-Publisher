@@ -1,0 +1,75 @@
+{
+  "news_id": "61e8bd691f9befda",
+  "title": "Lee Majors Dies at 87",
+  "main_subject": {
+    "name": "Lee Majors",
+    "type": "person",
+    "image_search_query": "Lee Majors"
+  },
+  "category": "entertainment",
+  "tags": [
+    "TV actor",
+    "1960s",
+    "1970s",
+    "1980s"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T16:43:12+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Lee Majors Dies at 87",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lee Majors"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Lee Majors' Career",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lee Majors career United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Lee Majors' Roles",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lee Majors roles United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "cinema film entertainment"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "news_id": "33946a4068058ede",
+  "title": "Israel's New Foreign Minister Calls Gaza Suffering a 'Human Tragedy'",
+  "main_subject": {
+    "name": "Yair Lapid",
+    "type": "person",
+    "image_search_query": "Yair Lapid"
+  },
+  "category": "politics",
+  "tags": [
+    "foreign minister",
+    "Gaza",
+    "Palestinians"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T18:45:13+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Israel's New Foreign Minister Calls Gaza Suffering a 'Human Tragedy'",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Yair Lapid"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Speech at Foreign Ministry Handover Ceremony",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Israel foreign ministry handover ceremony"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Key Points",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jewish settlers, Palestinian state Israel"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

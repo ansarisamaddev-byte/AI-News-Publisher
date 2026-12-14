@@ -1,63 +1,66 @@
 {
-    "news_id": "38fbe20c5917b4c1",
+  "news_id": "38fbe20c5917b4c1",
+  "country": "SERBIA",
+  "main_subject": {
+    "name": "Serbia",
+    "type": "other",
+    "image_search_query": "Serbia"
+  },
+  "classification": {
     "country": "SERBIA",
-    "main_subject": {
-        "name": "Serbia",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "accident",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Serbia",
+    "tags": [
+      "accident",
+      "explosive",
+      "sabotage"
+    ],
+    "classification_reason": "Serbia's acting defence minister's statement about the possibility of sabotage",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Smoke Rises from Serbia Blast Site",
+    "caption": "Smoke continues to rise from the site of a deadly explosion at a Serbian explosives factory.",
+    "hashtags": [
+      "#SerbiaBlast",
+      "#Explosive",
+      "#Sabotage"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Smoke Rises from Serbia Blast Site",
+        "text": "Smoke continues to rise from the site of a deadly explosion at a Serbian explosives factory.",
         "image_search_query": "Serbia"
-    },
-    "classification": {
-        "country": "SERBIA",
-        "category": "technology",
-        "subcategory": "accident",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Serbia",
-        "tags": [
-            "accident",
-            "explosive",
-            "sabotage"
-        ],
-        "classification_reason": "Serbia's acting defence minister's statement about the possibility of sabotage",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Smoke Rises from Serbia Blast Site",
-        "caption": "Smoke continues to rise from the site of a deadly explosion at a Serbian explosives factory.",
-        "hashtags": [
-            "#SerbiaBlast",
-            "#Explosive",
-            "#Sabotage"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Smoke Rises from Serbia Blast Site",
-                "text": "Smoke continues to rise from the site of a deadly explosion at a Serbian explosives factory.",
-                "image_search_query": "Serbia"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "A deadly explosion at a Serbian explosives factory killed 13 people and injured nearly 1,800 others.",
-                "image_search_query": "Explosive factory explosion Serbia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The cause of the explosion has not yet been determined, but Serbia's acting defence minister said he has not ruled out the possibility of sabotage.",
-                "image_search_query": "Acting defence minister Serbia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T10:38:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "A deadly explosion at a Serbian explosives factory killed 13 people and injured nearly 1,800 others.",
+        "image_search_query": "Explosive factory explosion Serbia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The cause of the explosion has not yet been determined, but Serbia's acting defence minister said he has not ruled out the possibility of sabotage.",
+        "image_search_query": "Acting defence minister Serbia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T10:38:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/38fbe20c5917b4c1/video.mp4"
 }

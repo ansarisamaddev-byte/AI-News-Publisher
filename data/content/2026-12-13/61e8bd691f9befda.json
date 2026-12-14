@@ -1,64 +1,67 @@
 {
-    "news_id": "61e8bd691f9befda",
+  "news_id": "61e8bd691f9befda",
+  "country": "US",
+  "main_subject": {
+    "name": "Lee Majors",
+    "type": "person",
+    "image_search_query": "Lee Majors"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Lee Majors",
-        "type": "person",
+    "category": "entertainment",
+    "subcategory": "TV actor",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Detroit, Michigan",
+    "tags": [
+      "TV actor",
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "classification_reason": "Lee Majors was a prominent TV actor who rose to fame in the 1960s and 1980s, known for his action-packed roles in various TV shows.",
+    "selected_channels": [
+      "entertainment-news"
+    ]
+  },
+  "content": {
+    "title": "Lee Majors Dies at 87",
+    "caption": "TV actor Lee Majors, one of television's biggest stars in the 1970s and 1980s, has died at the age of 87.",
+    "hashtags": [
+      "#LeeMajors",
+      "#TVActor",
+      "#87"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Lee Majors Dies at 87",
+        "text": "TV actor Lee Majors, one of television's biggest stars in the 1970s and 1980s, has died at the age of 87.",
         "image_search_query": "Lee Majors"
-    },
-    "classification": {
-        "country": "US",
-        "category": "entertainment",
-        "subcategory": "TV actor",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Detroit, Michigan",
-        "tags": [
-            "TV actor",
-            "1960s",
-            "1970s",
-            "1980s"
-        ],
-        "classification_reason": "Lee Majors was a prominent TV actor who rose to fame in the 1960s and 1980s, known for his action-packed roles in various TV shows.",
-        "selected_channels": [
-            "entertainment-news"
-        ]
-    },
-    "content": {
-        "title": "Lee Majors Dies at 87",
-        "caption": "TV actor Lee Majors, one of television's biggest stars in the 1970s and 1980s, has died at the age of 87.",
-        "hashtags": [
-            "#LeeMajors",
-            "#TVActor",
-            "#87"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Lee Majors Dies at 87",
-                "text": "TV actor Lee Majors, one of television's biggest stars in the 1970s and 1980s, has died at the age of 87.",
-                "image_search_query": "Lee Majors"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Lee Majors' Career",
-                "text": "Lee Majors rose to fame in the 1960s and 1980s, known for his action-packed roles in various TV shows.",
-                "image_search_query": "Lee Majors career United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Lee Majors' Roles",
-                "text": "Lee Majors played ex-astronaut-turned-bionic superhuman in 'The Six Million Dollar Man' and served as a secret agent for the US government in 'The Fall Guy'.",
-                "image_search_query": "Lee Majors roles United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T16:43:12+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Lee Majors' Career",
+        "text": "Lee Majors rose to fame in the 1960s and 1980s, known for his action-packed roles in various TV shows.",
+        "image_search_query": "Lee Majors career United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Lee Majors' Roles",
+        "text": "Lee Majors played ex-astronaut-turned-bionic superhuman in 'The Six Million Dollar Man' and served as a secret agent for the US government in 'The Fall Guy'.",
+        "image_search_query": "Lee Majors roles United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-13T16:43:12+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-13/61e8bd691f9befda/video.mp4"
 }
