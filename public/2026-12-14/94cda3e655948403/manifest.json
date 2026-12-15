@@ -1,0 +1,74 @@
+{
+  "news_id": "94cda3e655948403",
+  "title": "Zambia's President Hakainde Hichilema Faces Challenges in Maintaining Democratic Practices",
+  "main_subject": {
+    "name": "Hakainde Hichilema",
+    "type": "person",
+    "image_search_query": "Hakainde Hichilema"
+  },
+  "category": "politics",
+  "tags": [
+    "Zambian politics",
+    "democratic erosion",
+    "Hakainde Hichilema"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T17:53:53+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Zambia's President Hakainde Hichilema Faces Challenges in Maintaining Democratic Practices",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Hakainde Hichilema"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Accusations of Authoritarianism",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Zambia's political landscape"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Democratic Practices",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Zambia's political reforms"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}
