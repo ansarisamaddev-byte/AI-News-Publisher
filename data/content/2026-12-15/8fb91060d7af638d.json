@@ -1,0 +1,65 @@
+{
+    "news_id": "8fb91060d7af638d",
+    "country": "US",
+    "main_subject": {
+        "name": "Naizaya Gaddist",
+        "type": "person",
+        "image_search_query": "Naizaya Gaddist"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "criminal justice",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York",
+        "tags": [
+            "politics",
+            "criminal justice",
+            "juvenile justice",
+            "child abuse"
+        ],
+        "classification_reason": "The article primarily focuses on the legal proceedings of a teenager accused of murder, highlighting the complexities of juvenile justice and the impact of the case on the community.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Teenager Pleads Not Guilty to Murder of Chef in New York Subway Attack",
+        "caption": "A 17-year-old has pleaded not guilty to the murder of Liang Jie Cai after the restaurant chef was attacked on a New York City subway. The case highlights the challenges of juvenile justice and the impact of the attack on the community.",
+        "hashtags": [
+            "#politics",
+            "#criminaljustice",
+            "#juvenilejustice",
+            "#childabuse"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Teenager Pleads Not Guilty to Murder of Chef in New",
+                "text": "A 17-year-old has pleaded not guilty to the murder of Liang Jie Cai after the restaurant chef was attacked on a New York City subway. The case highlights the challenges of juvenile justice and the",
+                "image_search_query": "Naizaya Gaddist"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The attack on the 42-year-old Chinese immigrant last month - which led to Liang's death in hospital days later - ignited outrage in the US and China.",
+                "image_search_query": "New York City subway attack United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Details",
+                "text": "Gaddist is being tried as an adult. The 13-year-old boy - who was 12 at the time of the attack - has been charged with second-degree murder for his alleged involvement. The 15-year-old girl faces assault charges.",
+                "image_search_query": "Liang Jie Cai United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T22:25:15+00:00"
+}

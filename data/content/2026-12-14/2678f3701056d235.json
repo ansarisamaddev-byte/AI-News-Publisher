@@ -1,0 +1,65 @@
+{
+    "news_id": "2678f3701056d235",
+    "country": "SERBIA",
+    "main_subject": {
+        "name": "Serbia",
+        "type": "place",
+        "image_search_query": "Serbia"
+    },
+    "classification": {
+        "country": "SERBIA",
+        "category": "technology",
+        "subcategory": "explosives",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Serbia",
+        "tags": [
+            "explosives",
+            "blast",
+            "damage",
+            "Belgrade"
+        ],
+        "classification_reason": "The article focuses on the scale and impact of a deadly blast at an explosives factory in Serbia.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Serbia Explosives Factory Blast: 2,000 Buildings Damaged or Destroyed",
+        "caption": "Satellite images reveal the scale of damage from a deadly blast at an explosives factory in Serbia.",
+        "hashtags": [
+            "#explosives",
+            "#blast",
+            "#damage",
+            "#Belgrade"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Serbia Explosives Factory Blast: 2,000 Buildings Damaged or Destroyed",
+                "text": "Satellite images reveal the scale of damage from a deadly blast at an explosives factory in Serbia.",
+                "image_search_query": "Serbia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Scale of Damage",
+                "text": "Over 2,000 buildings have been damaged or destroyed within 2km of the blast site.",
+                "image_search_query": "Serbia explosives factory blast scale"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "Over 1,700 people were injured in the blast, with at least 12 fatalities.",
+                "image_search_query": "Serbia explosives factory blast impact"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T18:07:22+00:00"
+}

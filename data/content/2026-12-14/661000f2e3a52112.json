@@ -1,0 +1,60 @@
+{
+    "news_id": "661000f2e3a52112",
+    "country": "SERBIA",
+    "main_subject": {
+        "name": "Aleksandar VuÄiÄ",
+        "type": "person",
+        "image_search_query": "Aleksandar VuÄiÄ"
+    },
+    "classification": {
+        "country": "SERBIA",
+        "category": "politics",
+        "subcategory": "political transition",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Serbia",
+        "tags": [
+            "Serbian politician"
+        ],
+        "classification_reason": "Aleksandar VuÄiÄ is the main subject of the article, who is a key figure in the political transition in Serbia.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Serbian politician Aleksandar VuÄiÄ faces political transition amid explosive factory blast",
+        "caption": "Aleksandar VuÄiÄ, Serbia's interim president, faces a political transition as the country investigates the deadly explosion at the Prva Iskra explosives factory.",
+        "hashtags": [
+            "#SerbianPolitics",
+            "#ExplosiveFactoryBlast"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Serbian politician Aleksandar VuÄiÄ faces political transition amid explosive factory",
+                "text": "Aleksandar VuÄiÄ, Serbia's interim president, faces a political transition as the country investigates the deadly explosion at the Prva Iskra explosives factory.",
+                "image_search_query": "Aleksandar VuÄiÄ"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Explosive Factory Blast",
+                "text": "A deadly explosion at the Prva Iskra explosives factory in Serbia has raised questions about the cause and who is responsible.",
+                "image_search_query": "Prva Iskra explosives factory Serbia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Political Transition",
+                "text": "The country is in the middle of a critical political transition, with a new prime minister yet to take office.",
+                "image_search_query": "Serbian political transition Serbia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T17:55:28+00:00"
+}

@@ -1,0 +1,63 @@
+{
+    "news_id": "038885f07184d5e9",
+    "country": "CHINA",
+    "main_subject": {
+        "name": "Gansu province",
+        "type": "place",
+        "image_search_query": "Gansu province"
+    },
+    "classification": {
+        "country": "CHINA",
+        "category": "technology",
+        "subcategory": "earthquake",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Gansu province, China",
+        "tags": [
+            "earthquake",
+            "earthquake strikes",
+            "Gansu province"
+        ],
+        "classification_reason": "The article is about a specific earthquake in Gansu province, China, which is a significant event.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Scores killed as earthquake strikes mountainous Chinese region",
+        "caption": "Scores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west.",
+        "hashtags": [
+            "#earthquake",
+            "#earthquakestrikes",
+            "#Gansuprovince"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Scores killed as earthquake strikes mountainous Chinese region",
+                "text": "Scores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west.",
+                "image_search_query": "Gansu province"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened?",
+                "text": "A magnitude 5.8 earthquake struck Gansu province in China's north-west, resulting in scores of deaths and injuries.",
+                "image_search_query": "earthquake, Gansu province, China"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter?",
+                "text": "The earthquake caused buildings and homes to collapse, leaving dozens trapped, and rescue teams worked in snowy conditions.",
+                "image_search_query": "earthquake, Gansu province, China, rescue teams"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T09:19:52+00:00"
+}
