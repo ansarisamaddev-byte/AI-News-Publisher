@@ -1,0 +1,73 @@
+{
+  "news_id": "293c17ada0fe1734",
+  "title": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
+  "main_subject": {
+    "name": "Russia and Ukraine",
+    "type": "other",
+    "image_search_query": "Russia and Ukraine"
+  },
+  "category": "business",
+  "tags": [
+    "prisoner exchanges",
+    "war"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T15:28:02+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Russia and Ukraine"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Prisoner Exchange Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Belarus prisoner exchange Russia"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Russia prisoner exchanges"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

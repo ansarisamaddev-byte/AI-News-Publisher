@@ -1,0 +1,73 @@
+{
+  "news_id": "87fe5fc055bb8874",
+  "title": "Ulrich Siegmund Announces Remigration Plan",
+  "main_subject": {
+    "name": "Ulrich Siegmund",
+    "type": "person",
+    "image_search_query": "Ulrich Siegmund"
+  },
+  "category": "politics",
+  "tags": [
+    "far-right",
+    "Ulrich Siegmund"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T17:02:38+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Ulrich Siegmund Announces Remigration Plan",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ulrich Siegmund"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Remigration Plan Announced",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Saxony-Anhalt, remigration, illegal immigration Germany"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Remigration Plan Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ulrich Siegmund, Saxony-Anhalt, remigration Germany"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

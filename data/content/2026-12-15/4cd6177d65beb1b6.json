@@ -1,62 +1,65 @@
 {
-    "news_id": "4cd6177d65beb1b6",
+  "news_id": "4cd6177d65beb1b6",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Félix Tshisekedi",
+    "type": "person",
+    "image_search_query": "Félix Tshisekedi"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Félix Tshisekedi",
-        "type": "person",
+    "category": "business",
+    "subcategory": "money laundering",
+    "importance_score": 9,
+    "relevance_score": 9,
+    "region": "Belgium",
+    "tags": [
+      "money laundering",
+      "Félix Tshisekedi",
+      "Democratic Republic of Congo"
+    ],
+    "classification_reason": "The article is about Félix Tshisekedi, the President of the Democratic Republic of Congo, and the money laundering investigation targeting his family in Belgium.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Belgium Confirms Searches on Félix Tshisekedi's Properties",
+    "caption": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium as part of an investigation into alleged international money laundering.",
+    "hashtags": [
+      "#FélixTshisekedi",
+      "#BelgiumMoneyLaundering"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Belgium Confirms Searches on Félix Tshisekedi's Properties",
+        "text": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium as part of an investigation into alleged international money laundering.",
         "image_search_query": "Félix Tshisekedi"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "money laundering",
-        "importance_score": 9,
-        "relevance_score": 9,
-        "region": "Belgium",
-        "tags": [
-            "money laundering",
-            "Félix Tshisekedi",
-            "Democratic Republic of Congo"
-        ],
-        "classification_reason": "The article is about Félix Tshisekedi, the President of the Democratic Republic of Congo, and the money laundering investigation targeting his family in Belgium.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Belgium Confirms Searches on Félix Tshisekedi's Properties",
-        "caption": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium as part of an investigation into alleged international money laundering.",
-        "hashtags": [
-            "#FélixTshisekedi",
-            "#BelgiumMoneyLaundering"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Belgium Confirms Searches on Félix Tshisekedi's Properties",
-                "text": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium as part of an investigation into alleged international money laundering.",
-                "image_search_query": "Félix Tshisekedi"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Investigation Details",
-                "text": "The investigation into Félix Tshisekedi's family in Belgium is part of a judicial investigation into money laundering, initiated following complaints filed by NGOs in July 2025.",
-                "image_search_query": "investigation details Félix Tshisekedi India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Searches and Allegations",
-                "text": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium on October 14, 2026, as part of the investigation. The searches were conducted in Brussels and various municipalities across Flemish Brabant and Walloon Brabant.",
-                "image_search_query": "searches Félix Tshisekedi India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T16:49:17+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Investigation Details",
+        "text": "The investigation into Félix Tshisekedi's family in Belgium is part of a judicial investigation into money laundering, initiated following complaints filed by NGOs in July 2025.",
+        "image_search_query": "investigation details Félix Tshisekedi India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Searches and Allegations",
+        "text": "Belgian police conducted searches on Félix Tshisekedi's properties in Belgium on October 14, 2026, as part of the investigation. The searches were conducted in Brussels and various municipalities across Flemish Brabant and Walloon Brabant.",
+        "image_search_query": "searches Félix Tshisekedi India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T16:49:17+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/4cd6177d65beb1b6/video.mp4"
 }

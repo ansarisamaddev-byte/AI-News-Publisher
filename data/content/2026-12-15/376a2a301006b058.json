@@ -1,63 +1,66 @@
 {
-    "news_id": "376a2a301006b058",
+  "news_id": "376a2a301006b058",
+  "country": "VENEZUELA",
+  "main_subject": {
+    "name": "Delcy Rodríguez",
+    "type": "person",
+    "image_search_query": "Delcy Rodríguez"
+  },
+  "classification": {
     "country": "VENEZUELA",
-    "main_subject": {
-        "name": "Delcy Rodríguez",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "political pardons",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Venezuela",
+    "tags": [
+      "Venezuela",
+      "Delcy Rodríguez",
+      "political pardons"
+    ],
+    "classification_reason": "Delcy Rodríguez is the main subject of the article, who issued the pardons for political prisoners.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Venezuela Pardons More Than 1,000 Political Detainees",
+    "caption": "Venezuela's interim president Delcy Rodríguez issued pardons for more than 1,000 political prisoners.",
+    "hashtags": [
+      "#VenezuelaPardons",
+      "#DelcyRodriguez",
+      "#PoliticalDetainees"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Venezuela Pardons More Than 1,000 Political Detainees",
+        "text": "Venezuela's interim president Delcy Rodríguez issued pardons for more than 1,000 political prisoners.",
         "image_search_query": "Delcy Rodríguez"
-    },
-    "classification": {
-        "country": "VENEZUELA",
-        "category": "politics",
-        "subcategory": "political pardons",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Venezuela",
-        "tags": [
-            "Venezuela",
-            "Delcy Rodríguez",
-            "political pardons"
-        ],
-        "classification_reason": "Delcy Rodríguez is the main subject of the article, who issued the pardons for political prisoners.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Venezuela Pardons More Than 1,000 Political Detainees",
-        "caption": "Venezuela's interim president Delcy Rodríguez issued pardons for more than 1,000 political prisoners.",
-        "hashtags": [
-            "#VenezuelaPardons",
-            "#DelcyRodriguez",
-            "#PoliticalDetainees"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Venezuela Pardons More Than 1,000 Political Detainees",
-                "text": "Venezuela's interim president Delcy Rodríguez issued pardons for more than 1,000 political prisoners.",
-                "image_search_query": "Delcy Rodríguez"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "Venezuela's interim president Delcy Rodríguez pardoned more than 1,000 political prisoners, including 322 who were still in detention.",
-                "image_search_query": "Venezuela political prisoners"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "The pardons were welcomed by US Secretary of State Marco Rubio, who urged Venezuelan authorities to release political prisoners and institute reforms.",
-                "image_search_query": "Delcy Rodríguez pardons Venezuela"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T11:21:45+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "Venezuela's interim president Delcy Rodríguez pardoned more than 1,000 political prisoners, including 322 who were still in detention.",
+        "image_search_query": "Venezuela political prisoners"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "The pardons were welcomed by US Secretary of State Marco Rubio, who urged Venezuelan authorities to release political prisoners and institute reforms.",
+        "image_search_query": "Delcy Rodríguez pardons Venezuela"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T11:21:45+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/376a2a301006b058/video.mp4"
 }
