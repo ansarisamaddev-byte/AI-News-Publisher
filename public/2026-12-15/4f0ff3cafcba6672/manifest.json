@@ -1,0 +1,74 @@
+{
+  "news_id": "4f0ff3cafcba6672",
+  "title": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes PM",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "category": "business",
+  "tags": [
+    "Israeli PM",
+    "Moroccan Jewish roots",
+    "Israeli-Palestinian conflict"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T22:17:46+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gadi Eisenkot"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Gadi Eisenkot's appointment",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gadi Eisenkot, King Mohammed VI Israel"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on the relationship",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gadi Eisenkot, King Mohammed VI, relationship Israel"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

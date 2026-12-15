@@ -1,59 +1,62 @@
 {
-    "news_id": "7e3aada017512c39",
+  "news_id": "7e3aada017512c39",
+  "country": "MEXICO",
+  "main_subject": {
+    "name": "Mexico City",
+    "type": "place",
+    "image_search_query": "Mexico City"
+  },
+  "classification": {
     "country": "MEXICO",
-    "main_subject": {
-        "name": "Mexico City",
-        "type": "place",
+    "category": "business",
+    "subcategory": "sports",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "Mexico City",
+    "tags": [
+      "Mexico City"
+    ],
+    "classification_reason": "The article is about an annual race in Mexico City.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Mexico City Annual Santa Run",
+    "caption": "Runners and pets dressed in Santa costumes participate in the eighth annual race.",
+    "hashtags": [
+      "#MexicoCitySantaRun"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Mexico City Annual Santa Run",
+        "text": "Runners and pets dressed in Santa costumes participate in the eighth annual race.",
         "image_search_query": "Mexico City"
-    },
-    "classification": {
-        "country": "MEXICO",
-        "category": "business",
-        "subcategory": "sports",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "Mexico City",
-        "tags": [
-            "Mexico City"
-        ],
-        "classification_reason": "The article is about an annual race in Mexico City.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Mexico City Annual Santa Run",
-        "caption": "Runners and pets dressed in Santa costumes participate in the eighth annual race.",
-        "hashtags": [
-            "#MexicoCitySantaRun"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Mexico City Annual Santa Run",
-                "text": "Runners and pets dressed in Santa costumes participate in the eighth annual race.",
-                "image_search_query": "Mexico City"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "The annual Santa Run is a popular event in Mexico City.",
-                "image_search_query": "Santa Run Mexico City"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "The event attracts thousands of participants.",
-                "image_search_query": "Santa Run Mexico City participants"
-            }
-        ]
-    },
-    "article_text_available": false,
-    "article_text_note": "Full article unavailable. Generated using RSS information only.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T19:31:20+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "The annual Santa Run is a popular event in Mexico City.",
+        "image_search_query": "Santa Run Mexico City"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "The event attracts thousands of participants.",
+        "image_search_query": "Santa Run Mexico City participants"
+      }
+    ]
+  },
+  "article_text_available": false,
+  "article_text_note": "Full article unavailable. Generated using RSS information only.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T19:31:20+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/7e3aada017512c39/video.mp4"
 }

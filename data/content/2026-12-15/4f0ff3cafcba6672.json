@@ -1,63 +1,66 @@
 {
-    "news_id": "4f0ff3cafcba6672",
+  "news_id": "4f0ff3cafcba6672",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Gadi Eisenkot",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "Israeli PM",
+      "Moroccan Jewish roots",
+      "Israeli-Palestinian conflict"
+    ],
+    "classification_reason": "The article is about Gadi Eisenkot's appointment as the first ambassador to Israel after becoming the new prime minister of Israel, highlighting his Moroccan Jewish roots and the political changes in Israel.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes PM",
+    "caption": "King Mohammed VI of Morocco has appointed Gadi Eisenkot as the country's first ambassador to Israel, marking a significant shift in the relationship between the two nations.",
+    "hashtags": [
+      "#GadiEisenkot",
+      "#MoroccanJewishRoots",
+      "#IsraeliPM"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes",
+        "text": "King Mohammed VI of Morocco has appointed Gadi Eisenkot as the country's first ambassador to Israel, marking a significant shift in the relationship between the two nations.",
         "image_search_query": "Gadi Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "Israeli PM",
-            "Moroccan Jewish roots",
-            "Israeli-Palestinian conflict"
-        ],
-        "classification_reason": "The article is about Gadi Eisenkot's appointment as the first ambassador to Israel after becoming the new prime minister of Israel, highlighting his Moroccan Jewish roots and the political changes in Israel.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes PM",
-        "caption": "King Mohammed VI of Morocco has appointed Gadi Eisenkot as the country's first ambassador to Israel, marking a significant shift in the relationship between the two nations.",
-        "hashtags": [
-            "#GadiEisenkot",
-            "#MoroccanJewishRoots",
-            "#IsraeliPM"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Morocco appoints first ambassador to Israel after Gadi Eisenkot becomes",
-                "text": "King Mohammed VI of Morocco has appointed Gadi Eisenkot as the country's first ambassador to Israel, marking a significant shift in the relationship between the two nations.",
-                "image_search_query": "Gadi Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Gadi Eisenkot's appointment",
-                "text": "Gadi Eisenkot, who has Moroccan Jewish roots, has been appointed as the first ambassador to Israel after becoming the new prime minister of Israel.",
-                "image_search_query": "Gadi Eisenkot, King Mohammed VI Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on the relationship",
-                "text": "The appointment of Gadi Eisenkot as the first ambassador to Israel is expected to improve relations between Morocco and Israel, especially with the Moroccan Jewish community.",
-                "image_search_query": "Gadi Eisenkot, King Mohammed VI, relationship Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T22:17:46+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Gadi Eisenkot's appointment",
+        "text": "Gadi Eisenkot, who has Moroccan Jewish roots, has been appointed as the first ambassador to Israel after becoming the new prime minister of Israel.",
+        "image_search_query": "Gadi Eisenkot, King Mohammed VI Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on the relationship",
+        "text": "The appointment of Gadi Eisenkot as the first ambassador to Israel is expected to improve relations between Morocco and Israel, especially with the Moroccan Jewish community.",
+        "image_search_query": "Gadi Eisenkot, King Mohammed VI, relationship Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-14T22:17:46+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/4f0ff3cafcba6672/video.mp4"
 }
