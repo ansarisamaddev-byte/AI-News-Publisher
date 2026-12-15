@@ -1,0 +1,64 @@
+{
+    "news_id": "9a5aaed08a2eab96",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Air India",
+        "type": "company",
+        "image_search_query": "Air India"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "aircraft safety",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "India",
+        "tags": [
+            "aircraft",
+            "crash",
+            "investigation",
+            "report"
+        ],
+        "classification_reason": "The article discusses the investigation and report of the Air India crash, which is a significant event in the aviation industry.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Top court asks for Air India crash report to be submitted confidentially",
+        "caption": "India's Supreme Court has asked the agency investigating the 2025 Air India crash to submit its final report to the court confidentially.",
+        "hashtags": [
+            "#AirIndia",
+            "#SupremeCourt",
+            "#AircraftSafety"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Top court asks for Air India crash report to be",
+                "text": "India's Supreme Court has asked the agency investigating the 2025 Air India crash to submit its final report to the court confidentially.",
+                "image_search_query": "Air India"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Crash Investigation",
+                "text": "The 2025 Air India crash is a critical event in the aviation industry.",
+                "image_search_query": "2025 Air India crash"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Supreme Court Inquiry",
+                "text": "The Supreme Court has asked for the final report to be submitted confidentially.",
+                "image_search_query": "Supreme Court inquiry India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T11:29:12+00:00"
+}

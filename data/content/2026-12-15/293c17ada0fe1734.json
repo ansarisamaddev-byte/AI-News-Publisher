@@ -1,0 +1,62 @@
+{
+    "news_id": "293c17ada0fe1734",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Russia and Ukraine",
+        "type": "other",
+        "image_search_query": "Russia and Ukraine"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "business",
+        "subcategory": "prisoner exchanges",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Belarus, Ukraine, Russia",
+        "tags": [
+            "prisoner exchanges",
+            "war"
+        ],
+        "classification_reason": "The article discusses prisoner exchanges between Russia and Ukraine, which is a significant event in the ongoing war.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
+        "caption": "Russia and Ukraine have begun the largest prisoner exchange of the war, with 500 people on each side being released.",
+        "hashtags": [
+            "#RussiaPrisoners",
+            "#UkrainePrisoners",
+            "#PrisonerExchange"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
+                "text": "Russia and Ukraine have begun the largest prisoner exchange of the war, with 500 people on each side being released.",
+                "image_search_query": "Russia and Ukraine"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Prisoner Exchange Details",
+                "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+                "image_search_query": "Belarus prisoner exchange Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The prisoner exchanges have been ongoing since the start of Russia's full-scale invasion of Ukraine in February 2022, with 78 exchanges taking place so far.",
+                "image_search_query": "Russia prisoner exchanges"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T15:28:02+00:00"
+}

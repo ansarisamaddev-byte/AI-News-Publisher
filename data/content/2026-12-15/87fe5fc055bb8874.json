@@ -1,0 +1,61 @@
+{
+    "news_id": "87fe5fc055bb8874",
+    "country": "GERMANY",
+    "main_subject": {
+        "name": "Ulrich Siegmund",
+        "type": "person",
+        "image_search_query": "Ulrich Siegmund"
+    },
+    "classification": {
+        "country": "GERMANY",
+        "category": "politics",
+        "subcategory": "far-right",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Germany",
+        "tags": [
+            "far-right",
+            "Ulrich Siegmund"
+        ],
+        "classification_reason": "Far-right politician in Saxony-Anhalt",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Ulrich Siegmund Announces Remigration Plan",
+        "caption": "Far-right leader Ulrich Siegmund announces a remigration plan to combat illegal immigration.",
+        "hashtags": [
+            "#UlrichSiegmund",
+            "#RemigrationPlan"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ulrich Siegmund Announces Remigration Plan",
+                "text": "Far-right leader Ulrich Siegmund announces a remigration plan to combat illegal immigration.",
+                "image_search_query": "Ulrich Siegmund"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Remigration Plan Announced",
+                "text": "Ulrich Siegmund, newly elected far-right leader of Saxony-Anhalt, announces a remigration plan to combat illegal immigration.",
+                "image_search_query": "Saxony-Anhalt, remigration, illegal immigration Germany"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Remigration Plan Details",
+                "text": "Ulrich Siegmund details the remigration plan, including measures to combat illegal migration and encourage return of foreign workers.",
+                "image_search_query": "Ulrich Siegmund, Saxony-Anhalt, remigration Germany"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T17:02:38+00:00"
+}
