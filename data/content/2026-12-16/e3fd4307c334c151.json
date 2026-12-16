@@ -1,0 +1,63 @@
+{
+    "news_id": "e3fd4307c334c151",
+    "country": "KENYA",
+    "main_subject": {
+        "name": "Kenya",
+        "type": "other",
+        "image_search_query": "Kenya"
+    },
+    "classification": {
+        "country": "KENYA",
+        "category": "health",
+        "subcategory": "anthrax outbreak",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Kenya",
+        "tags": [
+            "anthrax outbreak",
+            "Kenya",
+            "Kenyan health"
+        ],
+        "classification_reason": "The article is primarily about an anthrax outbreak in Kenya, including details on the number of deaths, affected areas, and quarantine measures.",
+        "selected_channels": [
+            "health-news"
+        ]
+    },
+    "content": {
+        "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+        "caption": "Authorities urge people to avoid slaughtering livestock and have announced quarantine measures.",
+        "hashtags": [
+            "#anthraxoutbreak",
+            "#Kenya",
+            "#Kenyanhealth"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Five dead after eating anthrax-infected hippo meat in Kenya",
+                "text": "Authorities urge people to avoid slaughtering livestock and have announced quarantine measures.",
+                "image_search_query": "Kenya"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+                "image_search_query": "Kenya quarantine measures"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "More than 150 people have shown symptoms of the disease, while 1,456 others are considered at risk of infection.",
+                "image_search_query": "Kenya anthrax outbreak details"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T05:41:11+00:00"
+}

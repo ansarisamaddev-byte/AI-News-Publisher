@@ -1,0 +1,63 @@
+{
+    "news_id": "912a0daed4ad3a68",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Paul Kagame",
+        "type": "person",
+        "image_search_query": "Paul Kagame"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "Rwanda",
+        "tags": [
+            "Rwanda",
+            "President",
+            "Kagame"
+        ],
+        "classification_reason": "Paul Kagame is the central figure in the article, addressing sanctions against Rwanda and his country's response.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Rwanda's President Paul Kagame Responds to EU Sanctions",
+        "caption": "Rwanda's President Paul Kagame addresses the EU over sanctions on his country's new mining minister.",
+        "hashtags": [
+            "#Rwanda",
+            "#Kagame",
+            "#EU"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rwanda's President Paul Kagame Responds to EU Sanctions",
+                "text": "Rwanda's President Paul Kagame addresses the EU over sanctions on his country's new mining minister.",
+                "image_search_query": "Paul Kagame"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Sanctions on Alice Uwase",
+                "text": "The European Union imposed sanctions on Rwanda's newly appointed minister, Alice Uwase, over allegations of profiting from the conflict in DR Congo.",
+                "image_search_query": "Alice Uwase Rwanda India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Kagame's Response",
+                "text": "President Kagame dismissed the sanctions, calling them an act of contempt and an attempt to punish Rwanda.",
+                "image_search_query": "President Kagame Rwanda India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T07:38:40+00:00"
+}
