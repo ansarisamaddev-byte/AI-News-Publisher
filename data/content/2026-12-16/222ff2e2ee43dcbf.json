@@ -1,63 +1,66 @@
 {
-    "news_id": "222ff2e2ee43dcbf",
+  "news_id": "222ff2e2ee43dcbf",
+  "country": "US",
+  "main_subject": {
+    "name": "Cynthia Roe",
+    "type": "person",
+    "image_search_query": "Cynthia Roe"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Cynthia Roe",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "criminal charges",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Florida",
+    "tags": [
+      "pet raccoon attack",
+      "child neglect",
+      "aggravated manslaughter"
+    ],
+    "classification_reason": "The article is about a woman named Cynthia Roe who is facing criminal charges for allegedly killing a baby with a pet raccoon.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Florida Couple Charged After Pet Raccoon Kills Baby",
+    "caption": "A Florida couple has been charged with aggravated manslaughter of a child after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
+    "hashtags": [
+      "#FloridaRaccoonAttack",
+      "#PetRaccoonKills",
+      "#AggravatedManslaughter"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Florida Couple Charged After Pet Raccoon Kills Baby",
+        "text": "A Florida couple has been charged with aggravated manslaughter of a child after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
         "image_search_query": "Cynthia Roe"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "criminal charges",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Florida",
-        "tags": [
-            "pet raccoon attack",
-            "child neglect",
-            "aggravated manslaughter"
-        ],
-        "classification_reason": "The article is about a woman named Cynthia Roe who is facing criminal charges for allegedly killing a baby with a pet raccoon.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Florida Couple Charged After Pet Raccoon Kills Baby",
-        "caption": "A Florida couple has been charged with aggravated manslaughter of a child after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
-        "hashtags": [
-            "#FloridaRaccoonAttack",
-            "#PetRaccoonKills",
-            "#AggravatedManslaughter"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Florida Couple Charged After Pet Raccoon Kills Baby",
-                "text": "A Florida couple has been charged with aggravated manslaughter of a child after their pet raccoon killed a four-month-old baby at a nursery they ran at their home.",
-                "image_search_query": "Cynthia Roe"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "A pet raccoon killed a four-month-old baby at a nursery run by a couple in Florida.",
-                "image_search_query": "pet raccoon, baby, nursery United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The couple is facing first-degree felony charges for aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
-                "image_search_query": "Florida couple, pet raccoon, charges United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T17:46:06+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "A pet raccoon killed a four-month-old baby at a nursery run by a couple in Florida.",
+        "image_search_query": "pet raccoon, baby, nursery United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The couple is facing first-degree felony charges for aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+        "image_search_query": "Florida couple, pet raccoon, charges United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T17:46:06+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/222ff2e2ee43dcbf/video.mp4"
 }

@@ -1,63 +1,66 @@
 {
-    "news_id": "20f02d502c48233e",
+  "news_id": "20f02d502c48233e",
+  "country": "US",
+  "main_subject": {
+    "name": "E Jean Carroll",
+    "type": "person",
+    "image_search_query": "E Jean Carroll"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "E Jean Carroll",
-        "type": "person",
+    "category": "business",
+    "subcategory": "defamation lawsuits",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "defamation lawsuit",
+      "US Supreme Court",
+      "Trump"
+    ],
+    "classification_reason": "The article is about a defamation lawsuit involving E Jean Carroll, a writer, and US President Donald Trump.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "US Supreme Court Agrees to Hear Trump's Appeal in Carroll Case",
+    "caption": "The US Supreme Court has agreed to hear US President Donald Trump's appeal against a defamation judgement won by writer E Jean Carroll.",
+    "hashtags": [
+      "#DefamationLawsuit",
+      "#USSupremeCourt",
+      "#TrumpAppeal"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Supreme Court Agrees to Hear Trump's Appeal in Carroll",
+        "text": "The US Supreme Court has agreed to hear US President Donald Trump's appeal against a defamation judgement won by writer E Jean Carroll.",
         "image_search_query": "E Jean Carroll"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "defamation lawsuits",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "defamation lawsuit",
-            "US Supreme Court",
-            "Trump"
-        ],
-        "classification_reason": "The article is about a defamation lawsuit involving E Jean Carroll, a writer, and US President Donald Trump.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "US Supreme Court Agrees to Hear Trump's Appeal in Carroll Case",
-        "caption": "The US Supreme Court has agreed to hear US President Donald Trump's appeal against a defamation judgement won by writer E Jean Carroll.",
-        "hashtags": [
-            "#DefamationLawsuit",
-            "#USSupremeCourt",
-            "#TrumpAppeal"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Supreme Court Agrees to Hear Trump's Appeal in Carroll",
-                "text": "The US Supreme Court has agreed to hear US President Donald Trump's appeal against a defamation judgement won by writer E Jean Carroll.",
-                "image_search_query": "E Jean Carroll"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Background",
-                "text": "E Jean Carroll won a $83m defamation judgement against Trump in 2024.",
-                "image_search_query": "E Jean Carroll defamation judgement United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Key Details",
-                "text": "Trump was ordered to pay Carroll $83m (£65m) for defaming her.",
-                "image_search_query": "Trump defamation judgement United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T16:54:50+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Background",
+        "text": "E Jean Carroll won a $83m defamation judgement against Trump in 2024.",
+        "image_search_query": "E Jean Carroll defamation judgement United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Key Details",
+        "text": "Trump was ordered to pay Carroll $83m (£65m) for defaming her.",
+        "image_search_query": "Trump defamation judgement United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T16:54:50+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/20f02d502c48233e/video.mp4"
 }

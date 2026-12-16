@@ -1,61 +1,64 @@
 {
-    "news_id": "96e6a95e594d2b8a",
+  "news_id": "96e6a95e594d2b8a",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Gadi Eisenkot",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 9,
+    "relevance_score": 9,
+    "region": "Israel",
+    "tags": [
+      "Israeli government",
+      "politics"
+    ],
+    "classification_reason": "Gadi Eisenkot is the Israeli Prime Minister and the main subject of the article.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Israel PM Gadi Eisenkot Slams 'Racist' Attacks on Arabs",
+    "caption": "Israeli Prime Minister Gadi Eisenkot condemns 'racist' attacks on Arabs during anti-government protests.",
+    "hashtags": [
+      "#IsraeliGovernment",
+      "#GadiEisenkot"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Israel PM Gadi Eisenkot Slams 'Racist' Attacks on Arabs",
+        "text": "Israeli Prime Minister Gadi Eisenkot condemns 'racist' attacks on Arabs during anti-government protests.",
         "image_search_query": "Gadi Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 9,
-        "relevance_score": 9,
-        "region": "Israel",
-        "tags": [
-            "Israeli government",
-            "politics"
-        ],
-        "classification_reason": "Gadi Eisenkot is the Israeli Prime Minister and the main subject of the article.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Israel PM Gadi Eisenkot Slams 'Racist' Attacks on Arabs",
-        "caption": "Israeli Prime Minister Gadi Eisenkot condemns 'racist' attacks on Arabs during anti-government protests.",
-        "hashtags": [
-            "#IsraeliGovernment",
-            "#GadiEisenkot"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Israel PM Gadi Eisenkot Slams 'Racist' Attacks on Arabs",
-                "text": "Israeli Prime Minister Gadi Eisenkot condemns 'racist' attacks on Arabs during anti-government protests.",
-                "image_search_query": "Gadi Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Incidents During Protests",
-                "text": "During the latest protests, demonstrators attacked passers-by and motorists, leading to several incidents.",
-                "image_search_query": "racist attacks, passers-by, motorists Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Government Response",
-                "text": "The government vowed to crack down on 'severe and racist incidents' and protect citizens' personal security.",
-                "image_search_query": "crackdown, severe incidents, personal security Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T16:02:12+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Incidents During Protests",
+        "text": "During the latest protests, demonstrators attacked passers-by and motorists, leading to several incidents.",
+        "image_search_query": "racist attacks, passers-by, motorists Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Government Response",
+        "text": "The government vowed to crack down on 'severe and racist incidents' and protect citizens' personal security.",
+        "image_search_query": "crackdown, severe incidents, personal security Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T16:02:12+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/96e6a95e594d2b8a/video.mp4"
 }
