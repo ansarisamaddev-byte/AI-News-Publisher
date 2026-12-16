@@ -1,0 +1,64 @@
+{
+    "news_id": "7db2c7af46595c62",
+    "country": "US",
+    "main_subject": {
+        "name": "Michael Donovan",
+        "type": "person",
+        "image_search_query": "Michael Donovan"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "immigration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Virginia",
+        "tags": [
+            "immigration",
+            "sexual assault",
+            "bail"
+        ],
+        "classification_reason": "The article is primarily about Michael Donovan and Richard Moore's business empire and their involvement in immigration bail and sexual abuse allegations.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Michael Donovan and Richard Moore: Immigrant Bail Empire and Sexual Assault Allegations",
+        "caption": "Michael Donovan and Richard Moore, co-founders of Libre by Nexus, are accused of sexually assaulting young migrants.",
+        "hashtags": [
+            "#MichaelDonovan",
+            "#RichardMoore",
+            "#ImmigrantBail",
+            "#SexualAssault"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Michael Donovan and Richard Moore: Immigrant Bail Empire and Sexual",
+                "text": "Michael Donovan and Richard Moore, co-founders of Libre by Nexus, are accused of sexually assaulting young migrants.",
+                "image_search_query": "Michael Donovan"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Immigrant Bail Empire",
+                "text": "Donovan and Moore built a $200m business helping migrants get out of detention.",
+                "image_search_query": "Immigrant Bail Empire United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Sexual Assault Allegations",
+                "text": "Five young men have reported being sexually assaulted by Donovan and Moore.",
+                "image_search_query": "Sexual Assault Allegations United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T00:23:55+00:00"
+}
