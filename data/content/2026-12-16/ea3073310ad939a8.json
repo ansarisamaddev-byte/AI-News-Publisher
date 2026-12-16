@@ -1,0 +1,63 @@
+{
+    "news_id": "ea3073310ad939a8",
+    "country": "US",
+    "main_subject": {
+        "name": "Asante Kwaku Berko",
+        "type": "person",
+        "image_search_query": "Asante Kwaku Berko"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "corruption",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "US",
+        "tags": [
+            "corruption",
+            "bribery",
+            "power plant deal"
+        ],
+        "classification_reason": "The article is about a US citizen sentenced for bribery related to a power plant deal.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "US Court Sentences Asante Kwaku Berko to 10 Years for Bribery",
+        "caption": "A US court has sentenced Asante Kwaku Berko to 10 years in prison for bribing Ghanaian officials to secure a power plant deal.",
+        "hashtags": [
+            "#AsanteKwakuBerko",
+            "#Bribery",
+            "#PowerPlantDeal"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US Court Sentences Asante Kwaku Berko to 10 Years for",
+                "text": "A US court has sentenced Asante Kwaku Berko to 10 years in prison for bribing Ghanaian officials to secure a power plant deal.",
+                "image_search_query": "Asante Kwaku Berko"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Bribery and Power Plant Deal",
+                "text": "Berko was accused of bribing Ghanaian officials to secure a power plant deal.",
+                "image_search_query": "Bribery Ghanaian officials power plant deal United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details of the Case",
+                "text": "Berko was sentenced to 10 years in prison for bribing Ghanaian officials.",
+                "image_search_query": "Details Berko power plant deal United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:46:04+00:00"
+}
