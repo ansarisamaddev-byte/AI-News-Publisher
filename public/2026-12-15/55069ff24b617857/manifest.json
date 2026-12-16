@@ -1,0 +1,74 @@
+{
+  "news_id": "55069ff24b617857",
+  "title": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
+  "main_subject": {
+    "name": "Kaja Kallas",
+    "type": "person",
+    "image_search_query": "Kaja Kallas"
+  },
+  "category": "business",
+  "tags": [
+    "EU",
+    "Israel",
+    "international relations"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T14:46:47+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kaja Kallas"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "The Gaza Conflict and Settler Violence",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Gaza conflict, settler violence Israel"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "The Promise to Repair Relations",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Promise to repair relations Israel"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

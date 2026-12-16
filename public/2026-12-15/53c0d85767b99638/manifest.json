@@ -1,0 +1,73 @@
+{
+  "news_id": "53c0d85767b99638",
+  "title": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
+  "main_subject": {
+    "name": "Ukraine-Russia prisoner swap",
+    "type": "event",
+    "image_search_query": "Ukraine-Russia prisoner swap"
+  },
+  "category": "business",
+  "tags": [
+    "prisoner exchange",
+    "Ukraine-Russia peace negotiations"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T17:42:03+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ukraine-Russia prisoner swap"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Prisoner swap details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Five hundred prisoners of war exchanged Russia"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Prisoner exchange impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "More prisoners expected to be handed over Russia"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

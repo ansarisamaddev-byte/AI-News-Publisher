@@ -1,61 +1,64 @@
 {
-    "news_id": "53c0d85767b99638",
+  "news_id": "53c0d85767b99638",
+  "country": "RUSSIA",
+  "main_subject": {
+    "name": "Ukraine-Russia prisoner swap",
+    "type": "event",
+    "image_search_query": "Ukraine-Russia prisoner swap"
+  },
+  "classification": {
     "country": "RUSSIA",
-    "main_subject": {
-        "name": "Ukraine-Russia prisoner swap",
-        "type": "event",
+    "category": "business",
+    "subcategory": "prisoner exchanges",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Ukraine and Russia border",
+    "tags": [
+      "prisoner exchange",
+      "Ukraine-Russia peace negotiations"
+    ],
+    "classification_reason": "The article is about a significant prisoner exchange between Ukraine and Russia, which is a business event in the context of peace negotiations.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
+    "caption": "Crowds cross the border in a major prisoner swap between Ukraine and Russia.",
+    "hashtags": [
+      "#prisonerexchange",
+      "#UkraineRussiaPeace"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
+        "text": "Crowds cross the border in a major prisoner swap between Ukraine and Russia.",
         "image_search_query": "Ukraine-Russia prisoner swap"
-    },
-    "classification": {
-        "country": "RUSSIA",
-        "category": "business",
-        "subcategory": "prisoner exchanges",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Ukraine and Russia border",
-        "tags": [
-            "prisoner exchange",
-            "Ukraine-Russia peace negotiations"
-        ],
-        "classification_reason": "The article is about a significant prisoner exchange between Ukraine and Russia, which is a business event in the context of peace negotiations.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
-        "caption": "Crowds cross the border in a major prisoner swap between Ukraine and Russia.",
-        "hashtags": [
-            "#prisonerexchange",
-            "#UkraineRussiaPeace"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ukraine-Russia prisoner swap: 1,000 prisoners exchanged",
-                "text": "Crowds cross the border in a major prisoner swap between Ukraine and Russia.",
-                "image_search_query": "Ukraine-Russia prisoner swap"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Prisoner swap details",
-                "text": "Five hundred prisoners of war from each side were exchanged on the first day of a large-scale return agreed as part of peace negotiations.",
-                "image_search_query": "Five hundred prisoners of war exchanged Russia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Prisoner exchange impact",
-                "text": "More are expected to be handed over via Belarus tomorrow as part of the deal announced by Donald Trump.",
-                "image_search_query": "More prisoners expected to be handed over Russia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T17:42:03+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Prisoner swap details",
+        "text": "Five hundred prisoners of war from each side were exchanged on the first day of a large-scale return agreed as part of peace negotiations.",
+        "image_search_query": "Five hundred prisoners of war exchanged Russia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Prisoner exchange impact",
+        "text": "More are expected to be handed over via Belarus tomorrow as part of the deal announced by Donald Trump.",
+        "image_search_query": "More prisoners expected to be handed over Russia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T17:42:03+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/53c0d85767b99638/video.mp4"
 }

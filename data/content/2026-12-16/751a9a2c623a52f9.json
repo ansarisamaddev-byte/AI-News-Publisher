@@ -1,64 +1,67 @@
 {
-    "news_id": "751a9a2c623a52f9",
+  "news_id": "751a9a2c623a52f9",
+  "country": "US",
+  "main_subject": {
+    "name": "Donald Trump",
+    "type": "person",
+    "image_search_query": "Donald Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Donald Trump",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "president",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Miami, FL",
+    "tags": [
+      "president",
+      "G20 summit",
+      "Ukraine"
+    ],
+    "classification_reason": "The article is primarily about Donald Trump's interactions and statements during the G20 summit, focusing on his relationship with Russia and his stance on the war in Ukraine.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Trump's G20 Summit Speech: Putin's Deal, Zelensky's Silence",
+    "caption": "US President Donald Trump defends his relationship with Russia's Vladimir Putin as he concludes the G20 summit, with Ukraine's President Volodymyr Zelensky not attending.",
+    "hashtags": [
+      "#G20",
+      "#Trump",
+      "#Putin",
+      "#Zelensky"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump's G20 Summit Speech: Putin's Deal, Zelensky's Silence",
+        "text": "US President Donald Trump defends his relationship with Russia's Vladimir Putin as he concludes the G20 summit, with Ukraine's President Volodymyr Zelensky not attending.",
         "image_search_query": "Donald Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "president",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Miami, FL",
-        "tags": [
-            "president",
-            "G20 summit",
-            "Ukraine"
-        ],
-        "classification_reason": "The article is primarily about Donald Trump's interactions and statements during the G20 summit, focusing on his relationship with Russia and his stance on the war in Ukraine.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Trump's G20 Summit Speech: Putin's Deal, Zelensky's Silence",
-        "caption": "US President Donald Trump defends his relationship with Russia's Vladimir Putin as he concludes the G20 summit, with Ukraine's President Volodymyr Zelensky not attending.",
-        "hashtags": [
-            "#G20",
-            "#Trump",
-            "#Putin",
-            "#Zelensky"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump's G20 Summit Speech: Putin's Deal, Zelensky's Silence",
-                "text": "US President Donald Trump defends his relationship with Russia's Vladimir Putin as he concludes the G20 summit, with Ukraine's President Volodymyr Zelensky not attending.",
-                "image_search_query": "Donald Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Putin's Deal",
-                "text": "Putin wants a deal, while Zelensky does not. Trump defends Putin's stance on the war in Ukraine.",
-                "image_search_query": "Putin, Zelensky, Ukraine United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Trump's Stance",
-                "text": "Trump defends Putin's deal, while Zelensky does not. He believes Putin wants a deal, but Zelensky does not.",
-                "image_search_query": "Trump, Putin, Zelensky United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T05:53:15+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Putin's Deal",
+        "text": "Putin wants a deal, while Zelensky does not. Trump defends Putin's stance on the war in Ukraine.",
+        "image_search_query": "Putin, Zelensky, Ukraine United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Trump's Stance",
+        "text": "Trump defends Putin's deal, while Zelensky does not. He believes Putin wants a deal, but Zelensky does not.",
+        "image_search_query": "Trump, Putin, Zelensky United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T05:53:15+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/751a9a2c623a52f9/video.mp4"
 }

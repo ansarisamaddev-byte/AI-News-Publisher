@@ -1,63 +1,66 @@
 {
-    "news_id": "dc2081815fb3974a",
+  "news_id": "dc2081815fb3974a",
+  "country": "ITALY",
+  "main_subject": {
+    "name": "The Last Supper",
+    "type": "product",
+    "image_search_query": "The Last Supper"
+  },
+  "classification": {
     "country": "ITALY",
-    "main_subject": {
-        "name": "The Last Supper",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "museum",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Milan, Italy",
+    "tags": [
+      "Leonardo da Vinci",
+      "museum",
+      "conservation"
+    ],
+    "classification_reason": "The Last Supper is a famous artwork that is the subject of a significant museum renovation and conservation effort.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Italian Museum to Increase Daily Admission and Ticket Prices for Leonardo da Vinci's Last Supper",
+    "caption": "The Italian museum that houses Leonardo da Vinci's The Last Supper has announced a series of changes to enhance visitor experience and conservation efforts.",
+    "hashtags": [
+      "#LeonardoDa Vinci",
+      "#LastSupper",
+      "#Conservation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Italian Museum to Increase Daily Admission and Ticket Prices for",
+        "text": "The Italian museum that houses Leonardo da Vinci's The Last Supper has announced a series of changes to enhance visitor experience and conservation efforts.",
         "image_search_query": "The Last Supper"
-    },
-    "classification": {
-        "country": "ITALY",
-        "category": "technology",
-        "subcategory": "museum",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Milan, Italy",
-        "tags": [
-            "Leonardo da Vinci",
-            "museum",
-            "conservation"
-        ],
-        "classification_reason": "The Last Supper is a famous artwork that is the subject of a significant museum renovation and conservation effort.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Italian Museum to Increase Daily Admission and Ticket Prices for Leonardo da Vinci's Last Supper",
-        "caption": "The Italian museum that houses Leonardo da Vinci's The Last Supper has announced a series of changes to enhance visitor experience and conservation efforts.",
-        "hashtags": [
-            "#LeonardoDa Vinci",
-            "#LastSupper",
-            "#Conservation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Italian Museum to Increase Daily Admission and Ticket Prices for",
-                "text": "The Italian museum that houses Leonardo da Vinci's The Last Supper has announced a series of changes to enhance visitor experience and conservation efforts.",
-                "image_search_query": "The Last Supper"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Changes to the Museum",
-                "text": "The museum will increase daily admissions by 200 and hike ticket prices by 67%.",
-                "image_search_query": "Milan Leonardo da Vinci Last Supper Italy"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Conservation Efforts",
-                "text": "Conservation work will include improved lighting, upgraded reception areas, and new digital guides.",
-                "image_search_query": "Leonardo da Vinci Last Supper conservation Milan Italy"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T19:32:53+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Changes to the Museum",
+        "text": "The museum will increase daily admissions by 200 and hike ticket prices by 67%.",
+        "image_search_query": "Milan Leonardo da Vinci Last Supper Italy"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Conservation Efforts",
+        "text": "Conservation work will include improved lighting, upgraded reception areas, and new digital guides.",
+        "image_search_query": "Leonardo da Vinci Last Supper conservation Milan Italy"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T19:32:53+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/dc2081815fb3974a/video.mp4"
 }

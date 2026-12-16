@@ -1,63 +1,66 @@
 {
-    "news_id": "55069ff24b617857",
+  "news_id": "55069ff24b617857",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Kaja Kallas",
+    "type": "person",
+    "image_search_query": "Kaja Kallas"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Kaja Kallas",
-        "type": "person",
+    "category": "business",
+    "subcategory": "international relations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "EU",
+      "Israel",
+      "international relations"
+    ],
+    "classification_reason": "Kaja Kallas is the main person involved in the negotiations and is central to the news story.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
+    "caption": "Kaja Kallas, the EU's High Representative, and Yair Lapid, Israel's new Foreign Minister, discuss the Gaza conflict and settler violence in the West Bank.",
+    "hashtags": [
+      "#KajaKallas",
+      "#YairLapid",
+      "#EUIsraelRelations"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
+        "text": "Kaja Kallas, the EU's High Representative, and Yair Lapid, Israel's new Foreign Minister, discuss the Gaza conflict and settler violence in the West Bank.",
         "image_search_query": "Kaja Kallas"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "business",
-        "subcategory": "international relations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "EU",
-            "Israel",
-            "international relations"
-        ],
-        "classification_reason": "Kaja Kallas is the main person involved in the negotiations and is central to the news story.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
-        "caption": "Kaja Kallas, the EU's High Representative, and Yair Lapid, Israel's new Foreign Minister, discuss the Gaza conflict and settler violence in the West Bank.",
-        "hashtags": [
-            "#KajaKallas",
-            "#YairLapid",
-            "#EUIsraelRelations"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Kaja Kallas and Yair Lapid Promise to Repair EU-Israel Relations",
-                "text": "Kaja Kallas, the EU's High Representative, and Yair Lapid, Israel's new Foreign Minister, discuss the Gaza conflict and settler violence in the West Bank.",
-                "image_search_query": "Kaja Kallas"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Gaza Conflict and Settler Violence",
-                "text": "The Gaza conflict and settler violence in the West Bank have strained relations between Israel and the EU.",
-                "image_search_query": "Gaza conflict, settler violence Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Promise to Repair Relations",
-                "text": "Kaja Kallas and Yair Lapid promise to repair relations strained by the Gaza conflict and increasing violence by Israeli settlers against Palestinians in the occupied West Bank.",
-                "image_search_query": "Promise to repair relations Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T14:46:47+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Gaza Conflict and Settler Violence",
+        "text": "The Gaza conflict and settler violence in the West Bank have strained relations between Israel and the EU.",
+        "image_search_query": "Gaza conflict, settler violence Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Promise to Repair Relations",
+        "text": "Kaja Kallas and Yair Lapid promise to repair relations strained by the Gaza conflict and increasing violence by Israeli settlers against Palestinians in the occupied West Bank.",
+        "image_search_query": "Promise to repair relations Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T14:46:47+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/55069ff24b617857/video.mp4"
 }
