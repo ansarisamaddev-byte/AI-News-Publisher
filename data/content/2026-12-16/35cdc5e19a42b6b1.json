@@ -1,63 +1,66 @@
 {
-    "news_id": "35cdc5e19a42b6b1",
+  "news_id": "35cdc5e19a42b6b1",
+  "country": "US",
+  "main_subject": {
+    "name": "Steve Witkoff",
+    "type": "person",
+    "image_search_query": "Steve Witkoff"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Steve Witkoff",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Miami",
+    "tags": [
+      "prisoner exchange",
+      "US envoy",
+      "Russia-Ukraine war"
+    ],
+    "classification_reason": "The article is primarily about US special envoys Steve Witkoff and Jared Kushner attending a prisoner swap in Belarus.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "US Envoys Attend Largest Prisoner Swap in Belarus",
+    "caption": "Steve Witkoff and Jared Kushner attend the largest prisoner swap in Belarus.",
+    "hashtags": [
+      "#prisonerexchange",
+      "#USenvoys",
+      "#SteveWitkoff"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Envoys Attend Largest Prisoner Swap in Belarus",
+        "text": "Steve Witkoff and Jared Kushner attend the largest prisoner swap in Belarus.",
         "image_search_query": "Steve Witkoff"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Miami",
-        "tags": [
-            "prisoner exchange",
-            "US envoy",
-            "Russia-Ukraine war"
-        ],
-        "classification_reason": "The article is primarily about US special envoys Steve Witkoff and Jared Kushner attending a prisoner swap in Belarus.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "US Envoys Attend Largest Prisoner Swap in Belarus",
-        "caption": "Steve Witkoff and Jared Kushner attend the largest prisoner swap in Belarus.",
-        "hashtags": [
-            "#prisonerexchange",
-            "#USenvoys",
-            "#SteveWitkoff"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Envoys Attend Largest Prisoner Swap in Belarus",
-                "text": "Steve Witkoff and Jared Kushner attend the largest prisoner swap in Belarus.",
-                "image_search_query": "Steve Witkoff"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Prisoner Swap Details",
-                "text": "The largest prisoner swap in Belarus took place on the second day of a prisoner exchange carried out in Belarus.",
-                "image_search_query": "prisoner swap details United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Prisoner Exchange Impact",
-                "text": "The prisoner exchange has resulted in the release of over 2,000 prisoners, including 502 on each side, and is the largest swap of its kind since the start of Russia's war.",
-                "image_search_query": "prisoner exchange impact United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T14:22:58+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Prisoner Swap Details",
+        "text": "The largest prisoner swap in Belarus took place on the second day of a prisoner exchange carried out in Belarus.",
+        "image_search_query": "prisoner swap details United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Prisoner Exchange Impact",
+        "text": "The prisoner exchange has resulted in the release of over 2,000 prisoners, including 502 on each side, and is the largest swap of its kind since the start of Russia's war.",
+        "image_search_query": "prisoner exchange impact United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T14:22:58+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/35cdc5e19a42b6b1/video.mp4"
 }

@@ -1,0 +1,74 @@
+{
+  "news_id": "12e806f56b3b0e94",
+  "title": "Agonising wait for families of miners trapped in India's West Bengal",
+  "main_subject": {
+    "name": "Miners trapped in India's West Bengal",
+    "type": "person",
+    "image_search_query": "Miners trapped in India's West Bengal"
+  },
+  "category": "technology",
+  "tags": [
+    "mine safety",
+    "rescue operations",
+    "mining accidents"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T11:44:47+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Agonising wait for families of miners trapped in India's West",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Miners trapped in India's West Bengal"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Rescue efforts",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rescue efforts in West Bengal India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Mine conditions",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mine conditions in West Bengal India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

@@ -1,63 +1,66 @@
 {
-    "news_id": "12e806f56b3b0e94",
+  "news_id": "12e806f56b3b0e94",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Miners trapped in India's West Bengal",
+    "type": "person",
+    "image_search_query": "Miners trapped in India's West Bengal"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Miners trapped in India's West Bengal",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "mine safety",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "West Bengal, India",
+    "tags": [
+      "mine safety",
+      "rescue operations",
+      "mining accidents"
+    ],
+    "classification_reason": "The article focuses on a specific group of people (miners) who are trapped in a mine, which is a significant event in the context of mine safety and rescue operations.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Agonising wait for families of miners trapped in India's West Bengal",
+    "caption": "Rescuers continue to search for trapped miners in a coal mine in West Bengal, India.",
+    "hashtags": [
+      "#mineaccidents",
+      "#rescueoperations",
+      "#miningaccidents"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Agonising wait for families of miners trapped in India's West",
+        "text": "Rescuers continue to search for trapped miners in a coal mine in West Bengal, India.",
         "image_search_query": "Miners trapped in India's West Bengal"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "mine safety",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "West Bengal, India",
-        "tags": [
-            "mine safety",
-            "rescue operations",
-            "mining accidents"
-        ],
-        "classification_reason": "The article focuses on a specific group of people (miners) who are trapped in a mine, which is a significant event in the context of mine safety and rescue operations.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Agonising wait for families of miners trapped in India's West Bengal",
-        "caption": "Rescuers continue to search for trapped miners in a coal mine in West Bengal, India.",
-        "hashtags": [
-            "#mineaccidents",
-            "#rescueoperations",
-            "#miningaccidents"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Agonising wait for families of miners trapped in India's West",
-                "text": "Rescuers continue to search for trapped miners in a coal mine in West Bengal, India.",
-                "image_search_query": "Miners trapped in India's West Bengal"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Rescue efforts",
-                "text": "Rescuers have recovered multiple bodies and transported them to a local hospital for identification.",
-                "image_search_query": "Rescue efforts in West Bengal India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Mine conditions",
-                "text": "The mine is filled with toxic gases, making rescue operations challenging.",
-                "image_search_query": "Mine conditions in West Bengal India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T11:44:47+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Rescue efforts",
+        "text": "Rescuers have recovered multiple bodies and transported them to a local hospital for identification.",
+        "image_search_query": "Rescue efforts in West Bengal India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Mine conditions",
+        "text": "The mine is filled with toxic gases, making rescue operations challenging.",
+        "image_search_query": "Mine conditions in West Bengal India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T11:44:47+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/12e806f56b3b0e94/video.mp4"
 }
