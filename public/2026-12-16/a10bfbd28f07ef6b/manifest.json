@@ -1,0 +1,75 @@
+{
+  "news_id": "a10bfbd28f07ef6b",
+  "title": "Marvel's Avengers: Doomsday Receives Mixed Reviews",
+  "main_subject": {
+    "name": "Marvel",
+    "type": "company",
+    "image_search_query": "Marvel"
+  },
+  "category": "technology",
+  "tags": [
+    "Marvel",
+    "Avengers",
+    "crossover",
+    "film"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T04:54:22+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Marvel's Avengers: Doomsday Receives Mixed Reviews",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Marvel"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Reception of Avengers: Doomsday",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Avengers Doomsday reception United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Key Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Avengers Doomsday details United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

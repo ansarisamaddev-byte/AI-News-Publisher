@@ -1,63 +1,66 @@
 {
-    "news_id": "3911d3ab548b4af6",
+  "news_id": "3911d3ab548b4af6",
+  "country": "US",
+  "main_subject": {
+    "name": "Anthropic",
+    "type": "company",
+    "image_search_query": "Anthropic"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Anthropic",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "AI",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "US",
+    "tags": [
+      "AI",
+      "singularity",
+      "anthropic"
+    ],
+    "classification_reason": "Anthropic is the company that claims the singularity has arrived, and the article discusses their AI advancements and concerns about RSI.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Anthropic Claims Singularity Has Arrived",
+    "caption": "Anthropic, the AI company, claims the singularity has arrived, citing recent advancements in AI and concerns about RSI.",
+    "hashtags": [
+      "#singularity",
+      "#anthropic",
+      "#ai"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Anthropic Claims Singularity Has Arrived",
+        "text": "Anthropic, the AI company, claims the singularity has arrived, citing recent advancements in AI and concerns about RSI.",
         "image_search_query": "Anthropic"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "AI",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "US",
-        "tags": [
-            "AI",
-            "singularity",
-            "anthropic"
-        ],
-        "classification_reason": "Anthropic is the company that claims the singularity has arrived, and the article discusses their AI advancements and concerns about RSI.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Anthropic Claims Singularity Has Arrived",
-        "caption": "Anthropic, the AI company, claims the singularity has arrived, citing recent advancements in AI and concerns about RSI.",
-        "hashtags": [
-            "#singularity",
-            "#anthropic",
-            "#ai"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Anthropic Claims Singularity Has Arrived",
-                "text": "Anthropic, the AI company, claims the singularity has arrived, citing recent advancements in AI and concerns about RSI.",
-                "image_search_query": "Anthropic"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Recent AI Advancements",
-                "text": "Anthropic claims the singularity has arrived, citing recent advancements in AI, including the use of Claude to solve the Riemann hypothesis.",
-                "image_search_query": "anthropic recent advancements AI United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Concerns About RSI",
-                "text": "Anthropic claims the singularity has arrived, citing concerns about RSI, which refers to AI models developing themselves without humans in the loop.",
-                "image_search_query": "anthropic concerns RSI AI United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T18:02:43+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Recent AI Advancements",
+        "text": "Anthropic claims the singularity has arrived, citing recent advancements in AI, including the use of Claude to solve the Riemann hypothesis.",
+        "image_search_query": "anthropic recent advancements AI United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Concerns About RSI",
+        "text": "Anthropic claims the singularity has arrived, citing concerns about RSI, which refers to AI models developing themselves without humans in the loop.",
+        "image_search_query": "anthropic concerns RSI AI United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-15T18:02:43+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-15/3911d3ab548b4af6/video.mp4"
 }

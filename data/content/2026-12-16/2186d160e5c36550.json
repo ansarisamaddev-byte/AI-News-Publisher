@@ -1,61 +1,64 @@
 {
-    "news_id": "2186d160e5c36550",
+  "news_id": "2186d160e5c36550",
+  "country": "US",
+  "main_subject": {
+    "name": "G20",
+    "type": "organization",
+    "image_search_query": "G20"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "G20",
-        "type": "organization",
+    "category": "business",
+    "subcategory": "international relations",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "USA",
+    "tags": [
+      "international relations",
+      "G20"
+    ],
+    "classification_reason": "The G20 is an international organization, and the article discusses its interactions with the US and its allies.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "G20 Summit: Trump Invites Putin, Disagreements Emerge",
+    "caption": "The G20 summit was dominated by Russia-Ukraine tensions, with Trump inviting Putin and disagreements between the US and its allies.",
+    "hashtags": [
+      "#G20",
+      "#RussiaUkraineWar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "G20 Summit: Trump Invites Putin, Disagreements Emerge",
+        "text": "The G20 summit was dominated by Russia-Ukraine tensions, with Trump inviting Putin and disagreements between the US and its allies.",
         "image_search_query": "G20"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "international relations",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "USA",
-        "tags": [
-            "international relations",
-            "G20"
-        ],
-        "classification_reason": "The G20 is an international organization, and the article discusses its interactions with the US and its allies.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "G20 Summit: Trump Invites Putin, Disagreements Emerge",
-        "caption": "The G20 summit was dominated by Russia-Ukraine tensions, with Trump inviting Putin and disagreements between the US and its allies.",
-        "hashtags": [
-            "#G20",
-            "#RussiaUkraineWar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "G20 Summit: Trump Invites Putin, Disagreements Emerge",
-                "text": "The G20 summit was dominated by Russia-Ukraine tensions, with Trump inviting Putin and disagreements between the US and its allies.",
-                "image_search_query": "G20"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Russia-Ukraine War",
-                "text": "The Russia-Ukraine war was the main topic of the G20 summit, with the US and its allies disagreeing on the conflict.",
-                "image_search_query": "Russia-Ukraine war, G20, Trump United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Disagreements Between US and Allies",
-                "text": "The G20 summit revealed disagreements between the US and its closest partners on the Russia-Ukraine conflict.",
-                "image_search_query": "G20, Russia-Ukraine, Trump United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T01:44:27+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Russia-Ukraine War",
+        "text": "The Russia-Ukraine war was the main topic of the G20 summit, with the US and its allies disagreeing on the conflict.",
+        "image_search_query": "Russia-Ukraine war, G20, Trump United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Disagreements Between US and Allies",
+        "text": "The G20 summit revealed disagreements between the US and its closest partners on the Russia-Ukraine conflict.",
+        "image_search_query": "G20, Russia-Ukraine, Trump United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T01:44:27+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/2186d160e5c36550/video.mp4"
 }
