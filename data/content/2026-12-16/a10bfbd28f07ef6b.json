@@ -1,0 +1,65 @@
+{
+    "news_id": "a10bfbd28f07ef6b",
+    "country": "US",
+    "main_subject": {
+        "name": "Marvel",
+        "type": "company",
+        "image_search_query": "Marvel"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "entertainment",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "Marvel",
+            "Avengers",
+            "crossover",
+            "film"
+        ],
+        "classification_reason": "The article is about a Marvel crossover film and its reception, focusing on the company behind the film.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Marvel's Avengers: Doomsday Receives Mixed Reviews",
+        "caption": "The film's critics have questioned its quality, with some claiming it is the worst ever film from the Marvel franchise.",
+        "hashtags": [
+            "#Marvel",
+            "#Doomsday",
+            "#Avengers",
+            "#Crossover"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Marvel's Avengers: Doomsday Receives Mixed Reviews",
+                "text": "The film's critics have questioned its quality, with some claiming it is the worst ever film from the Marvel franchise.",
+                "image_search_query": "Marvel"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Reception of Avengers: Doomsday",
+                "text": "The film has received mixed reviews, with some critics claiming it is the worst ever film from the Marvel franchise.",
+                "image_search_query": "Avengers Doomsday reception United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Details",
+                "text": "The film features a star-studded cast including Sir Ian McKellen, Chris Evans, and Florence Pugh, and has garnered mixed reviews.",
+                "image_search_query": "Avengers Doomsday details United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T04:54:22+00:00"
+}

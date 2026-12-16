@@ -1,0 +1,63 @@
+{
+    "news_id": "a0f505e76cb7757c",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "UN",
+        "type": "organization",
+        "image_search_query": "UN"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "human rights",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Haiti",
+        "tags": [
+            "UN",
+            "human rights",
+            "Haiti"
+        ],
+        "classification_reason": "The article focuses on the UN's response to a humanitarian crisis in Haiti, highlighting the organization's role in addressing the situation.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "UN decries Haiti raids that killed nearly 300 people",
+        "caption": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+        "hashtags": [
+            "#UN",
+            "#Haiti",
+            "#humanrights"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "UN decries Haiti raids that killed nearly 300 people",
+                "text": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+                "image_search_query": "UN"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "The UN's human rights chief Volker Türk expressed grave concern over the killing of nearly 300 people in Haiti during a security operation against criminal gangs earlier this month.",
+                "image_search_query": "UN human rights chief Haiti India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "The UN human rights chief called for a prompt investigation into the conduct of the ground and air operation mounted by Haitian police and private contractors as well as the use of helicopters and drones.",
+                "image_search_query": "UN investigation Haiti India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T17:32:27+00:00"
+}
