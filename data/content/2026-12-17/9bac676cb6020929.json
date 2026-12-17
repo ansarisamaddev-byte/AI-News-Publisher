@@ -1,63 +1,66 @@
 {
-    "news_id": "9bac676cb6020929",
+  "news_id": "9bac676cb6020929",
+  "country": "MEXICO",
+  "main_subject": {
+    "name": "Monarch butterflies",
+    "type": "other",
+    "image_search_query": "Monarch butterflies"
+  },
+  "classification": {
     "country": "MEXICO",
-    "main_subject": {
-        "name": "Monarch butterflies",
-        "type": "other",
+    "category": "science",
+    "subcategory": "migration",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Michoacan, Mexico",
+    "tags": [
+      "migration",
+      "butterfly",
+      "winter"
+    ],
+    "classification_reason": "The article focuses on the migration of monarch butterflies to Mexico.",
+    "selected_channels": [
+      "science-news"
+    ]
+  },
+  "content": {
+    "title": "Millions of migrating monarch butterflies arrive in Mexico",
+    "caption": "Millions of monarch butterflies have arrived in Michoacan, Mexico, where they will stay the next four to five months to avoid a harsh winter.",
+    "hashtags": [
+      "#MonarchBee",
+      "#Migration",
+      "#WinterReserve"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Millions of migrating monarch butterflies arrive in Mexico",
+        "text": "Millions of monarch butterflies have arrived in Michoacan, Mexico, where they will stay the next four to five months to avoid a harsh winter.",
         "image_search_query": "Monarch butterflies"
-    },
-    "classification": {
-        "country": "MEXICO",
-        "category": "science",
-        "subcategory": "migration",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Michoacan, Mexico",
-        "tags": [
-            "migration",
-            "butterfly",
-            "winter"
-        ],
-        "classification_reason": "The article focuses on the migration of monarch butterflies to Mexico.",
-        "selected_channels": [
-            "science-news"
-        ]
-    },
-    "content": {
-        "title": "Millions of migrating monarch butterflies arrive in Mexico",
-        "caption": "Millions of monarch butterflies have arrived in Michoacan, Mexico, where they will stay the next four to five months to avoid a harsh winter.",
-        "hashtags": [
-            "#MonarchBee",
-            "#Migration",
-            "#WinterReserve"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Millions of migrating monarch butterflies arrive in Mexico",
-                "text": "Millions of monarch butterflies have arrived in Michoacan, Mexico, where they will stay the next four to five months to avoid a harsh winter.",
-                "image_search_query": "Monarch butterflies"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Migration",
-                "text": "The butterflies began their trip in Canada between late August and September to make the journey south, which can take up to two months.",
-                "image_search_query": "Migration of monarch butterflies Mexico"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Winter Sanctuaries",
-                "text": "The butterflies usually leave their winter sanctuaries in early to mid-March.",
-                "image_search_query": "Winter sanctuaries of monarch butterflies Mexico"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:19:43+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Migration",
+        "text": "The butterflies began their trip in Canada between late August and September to make the journey south, which can take up to two months.",
+        "image_search_query": "Migration of monarch butterflies Mexico"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Winter Sanctuaries",
+        "text": "The butterflies usually leave their winter sanctuaries in early to mid-March.",
+        "image_search_query": "Winter sanctuaries of monarch butterflies Mexico"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T21:19:43+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/9bac676cb6020929/video.mp4"
 }

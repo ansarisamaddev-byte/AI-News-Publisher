@@ -1,60 +1,63 @@
 {
-    "news_id": "877d1c9a9524dc66",
+  "news_id": "877d1c9a9524dc66",
+  "country": "UK",
+  "main_subject": {
+    "name": "Blair",
+    "type": "person",
+    "image_search_query": "Blair"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Blair",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "former prime minister",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "Tony Blair"
+    ],
+    "classification_reason": "Tony Blair was the former prime minister of the United Kingdom.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Blair denied turning a blind eye to IRA violence",
+    "caption": "Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
+    "hashtags": [
+      "#TonyBlair",
+      "#IRAviolence"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Blair denied turning a blind eye to IRA violence",
+        "text": "Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
         "image_search_query": "Blair"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "politics",
-        "subcategory": "former prime minister",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "Tony Blair"
-        ],
-        "classification_reason": "Tony Blair was the former prime minister of the United Kingdom.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Blair denied turning a blind eye to IRA violence",
-        "caption": "Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
-        "hashtags": [
-            "#TonyBlair",
-            "#IRAviolence"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Blair denied turning a blind eye to IRA violence",
-                "text": "Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
-                "image_search_query": "Blair"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Denial of Turning a Blind Eye",
-                "text": "Former Prime Minister Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
-                "image_search_query": "Tony Blair meeting Sinn FÃ©in leaders United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "IRA Violence",
-                "text": "IRA violence was assessed to have carried out 17 murders or attempted murders in Northern Ireland.",
-                "image_search_query": "IRA violence assessment United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:59:09+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Denial of Turning a Blind Eye",
+        "text": "Former Prime Minister Tony Blair denied turning a blind eye to IRA violence during a meeting with Sinn FÃ©in leaders.",
+        "image_search_query": "Tony Blair meeting Sinn FÃ©in leaders United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "IRA Violence",
+        "text": "IRA violence was assessed to have carried out 17 murders or attempted murders in Northern Ireland.",
+        "image_search_query": "IRA violence assessment United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T00:59:09+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/877d1c9a9524dc66/video.mp4"
 }

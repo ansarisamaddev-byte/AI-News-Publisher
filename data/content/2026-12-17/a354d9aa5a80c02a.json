@@ -1,63 +1,66 @@
 {
-    "news_id": "a354d9aa5a80c02a",
+  "news_id": "a354d9aa5a80c02a",
+  "country": "US",
+  "main_subject": {
+    "name": "Gotye",
+    "type": "person",
+    "image_search_query": "Gotye"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Gotye",
-        "type": "person",
+    "category": "business",
+    "subcategory": "copyright",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "copyright",
+      "sample",
+      "Gotye"
+    ],
+    "classification_reason": "Gotye is the central figure in the copyright dispute.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Gotye Responds to Copyright Infringement Lawsuit",
+    "caption": "Gotye, the rapper who used a sample without paying for it, has responded to the latest on the copyright infringement lawsuit.",
+    "hashtags": [
+      "#Gotye",
+      "#GotyeSample",
+      "#GotyeInfringement"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Gotye Responds to Copyright Infringement Lawsuit",
+        "text": "Gotye, the rapper who used a sample without paying for it, has responded to the latest on the copyright infringement lawsuit.",
         "image_search_query": "Gotye"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "copyright",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "copyright",
-            "sample",
-            "Gotye"
-        ],
-        "classification_reason": "Gotye is the central figure in the copyright dispute.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Gotye Responds to Copyright Infringement Lawsuit",
-        "caption": "Gotye, the rapper who used a sample without paying for it, has responded to the latest on the copyright infringement lawsuit.",
-        "hashtags": [
-            "#Gotye",
-            "#GotyeSample",
-            "#GotyeInfringement"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Gotye Responds to Copyright Infringement Lawsuit",
-                "text": "Gotye, the rapper who used a sample without paying for it, has responded to the latest on the copyright infringement lawsuit.",
-                "image_search_query": "Gotye"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Copyright Infringement Lawsuit",
-                "text": "Gotye alleges he hasn't 'received a single dollar' for the use of his 2011 track Somebody That I Used to Know, although Doechii's label says it had obtained written clearance.",
-                "image_search_query": "Gotye copyright lawsuit United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Sample and Its Use",
-                "text": "Gotye used a sample from a song by another artist without obtaining permission, leading to the copyright infringement lawsuit.",
-                "image_search_query": "Gotye sample Gotye copyright United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:51:07+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Copyright Infringement Lawsuit",
+        "text": "Gotye alleges he hasn't 'received a single dollar' for the use of his 2011 track Somebody That I Used to Know, although Doechii's label says it had obtained written clearance.",
+        "image_search_query": "Gotye copyright lawsuit United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Sample and Its Use",
+        "text": "Gotye used a sample from a song by another artist without obtaining permission, leading to the copyright infringement lawsuit.",
+        "image_search_query": "Gotye sample Gotye copyright United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T01:51:07+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/a354d9aa5a80c02a/video.mp4"
 }

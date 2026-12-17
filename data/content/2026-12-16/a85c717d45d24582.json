@@ -1,62 +1,65 @@
 {
-    "news_id": "a85c717d45d24582",
+  "news_id": "a85c717d45d24582",
+  "country": "US",
+  "main_subject": {
+    "name": "Donald Trump",
+    "type": "person",
+    "image_search_query": "Donald Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Donald Trump",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "international relations",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Florida",
+    "tags": [
+      "US politics",
+      "international relations"
+    ],
+    "classification_reason": "The article focuses on Trump's G20 press conference and its implications for Ukraine, which is a significant political event.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Trump's G20 Press Conference: The Russia-Ukraine War and Putin's Mediation",
+    "caption": "US President Donald Trump's G20 press conference in Florida on the final day of the summit.",
+    "hashtags": [
+      "#G20",
+      "#DonaldTrump",
+      "#RussiaUkraineWar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump's G20 Press Conference: The Russia-Ukraine War and Putin's Mediation",
+        "text": "US President Donald Trump's G20 press conference in Florida on the final day of the summit.",
         "image_search_query": "Donald Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "international relations",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Florida",
-        "tags": [
-            "US politics",
-            "international relations"
-        ],
-        "classification_reason": "The article focuses on Trump's G20 press conference and its implications for Ukraine, which is a significant political event.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Trump's G20 Press Conference: The Russia-Ukraine War and Putin's Mediation",
-        "caption": "US President Donald Trump's G20 press conference in Florida on the final day of the summit.",
-        "hashtags": [
-            "#G20",
-            "#DonaldTrump",
-            "#RussiaUkraineWar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump's G20 Press Conference: The Russia-Ukraine War and Putin's Mediation",
-                "text": "US President Donald Trump's G20 press conference in Florida on the final day of the summit.",
-                "image_search_query": "Donald Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Russia-Ukraine War",
-                "text": "The Russia-Ukraine conflict and its implications for the G20 summit.",
-                "image_search_query": "Russia-Ukraine conflict G20 United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Trump's Remarks",
-                "text": "Key points from Trump's press conference regarding the Russia-Ukraine war and Putin's mediation efforts.",
-                "image_search_query": "Trump G20 remarks United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T02:42:29+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Russia-Ukraine War",
+        "text": "The Russia-Ukraine conflict and its implications for the G20 summit.",
+        "image_search_query": "Russia-Ukraine conflict G20 United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Trump's Remarks",
+        "text": "Key points from Trump's press conference regarding the Russia-Ukraine war and Putin's mediation efforts.",
+        "image_search_query": "Trump G20 remarks United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T02:42:29+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-16/a85c717d45d24582/video.mp4"
 }
