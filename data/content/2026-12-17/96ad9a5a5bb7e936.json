@@ -1,0 +1,65 @@
+{
+    "news_id": "96ad9a5a5bb7e936",
+    "country": "SWEDEN",
+    "main_subject": {
+        "name": "Teacher",
+        "type": "person",
+        "image_search_query": "Teacher"
+    },
+    "classification": {
+        "country": "SWEDEN",
+        "category": "education",
+        "subcategory": "harassment",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "Sweden",
+        "tags": [
+            "Sweden",
+            "harassment",
+            "pre-school",
+            "teacher"
+        ],
+        "classification_reason": "The main subject is a teacher involved in harassment charges.",
+        "selected_channels": [
+            "education-news"
+        ]
+    },
+    "content": {
+        "title": "Teacher Convicted of Harassment for Taping Children's Maws",
+        "caption": "A teacher in Sweden has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.",
+        "hashtags": [
+            "#Sweden",
+            "#Harassment",
+            "#PreSchool",
+            "#Teacher"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Teacher Convicted of Harassment for Taping Children's Maws",
+                "text": "A teacher in Sweden has been convicted of harassment for taping the mouths of several five- and six-year-old pupils in an attempt to keep control of her pre-school class.",
+                "image_search_query": "Teacher"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incidents",
+                "text": "The teacher, who had denied wrongdoing, was also found to have placed sticky notes on two of the children's foreheads as punishment.",
+                "image_search_query": "Teacher placing sticky notes on children's foreheads Sweden"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Charges",
+                "text": "The unnamed teacher was ordered to pay a fine and 63,000 Swedish kronor (Â£4,650) in damages to six children.",
+                "image_search_query": "Teacher fined for taping children's mouths Sweden"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:55:51+00:00"
+}

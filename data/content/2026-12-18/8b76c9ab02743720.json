@@ -1,0 +1,63 @@
+{
+    "news_id": "8b76c9ab02743720",
+    "country": "US",
+    "main_subject": {
+        "name": "Howard Lutnick",
+        "type": "person",
+        "image_search_query": "Howard Lutnick"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "Howard Lutnick",
+            "Commerce Secretary",
+            "Commerce Department"
+        ],
+        "classification_reason": "Howard Lutnick is the central figure in the article, facing calls to resign and rejecting blame for the smuggling of advanced AI chips to China.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Howard Lutnick Faces Calls to Resign Amid AI Chip Smuggling Scandal",
+        "caption": "Howard Lutnick, the Commerce Secretary, faces intense scrutiny over the smuggling of advanced AI chips to China, amid accusations of being too slow to blacklist Megaspeed and delaying export controls.",
+        "hashtags": [
+            "#HowardLutnick",
+            "#CommerceSecretary",
+            "#AIChipsSmuggling"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Howard Lutnick Faces Calls to Resign Amid AI Chip Smuggling",
+                "text": "Howard Lutnick, the Commerce Secretary, faces intense scrutiny over the smuggling of advanced AI chips to China, amid accusations of being too slow to blacklist Megaspeed and delaying export controls.",
+                "image_search_query": "Howard Lutnick"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Accusations of AI Chip Smuggling",
+                "text": "The Commerce Department is facing intense scrutiny over the smuggling of advanced AI chips to China, with accusations of being too slow to blacklist Megaspeed and delaying export controls.",
+                "image_search_query": "advanced AI chips, Megaspeed, export controls United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Howard Lutnick's Response",
+                "text": "Howard Lutnick, the Commerce Secretary, has rejected blame for the smuggling of advanced AI chips to China, and has denied being too slow to blacklist Megaspeed and delaying export controls.",
+                "image_search_query": "Howard Lutnick, advanced AI chips, Megaspeed, export controls United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T21:20:29+00:00"
+}
