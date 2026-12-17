@@ -1,63 +1,66 @@
 {
-    "news_id": "c7e65d5a9493b9ed",
+  "news_id": "c7e65d5a9493b9ed",
+  "country": "US",
+  "main_subject": {
+    "name": "Adam Robinson",
+    "type": "person",
+    "image_search_query": "Adam Robinson"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Adam Robinson",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Florida",
+    "tags": [
+      "technology",
+      "aviation",
+      "aircraft crash"
+    ],
+    "classification_reason": "The article is about a fatal aviation accident involving a Learjet 60, and Adam Robinson is the pilot of the aircraft.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Pilot Adam Robinson Warned of Bad Weather Before Fatal Florida Jet Crash",
+    "caption": "Adam Robinson, the pilot of the Learjet 60 that crashed in Florida, was warned of bad weather before the crash.",
+    "hashtags": [
+      "#AviationCrash",
+      "#PilotWarning",
+      "#FloridaJet"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Pilot Adam Robinson Warned of Bad Weather Before Fatal Florida",
+        "text": "Adam Robinson, the pilot of the Learjet 60 that crashed in Florida, was warned of bad weather before the crash.",
         "image_search_query": "Adam Robinson"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Florida",
-        "tags": [
-            "technology",
-            "aviation",
-            "aircraft crash"
-        ],
-        "classification_reason": "The article is about a fatal aviation accident involving a Learjet 60, and Adam Robinson is the pilot of the aircraft.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Pilot Adam Robinson Warned of Bad Weather Before Fatal Florida Jet Crash",
-        "caption": "Adam Robinson, the pilot of the Learjet 60 that crashed in Florida, was warned of bad weather before the crash.",
-        "hashtags": [
-            "#AviationCrash",
-            "#PilotWarning",
-            "#FloridaJet"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Pilot Adam Robinson Warned of Bad Weather Before Fatal Florida",
-                "text": "Adam Robinson, the pilot of the Learjet 60 that crashed in Florida, was warned of bad weather before the crash.",
-                "image_search_query": "Adam Robinson"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Pilot's Warning",
-                "text": "A preliminary report published by the US National Transportation Safety Board (NTSB) found that the Learjet 60 was warned of bad weather before the crash.",
-                "image_search_query": "NTSB Learjet 60 United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Fatal Crash Details",
-                "text": "The Learjet 60 crashed in Florida, killing nine people, including a tech entrepreneur and his young family.",
-                "image_search_query": "Learjet 60 crash United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T13:52:29+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Pilot's Warning",
+        "text": "A preliminary report published by the US National Transportation Safety Board (NTSB) found that the Learjet 60 was warned of bad weather before the crash.",
+        "image_search_query": "NTSB Learjet 60 United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Fatal Crash Details",
+        "text": "The Learjet 60 crashed in Florida, killing nine people, including a tech entrepreneur and his young family.",
+        "image_search_query": "Learjet 60 crash United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T13:52:29+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/c7e65d5a9493b9ed/video.mp4"
 }

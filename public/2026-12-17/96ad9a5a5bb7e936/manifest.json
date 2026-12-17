@@ -1,0 +1,75 @@
+{
+  "news_id": "96ad9a5a5bb7e936",
+  "title": "Teacher Convicted of Harassment for Taping Children's Maws",
+  "main_subject": {
+    "name": "Teacher",
+    "type": "person",
+    "image_search_query": "Teacher"
+  },
+  "category": "education",
+  "tags": [
+    "Sweden",
+    "harassment",
+    "pre-school",
+    "teacher"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T12:55:51+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Teacher Convicted of Harassment for Taping Children's Maws",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Teacher"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Incidents",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Teacher placing sticky notes on children's foreheads Sweden"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Charges",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Teacher fined for taping children's mouths Sweden"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ace/live/2a1d1b00-fa0f-11f1-9bd3-41cc38a77406.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "university education classroom"
+      }
+    }
+  ]
+}

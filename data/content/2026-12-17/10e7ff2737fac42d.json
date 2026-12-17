@@ -1,62 +1,65 @@
 {
-    "news_id": "10e7ff2737fac42d",
+  "news_id": "10e7ff2737fac42d",
+  "country": "US",
+  "main_subject": {
+    "name": "Donald Trump",
+    "type": "person",
+    "image_search_query": "Donald Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Donald Trump",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "president",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "president",
+      "veto",
+      "Epstein files"
+    ],
+    "classification_reason": "The article is primarily about Donald Trump's actions and the political fallout from his decision to veto a bill related to Epstein files.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Trump Faces Fresh Republican Fury as Epstein Backlash Erupts Again",
+    "caption": "Donald Trump faces renewed Republican backlash over his decision to veto a bill related to Epstein files.",
+    "hashtags": [
+      "#TrumpVeto",
+      "#EpsteinFiles"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump Faces Fresh Republican Fury as Epstein Backlash Erupts Again",
+        "text": "Donald Trump faces renewed Republican backlash over his decision to veto a bill related to Epstein files.",
         "image_search_query": "Donald Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "president",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "president",
-            "veto",
-            "Epstein files"
-        ],
-        "classification_reason": "The article is primarily about Donald Trump's actions and the political fallout from his decision to veto a bill related to Epstein files.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Trump Faces Fresh Republican Fury as Epstein Backlash Erupts Again",
-        "caption": "Donald Trump faces renewed Republican backlash over his decision to veto a bill related to Epstein files.",
-        "hashtags": [
-            "#TrumpVeto",
-            "#EpsteinFiles"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump Faces Fresh Republican Fury as Epstein Backlash Erupts Again",
-                "text": "Donald Trump faces renewed Republican backlash over his decision to veto a bill related to Epstein files.",
-                "image_search_query": "Donald Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "Trump vetoed a bill related to Epstein files, leading to renewed Republican backlash.",
-                "image_search_query": "Congress, Epstein files, Trump United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "Trump's veto was seen as a political move to protect his own interests.",
-                "image_search_query": "Trump, veto, Epstein files United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:26:09+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "Trump vetoed a bill related to Epstein files, leading to renewed Republican backlash.",
+        "image_search_query": "Congress, Epstein files, Trump United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "Trump's veto was seen as a political move to protect his own interests.",
+        "image_search_query": "Trump, veto, Epstein files United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T18:26:09+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/10e7ff2737fac42d/video.mp4"
 }

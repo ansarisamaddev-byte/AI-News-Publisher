@@ -1,63 +1,66 @@
 {
-    "news_id": "469d93b3f8dc51d2",
+  "news_id": "469d93b3f8dc51d2",
+  "country": "UK",
+  "main_subject": {
+    "name": "UN loss and damage climate fund",
+    "type": "organization",
+    "image_search_query": "UN loss and damage climate fund"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "UN loss and damage climate fund",
-        "type": "organization",
+    "category": "technology",
+    "subcategory": "climate change",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "UK",
+    "tags": [
+      "climate change",
+      "UN",
+      "loss and damage"
+    ],
+    "classification_reason": "The fund is established by the UN to address loss and damage related to climate change.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "UN loss and damage climate fund approves first recipients",
+    "caption": "The UN loss and damage climate fund approved requests totalling nearly $84m from five countries.",
+    "hashtags": [
+      "#UN",
+      "#climatechange",
+      "#lossanddamage"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "UN loss and damage climate fund approves first recipients",
+        "text": "The UN loss and damage climate fund approved requests totalling nearly $84m from five countries.",
         "image_search_query": "UN loss and damage climate fund"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "technology",
-        "subcategory": "climate change",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "UK",
-        "tags": [
-            "climate change",
-            "UN",
-            "loss and damage"
-        ],
-        "classification_reason": "The fund is established by the UN to address loss and damage related to climate change.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "UN loss and damage climate fund approves first recipients",
-        "caption": "The UN loss and damage climate fund approved requests totalling nearly $84m from five countries.",
-        "hashtags": [
-            "#UN",
-            "#climatechange",
-            "#lossanddamage"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "UN loss and damage climate fund approves first recipients",
-                "text": "The UN loss and damage climate fund approved requests totalling nearly $84m from five countries.",
-                "image_search_query": "UN loss and damage climate fund"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Approval of first recipients",
-                "text": "The fund approved requests totalling nearly $84m from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu.",
-                "image_search_query": "approval of first recipients United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on small island nations",
-                "text": "The fund approved $19m for Ivory Coast, $20m for Jamaica, and $18.2m for Vanuatu, which will be used for both national and local climate damage mitigation efforts.",
-                "image_search_query": "impact on small island nations United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T16:38:34+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Approval of first recipients",
+        "text": "The fund approved requests totalling nearly $84m from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu.",
+        "image_search_query": "approval of first recipients United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on small island nations",
+        "text": "The fund approved $19m for Ivory Coast, $20m for Jamaica, and $18.2m for Vanuatu, which will be used for both national and local climate damage mitigation efforts.",
+        "image_search_query": "impact on small island nations United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T16:38:34+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/469d93b3f8dc51d2/video.mp4"
 }
