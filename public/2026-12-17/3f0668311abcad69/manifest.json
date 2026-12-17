@@ -1,0 +1,74 @@
+{
+  "news_id": "3f0668311abcad69",
+  "title": "CCTV Footage Reveals Moments Before Deadly Subway Attack",
+  "main_subject": {
+    "name": "Jacky",
+    "type": "person",
+    "image_search_query": "Jacky"
+  },
+  "category": "business",
+  "tags": [
+    "New York subway attack",
+    "Jacky",
+    "Liang Jie Cai"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T21:30:21+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "CCTV Footage Reveals Moments Before Deadly Subway Attack",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jacky"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "CCTV Footage",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "CCTV footage of Jacky United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Attack Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Details of Jacky's attack United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

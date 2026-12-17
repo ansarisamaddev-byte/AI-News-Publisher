@@ -1,62 +1,65 @@
 {
-    "news_id": "7a1478ceb6c5e5bf",
+  "news_id": "7a1478ceb6c5e5bf",
+  "country": "LATVIA",
+  "main_subject": {
+    "name": "Igors Andrejevs",
+    "type": "person",
+    "image_search_query": "Igors Andrejevs"
+  },
+  "classification": {
     "country": "LATVIA",
-    "main_subject": {
-        "name": "Igors Andrejevs",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "intelligence and security",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Latvia",
+    "tags": [
+      "spy",
+      "security guard",
+      "Latvia"
+    ],
+    "classification_reason": "Igors Andrejevs is the central figure in the article, involved in espionage and security activities.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Latvian security guard jailed for spying for Russia",
+    "caption": "Igors Andrejevs, a Latvian security guard, was jailed for eight years and 10 months for spying on behalf of Russia.",
+    "hashtags": [
+      "#LatvianSecurity",
+      "#SpyJail"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Latvian security guard jailed for spying for Russia",
+        "text": "Igors Andrejevs, a Latvian security guard, was jailed for eight years and 10 months for spying on behalf of Russia.",
         "image_search_query": "Igors Andrejevs"
-    },
-    "classification": {
-        "country": "LATVIA",
-        "category": "politics",
-        "subcategory": "intelligence and security",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Latvia",
-        "tags": [
-            "spy",
-            "security guard",
-            "Latvia"
-        ],
-        "classification_reason": "Igors Andrejevs is the central figure in the article, involved in espionage and security activities.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Latvian security guard jailed for spying for Russia",
-        "caption": "Igors Andrejevs, a Latvian security guard, was jailed for eight years and 10 months for spying on behalf of Russia.",
-        "hashtags": [
-            "#LatvianSecurity",
-            "#SpyJail"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Latvian security guard jailed for spying for Russia",
-                "text": "Igors Andrejevs, a Latvian security guard, was jailed for eight years and 10 months for spying on behalf of Russia.",
-                "image_search_query": "Igors Andrejevs"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming supporters of Ukraine who visited the store in which he worked.",
-                "image_search_query": "Latvian security guard spying Latvia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter",
-                "text": "Andrejevs was also accused of collecting information on foreign military personnel conducting training in Latvia, and passed this information to the Russian Federal Security Service (FSB) and through a pro-Kremlin Telegram channel.",
-                "image_search_query": "Andrejevs spying details Latvia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T22:15:30+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming supporters of Ukraine who visited the store in which he worked.",
+        "image_search_query": "Latvian security guard spying Latvia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter",
+        "text": "Andrejevs was also accused of collecting information on foreign military personnel conducting training in Latvia, and passed this information to the Russian Federal Security Service (FSB) and through a pro-Kremlin Telegram channel.",
+        "image_search_query": "Andrejevs spying details Latvia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T22:15:30+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/7a1478ceb6c5e5bf/video.mp4"
 }
