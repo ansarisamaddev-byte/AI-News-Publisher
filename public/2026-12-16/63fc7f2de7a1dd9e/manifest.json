@@ -1,0 +1,74 @@
+{
+  "news_id": "63fc7f2de7a1dd9e",
+  "title": "Lebanon Faces Protests Over Government's Efforts to Disarm Hezbollah",
+  "main_subject": {
+    "name": "Lebanon",
+    "type": "other",
+    "image_search_query": "Lebanon"
+  },
+  "category": "politics",
+  "tags": [
+    "Lebanon",
+    "Hezbollah",
+    "government"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T06:09:13+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Lebanon Faces Protests Over Government's Efforts to Disarm Hezbollah",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lebanon"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Protests Sparked by Hezbollah's Arsenal",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lebanon protests Hezbollah arsenal India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Government's Efforts to Disarm Hezbollah",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lebanon protests Hezbollah government efforts India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

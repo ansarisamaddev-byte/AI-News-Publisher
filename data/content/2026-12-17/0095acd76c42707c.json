@@ -1,63 +1,66 @@
 {
-    "news_id": "0095acd76c42707c",
+  "news_id": "0095acd76c42707c",
+  "country": "US",
+  "main_subject": {
+    "name": "Daniel Duggan",
+    "type": "person",
+    "image_search_query": "Daniel Duggan"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Daniel Duggan",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "extradition",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "extradition",
+      "arms-trafficking",
+      "Chinese fighters"
+    ],
+    "classification_reason": "Daniel Duggan is the central figure in the extradition story.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Extradition of Former US Marine to Face Charges in US",
+    "caption": "Former US Marine Daniel Duggan faces charges in the US over allegations of illegally training Chinese fighter pilots.",
+    "hashtags": [
+      "#Extradition",
+      "#ChineseFighters",
+      "#USArmsTrafficking"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Extradition of Former US Marine to Face Charges in US",
+        "text": "Former US Marine Daniel Duggan faces charges in the US over allegations of illegally training Chinese fighter pilots.",
         "image_search_query": "Daniel Duggan"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "extradition",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "extradition",
-            "arms-trafficking",
-            "Chinese fighters"
-        ],
-        "classification_reason": "Daniel Duggan is the central figure in the extradition story.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Extradition of Former US Marine to Face Charges in US",
-        "caption": "Former US Marine Daniel Duggan faces charges in the US over allegations of illegally training Chinese fighter pilots.",
-        "hashtags": [
-            "#Extradition",
-            "#ChineseFighters",
-            "#USArmsTrafficking"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Extradition of Former US Marine to Face Charges in US",
-                "text": "Former US Marine Daniel Duggan faces charges in the US over allegations of illegally training Chinese fighter pilots.",
-                "image_search_query": "Daniel Duggan"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Extradition Requested",
-                "text": "Daniel Duggan was arrested in Australia in 2022 and extradited to the US on charges of illegally training Chinese fighter pilots.",
-                "image_search_query": "Daniel Duggan arrest United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Legal Challenges",
-                "text": "Duggan's family and legal team have argued that Australia should refuse the extradition due to the alleged conduct not constituting an equivalent offence under Australian law.",
-                "image_search_query": "Daniel Duggan legal challenges United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T06:05:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Extradition Requested",
+        "text": "Daniel Duggan was arrested in Australia in 2022 and extradited to the US on charges of illegally training Chinese fighter pilots.",
+        "image_search_query": "Daniel Duggan arrest United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Legal Challenges",
+        "text": "Duggan's family and legal team have argued that Australia should refuse the extradition due to the alleged conduct not constituting an equivalent offence under Australian law.",
+        "image_search_query": "Daniel Duggan legal challenges United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T06:05:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/0095acd76c42707c/video.mp4"
 }

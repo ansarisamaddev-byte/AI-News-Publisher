@@ -1,63 +1,66 @@
 {
-    "news_id": "7c15e3ed50154570",
+  "news_id": "7c15e3ed50154570",
+  "country": "US",
+  "main_subject": {
+    "name": "Jesus Ochoa",
+    "type": "person",
+    "image_search_query": "Jesus Ochoa"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Jesus Ochoa",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "immigration and law enforcement",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "immigration",
+      "law enforcement",
+      "politics"
+    ],
+    "classification_reason": "The article is about an immigration agent facing murder charges related to the deaths of two US citizens.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Minnesota Seeks Arrest of Jesus Ochoa, Immigration Agent Facing Murder Charges",
+    "caption": "Minnesota prosecutors seek nationwide arrest warrant for Jesus Ochoa, an immigration agent facing murder charges over the deaths of two US citizens.",
+    "hashtags": [
+      "#JesusOchoa",
+      "#MinnesotaArrest",
+      "#MurderWarrant"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Minnesota Seeks Arrest of Jesus Ochoa, Immigration Agent Facing Murder",
+        "text": "Minnesota prosecutors seek nationwide arrest warrant for Jesus Ochoa, an immigration agent facing murder charges over the deaths of two US citizens.",
         "image_search_query": "Jesus Ochoa"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "immigration and law enforcement",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "immigration",
-            "law enforcement",
-            "politics"
-        ],
-        "classification_reason": "The article is about an immigration agent facing murder charges related to the deaths of two US citizens.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Minnesota Seeks Arrest of Jesus Ochoa, Immigration Agent Facing Murder Charges",
-        "caption": "Minnesota prosecutors seek nationwide arrest warrant for Jesus Ochoa, an immigration agent facing murder charges over the deaths of two US citizens.",
-        "hashtags": [
-            "#JesusOchoa",
-            "#MinnesotaArrest",
-            "#MurderWarrant"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Minnesota Seeks Arrest of Jesus Ochoa, Immigration Agent Facing Murder",
-                "text": "Minnesota prosecutors seek nationwide arrest warrant for Jesus Ochoa, an immigration agent facing murder charges over the deaths of two US citizens.",
-                "image_search_query": "Jesus Ochoa"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Background",
-                "text": "Jesus Ochoa, 44, faces murder charges over the deaths of two US citizens: Alex Pretti and Renee Good.",
-                "image_search_query": "murder charges, US citizens United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Details",
-                "text": "Ochoa was charged with murder after shooting Pretti, an intensive care nurse, eight times during protests against the Trump administration's immigration crackdown in Minneapolis in January.",
-                "image_search_query": "Jesus Ochoa, murder charges United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T19:26:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Background",
+        "text": "Jesus Ochoa, 44, faces murder charges over the deaths of two US citizens: Alex Pretti and Renee Good.",
+        "image_search_query": "murder charges, US citizens United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Details",
+        "text": "Ochoa was charged with murder after shooting Pretti, an intensive care nurse, eight times during protests against the Trump administration's immigration crackdown in Minneapolis in January.",
+        "image_search_query": "Jesus Ochoa, murder charges United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-16T19:26:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/7c15e3ed50154570/video.mp4"
 }
