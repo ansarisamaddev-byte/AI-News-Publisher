@@ -1,0 +1,61 @@
+{
+    "news_id": "5fb3ab95932136e5",
+    "country": "US",
+    "main_subject": {
+        "name": "Donald Trump",
+        "type": "person",
+        "image_search_query": "Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "politics",
+            "government"
+        ],
+        "classification_reason": "The main subject is Donald Trump, the 45th President of the United States.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump Vetoed Epstein Files Bill",
+        "caption": "President Trump vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein.",
+        "hashtags": [
+            "#TrumpVeto",
+            "#EpsteinFiles"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump Vetoed Epstein Files Bill",
+                "text": "President Trump vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein.",
+                "image_search_query": "Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Veto Announcement",
+                "text": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+                "image_search_query": "Trump veto announcement United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Reason for Veto",
+                "text": "Trump said the legislation was 'unconstitutional, anti-victim and anti-witness disaster' and called the Epstein files 'old yesterday's news'.",
+                "image_search_query": "Trump veto reason United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T07:52:54+00:00"
+}

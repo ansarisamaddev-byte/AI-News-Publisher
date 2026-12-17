@@ -1,0 +1,63 @@
+{
+    "news_id": "63fc7f2de7a1dd9e",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Lebanon",
+        "type": "other",
+        "image_search_query": "Lebanon"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "INDIA",
+        "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "government"
+        ],
+        "classification_reason": "The article discusses the government's efforts to disarm Hezbollah, a militia and political party in Lebanon.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Lebanon Faces Protests Over Government's Efforts to Disarm Hezbollah",
+        "caption": "Lebanon is facing protests over the government's efforts to disarm Hezbollah, a militia and political party in the country.",
+        "hashtags": [
+            "#Lebanon",
+            "#Hezbollah",
+            "#government"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Lebanon Faces Protests Over Government's Efforts to Disarm Hezbollah",
+                "text": "Lebanon is facing protests over the government's efforts to disarm Hezbollah, a militia and political party in the country.",
+                "image_search_query": "Lebanon"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Protests Sparked by Hezbollah's Arsenal",
+                "text": "Protests in Lebanon are sparked by Hezbollah's arsenal, with tensions between the government and the group escalating for months.",
+                "image_search_query": "Lebanon protests Hezbollah arsenal India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Government's Efforts to Disarm Hezbollah",
+                "text": "The government has vowed to disarm Hezbollah, but critics say the group has taken Lebanon into unnecessary wars and is defended by Iran.",
+                "image_search_query": "Lebanon protests Hezbollah government efforts India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T06:09:13+00:00"
+}
