@@ -1,59 +1,62 @@
 {
-    "news_id": "0aa197b21e427a80",
+  "news_id": "0aa197b21e427a80",
+  "country": "SOUTH AFRICA",
+  "main_subject": {
+    "name": "South Africa",
+    "type": "other",
+    "image_search_query": "South Africa"
+  },
+  "classification": {
     "country": "SOUTH AFRICA",
-    "main_subject": {
-        "name": "South Africa",
-        "type": "other",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "South Africa",
+    "tags": [
+      "South Africa, G20, US, Africa, politics"
+    ],
+    "classification_reason": "The article is primarily about South Africa's exclusion from the G20 summit and its relations with the US.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+    "caption": "South Africa's Foreign Minister criticises Nigeria and Kenya for failing to speak out against South Africa's exclusion from the G20 summit.",
+    "hashtags": [
+      "#SouthAfrica, #G20, #US, #Africa, #politics"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "South Africa criticises Nigeria and Kenya over silence at G20",
+        "text": "South Africa's Foreign Minister criticises Nigeria and Kenya for failing to speak out against South Africa's exclusion from the G20 summit.",
         "image_search_query": "South Africa"
-    },
-    "classification": {
-        "country": "SOUTH AFRICA",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "South Africa",
-        "tags": [
-            "South Africa, G20, US, Africa, politics"
-        ],
-        "classification_reason": "The article is primarily about South Africa's exclusion from the G20 summit and its relations with the US.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-        "caption": "South Africa's Foreign Minister criticises Nigeria and Kenya for failing to speak out against South Africa's exclusion from the G20 summit.",
-        "hashtags": [
-            "#SouthAfrica, #G20, #US, #Africa, #politics"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "South Africa criticises Nigeria and Kenya over silence at G20",
-                "text": "South Africa's Foreign Minister criticises Nigeria and Kenya for failing to speak out against South Africa's exclusion from the G20 summit.",
-                "image_search_query": "South Africa"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Exclusion from G20 summit",
-                "text": "South Africa was invited to the G20 summit but was excluded due to criticism of the government's policies.",
-                "image_search_query": "South Africa G20 summit"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "US President Donald Trump",
-                "text": "US President Donald Trump did not invite South Africa to the G20 summit due to criticism of South Africa's policies.",
-                "image_search_query": "Donald Trump South Africa"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T10:55:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Exclusion from G20 summit",
+        "text": "South Africa was invited to the G20 summit but was excluded due to criticism of the government's policies.",
+        "image_search_query": "South Africa G20 summit"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "US President Donald Trump",
+        "text": "US President Donald Trump did not invite South Africa to the G20 summit due to criticism of South Africa's policies.",
+        "image_search_query": "Donald Trump South Africa"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T10:55:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-17/0aa197b21e427a80/video.mp4"
 }
