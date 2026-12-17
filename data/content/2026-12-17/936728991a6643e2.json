@@ -1,0 +1,62 @@
+{
+    "news_id": "936728991a6643e2",
+    "country": "SAUDI ARABIA",
+    "main_subject": {
+        "name": "Lilac",
+        "type": "company",
+        "image_search_query": "Lilac"
+    },
+    "classification": {
+        "country": "SAUDI ARABIA",
+        "category": "technology",
+        "subcategory": "shipping",
+        "importance_score": 7,
+        "relevance_score": 7,
+        "region": "Red Sea",
+        "tags": [
+            "oil tanker",
+            "fire",
+            "Houthi attack"
+        ],
+        "classification_reason": "The article is primarily about the fire on the Lilac oil tanker and the Houthi attack on the ship.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Lilac Oil Tanker Sunk After Fire in Red Sea",
+        "caption": "A fire on the Saudi-linked oil tanker Lilac led to its sinking in the Red Sea off Djibouti.",
+        "hashtags": [
+            "#LilacFire",
+            "#RedSeaSinking"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Lilac Oil Tanker Sunk After Fire in Red Sea",
+                "text": "A fire on the Saudi-linked oil tanker Lilac led to its sinking in the Red Sea off Djibouti.",
+                "image_search_query": "Lilac"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Fire on Lilac",
+                "text": "A fire broke out on the Lilac oil tanker off Djibouti, causing its sinking.",
+                "image_search_query": "Lilac oil tanker fire Saudi Arabia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Houthi Attack",
+                "text": "The fire was likely caused by a Houthi attack on the ship, which is part of a Yemeni civil war.",
+                "image_search_query": "Houthi attack on oil tanker Saudi Arabia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T11:22:57+00:00"
+}

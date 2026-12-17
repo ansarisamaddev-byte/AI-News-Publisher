@@ -1,0 +1,64 @@
+{
+    "news_id": "63cfa04e8668d9c8",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Zelensky",
+        "type": "person",
+        "image_search_query": "Zelensky"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "politics",
+        "subcategory": "international relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Ukraine",
+        "tags": [
+            "Ukraine",
+            "Zelensky",
+            "Putin",
+            "Ukraine war"
+        ],
+        "classification_reason": "The article is about Ukrainian President Volodymyr Zelensky's comments regarding Donald Trump's statement about Ukraine not wanting peace with Russia.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Ukrainian President Zelensky Responds to Trump's Criticism",
+        "caption": "Ukrainian President Volodymyr Zelensky criticizes Donald Trump's statement that Ukraine doesn't want peace with Russia.",
+        "hashtags": [
+            "#Zelensky",
+            "#Trump",
+            "#UkraineWar"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukrainian President Zelensky Responds to Trump's Criticism",
+                "text": "Ukrainian President Volodymyr Zelensky criticizes Donald Trump's statement that Ukraine doesn't want peace with Russia.",
+                "image_search_query": "Zelensky"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Context",
+                "text": "Ukrainian President Volodymyr Zelensky met European Commission President Ursula von der Leyen in Brussels on Thursday, where he told reporters he wished for peace in 2027.",
+                "image_search_query": "Zelensky Brussels meeting Ukraine"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details",
+                "text": "Zelensky met European Commission President Ursula von der Leyen in Brussels on Thursday, where he told reporters he wished for peace in 2027.",
+                "image_search_query": "Zelensky peace wish Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:58:14+00:00"
+}

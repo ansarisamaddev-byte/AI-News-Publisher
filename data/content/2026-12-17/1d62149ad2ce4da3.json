@@ -1,0 +1,63 @@
+{
+    "news_id": "1d62149ad2ce4da3",
+    "country": "US",
+    "main_subject": {
+        "name": "Donald Trump",
+        "type": "person",
+        "image_search_query": "Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "president",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "president",
+            "veto",
+            "Jeffrey Epstein"
+        ],
+        "classification_reason": "The main subject is Donald Trump, the US President, who issued a veto on a bill related to Jeffrey Epstein's files.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump vetoes Epstein files bill minutes before deadline",
+        "caption": "US President Donald Trump vetoes a bill that would require the release of more documents related to Jeffrey Epstein, minutes before the deadline.",
+        "hashtags": [
+            "#TrumpVeto",
+            "#EpsteinFiles",
+            "#JeffreyEpstein"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump vetoes Epstein files bill minutes before deadline",
+                "text": "US President Donald Trump vetoes a bill that would require the release of more documents related to Jeffrey Epstein, minutes before the deadline.",
+                "image_search_query": "Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+                "image_search_query": "Congress, Donald Trump, Congress override United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "Trump vetoed the bill at the last minute on Wednesday. He argued that it risked the privacy protections afforded to survivors of Epstein's abuse, and would allow US officials to come under legal 'attack'.",
+                "image_search_query": "Trump, Epstein abuse, privacy protections United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T09:31:08+00:00"
+}

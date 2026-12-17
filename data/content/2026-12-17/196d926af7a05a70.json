@@ -1,0 +1,63 @@
+{
+    "news_id": "196d926af7a05a70",
+    "country": "AUSTRALIA",
+    "main_subject": {
+        "name": "Sam Wood",
+        "type": "person",
+        "image_search_query": "Sam Wood"
+    },
+    "classification": {
+        "country": "AUSTRALIA",
+        "category": "business",
+        "subcategory": "domestic violence",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Sunshine Coast, Noosa",
+        "tags": [
+            "domestic violence",
+            "The Bachelor",
+            "fitness"
+        ],
+        "classification_reason": "The article is about a former reality TV star who pleaded guilty to domestic violence charges.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+        "caption": "Sam Wood, a former reality TV star, pleaded guilty to assaulting and strangling his wife during a family holiday in October.",
+        "hashtags": [
+            "#DomesticViolence",
+            "#TheBachelor",
+            "#Fitness"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Former Bachelor Australia star pleads guilty to strangling wife",
+                "text": "Sam Wood, a former reality TV star, pleaded guilty to assaulting and strangling his wife during a family holiday in October.",
+                "image_search_query": "Sam Wood"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "Wood, 46, was arrested on 3 October at a beachfront property on the Sunshine Coast and charged with domestic violence assault and strangulation.",
+                "image_search_query": "Sunshine Coast, Noosa Australia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "Wood, who had earlier said he would fight the charges, gained a national profile after he appeared in the third season of The Bachelor in Australia.",
+                "image_search_query": "The Bachelor, Snezana Wood Australia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T02:00:49+00:00"
+}
