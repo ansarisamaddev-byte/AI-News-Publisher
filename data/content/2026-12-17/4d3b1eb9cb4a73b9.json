@@ -1,0 +1,64 @@
+{
+    "news_id": "4d3b1eb9cb4a73b9",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Russia",
+        "type": "other",
+        "image_search_query": "Russia"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "politics",
+        "subcategory": "sabotage and recruitment",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Russia",
+        "tags": [
+            "Russia",
+            "sabotage",
+            "recruitment"
+        ],
+        "classification_reason": "The article is primarily about Russia's involvement in the poisoning of Ukrainian soldiers and the recruitment of children to commit acts of sabotage.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Russia's Tactics in Ukraine: Poisoning Soldiers and Recruiting Children",
+        "caption": "Russia is accused of using a sophisticated campaign to poison Ukrainian soldiers and recruit vulnerable children to commit acts of sabotage.",
+        "hashtags": [
+            "#Russia",
+            "#Ukraine",
+            "#Poisoning",
+            "#Recruitment"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Russia's Tactics in Ukraine: Poisoning Soldiers and Recruiting Children",
+                "text": "Russia is accused of using a sophisticated campaign to poison Ukrainian soldiers and recruit vulnerable children to commit acts of sabotage.",
+                "image_search_query": "Russia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Poisoning of Ukrainian Soldiers",
+                "text": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children at the time.",
+                "image_search_query": "Poisoning of Ukrainian soldiers Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Recruitment of Children",
+                "text": "The girl is alleged to have strangled the soldier with a phone-charging cable while on a video call with her Russian handler, who was later identified as a member of Russia's FSB security service.",
+                "image_search_query": "Recruitment of children Russia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T00:30:57+00:00"
+}

@@ -1,0 +1,65 @@
+{
+    "news_id": "44aafd19c9724eff",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Radhika",
+        "type": "person",
+        "image_search_query": "Radhika"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "education",
+        "subcategory": "education inequality",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Jharkhand, India",
+        "tags": [
+            "education",
+            "independence",
+            "Dalit",
+            "literacy",
+            "government"
+        ],
+        "classification_reason": "The article focuses on Radhika's struggle with basic literacy and education inequality in Jharkhand, India.",
+        "selected_channels": [
+            "education-news"
+        ]
+    },
+    "content": {
+        "title": "Radhika's Struggle with Basic Literacy",
+        "caption": "A girl struggles to read simple words in her own language after five years of schooling.",
+        "hashtags": [
+            "#education",
+            "#Dalit",
+            "#literacy"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Radhika's Struggle with Basic Literacy",
+                "text": "A girl struggles to read simple words in her own language after five years of schooling.",
+                "image_search_query": "Radhika"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Impact of the Pandemic",
+                "text": "The pandemic disrupted education, leaving many children behind.",
+                "image_search_query": "Jharkhand, India, pandemic"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Radhika's Journey",
+                "text": "Radhika, a Dalit girl, struggled to read simple words in her own language after five years of schooling.",
+                "image_search_query": "Radhika, Jharkhand, India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T01:42:43+00:00"
+}

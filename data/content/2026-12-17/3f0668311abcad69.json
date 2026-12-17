@@ -1,0 +1,63 @@
+{
+    "news_id": "3f0668311abcad69",
+    "country": "US",
+    "main_subject": {
+        "name": "Jacky",
+        "type": "person",
+        "image_search_query": "Jacky"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "corporate",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York",
+        "tags": [
+            "New York subway attack",
+            "Jacky",
+            "Liang Jie Cai"
+        ],
+        "classification_reason": "The main subject is Jacky, a person involved in a deadly subway attack in New York.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "CCTV Footage Reveals Moments Before Deadly Subway Attack",
+        "caption": "Newly released CCTV footage shows the moments leading up to the fatal attack of Jacky, a chef on a New York subway train.",
+        "hashtags": [
+            "#CCTVFootage",
+            "#Jacky",
+            "#LiangJieCai"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "CCTV Footage Reveals Moments Before Deadly Subway Attack",
+                "text": "Newly released CCTV footage shows the moments leading up to the fatal attack of Jacky, a chef on a New York subway train.",
+                "image_search_query": "Jacky"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "CCTV Footage",
+                "text": "CCTV footage shows the moments leading up to the attack.",
+                "image_search_query": "CCTV footage of Jacky United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Attack Details",
+                "text": "Jacky was attacked on a subway train in New York.",
+                "image_search_query": "Details of Jacky's attack United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:30:21+00:00"
+}
