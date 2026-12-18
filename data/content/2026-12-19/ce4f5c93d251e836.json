@@ -1,0 +1,65 @@
+{
+    "news_id": "ce4f5c93d251e836",
+    "country": "US",
+    "main_subject": {
+        "name": "Rihanna",
+        "type": "person",
+        "image_search_query": "Rihanna"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "entertainment",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Los Angeles, California",
+        "tags": [
+            "gunshot",
+            "assault",
+            "court testimony",
+            "Beverly Hills"
+        ],
+        "classification_reason": "Rihanna is the central figure in the article, describing her experience during a shooting at her home.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Rihanna Describes Harrowing Gunfire Experience in Beverly Hills Home",
+        "caption": "Rihanna recounts the terrifying moments of gunfire entering her Los Angeles home.",
+        "hashtags": [
+            "gunshot",
+            "assault",
+            "court testimony",
+            "Beverly Hills"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rihanna Describes Harrowing Gunfire Experience in Beverly Hills Home",
+                "text": "Rihanna recounts the terrifying moments of gunfire entering her Los Angeles home.",
+                "image_search_query": "Rihanna"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Rihanna's Experience",
+                "text": "Rihanna describes the harrowing moments gunfire entered her Los Angeles home.",
+                "image_search_query": "Rihanna Beverly Hills gunfire United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Rihanna's Testimony",
+                "text": "Rihanna recounts the harrowing moments of gunfire entering her Los Angeles home.",
+                "image_search_query": "Rihanna Beverly Hills testimony United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T20:23:54+00:00"
+}
