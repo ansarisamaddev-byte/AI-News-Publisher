@@ -1,62 +1,65 @@
 {
-    "news_id": "2c631a0759f50e9a",
+  "news_id": "2c631a0759f50e9a",
+  "country": "US",
+  "main_subject": {
+    "name": "Liang Jie Cai",
+    "type": "person",
+    "image_search_query": "Liang Jie Cai"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Liang Jie Cai",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "subway safety",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "subway safety",
+      "hate crime",
+      "immigrants"
+    ],
+    "classification_reason": "The article is about a subway attack that killed a Chinese chef in New York, and the main subject is the victim.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Liang Jie Cai: A Chef Killed in New York Subway Attack",
+    "caption": "A Chinese chef killed in a brutal New York subway attack, remembered at a memorial service in Brooklyn.",
+    "hashtags": [
+      "#LiangJieCai",
+      "#NewYorkSubwayAttack"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Liang Jie Cai: A Chef Killed in New York Subway",
+        "text": "A Chinese chef killed in a brutal New York subway attack, remembered at a memorial service in Brooklyn.",
         "image_search_query": "Liang Jie Cai"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "subway safety",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "subway safety",
-            "hate crime",
-            "immigrants"
-        ],
-        "classification_reason": "The article is about a subway attack that killed a Chinese chef in New York, and the main subject is the victim.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Liang Jie Cai: A Chef Killed in New York Subway Attack",
-        "caption": "A Chinese chef killed in a brutal New York subway attack, remembered at a memorial service in Brooklyn.",
-        "hashtags": [
-            "#LiangJieCai",
-            "#NewYorkSubwayAttack"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Liang Jie Cai: A Chef Killed in New York Subway",
-                "text": "A Chinese chef killed in a brutal New York subway attack, remembered at a memorial service in Brooklyn.",
-                "image_search_query": "Liang Jie Cai"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "Liang Jie Cai, a 42-year-old Chinese chef, was killed in a brutal New York subway attack on 25 November 2026.",
-                "image_search_query": "New York subway attack United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The attack sparked anger and sorrow in both the US and China, and Liang's cousin Jimmy Wu spoke at the memorial service, calling for increased subway safety.",
-                "image_search_query": "Liang Jie Cai memorial service United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T19:55:02+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "Liang Jie Cai, a 42-year-old Chinese chef, was killed in a brutal New York subway attack on 25 November 2026.",
+        "image_search_query": "New York subway attack United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The attack sparked anger and sorrow in both the US and China, and Liang's cousin Jimmy Wu spoke at the memorial service, calling for increased subway safety.",
+        "image_search_query": "Liang Jie Cai memorial service United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T19:55:02+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-19/2c631a0759f50e9a/video.mp4"
 }
