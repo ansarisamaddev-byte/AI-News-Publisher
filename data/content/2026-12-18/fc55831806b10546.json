@@ -1,0 +1,63 @@
+{
+    "news_id": "fc55831806b10546",
+    "country": "PHILIPPINES",
+    "main_subject": {
+        "name": "Sara Duterte",
+        "type": "person",
+        "image_search_query": "Sara Duterte"
+    },
+    "classification": {
+        "country": "PHILIPPINES",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Philippines",
+        "tags": [
+            "Philippines",
+            "Impeachment",
+            "Duterte"
+        ],
+        "classification_reason": "The article is about the impeachment proceedings against Sara Duterte, a former vice-president of the Philippines.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Duterte's Impeachment Conviction: Impact on 2028 Election",
+        "caption": "Former Vice-President Sara Duterte accepts her conviction in impeachment proceedings, which disqualifies her from running for president in 2028.",
+        "hashtags": [
+            "#Duterte",
+            "#Impeachment",
+            "#2028Election"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Duterte's Impeachment Conviction: Impact on 2028 Election",
+                "text": "Former Vice-President Sara Duterte accepts her conviction in impeachment proceedings, which disqualifies her from running for president in 2028.",
+                "image_search_query": "Sara Duterte"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Impact on 2028 Election",
+                "text": "The verdict disqualifies Duterte from running for president in 2028, where she was the frontrunner.",
+                "image_search_query": "Philippines 2028 election"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Details",
+                "text": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+                "image_search_query": "Duterte 2028 election Philippines"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:05:36+00:00"
+}

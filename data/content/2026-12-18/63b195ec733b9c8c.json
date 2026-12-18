@@ -1,0 +1,62 @@
+{
+    "news_id": "63b195ec733b9c8c",
+    "country": "US",
+    "main_subject": {
+        "name": "US fans",
+        "type": "person",
+        "image_search_query": "US fans"
+    },
+    "classification": {
+        "country": "US",
+        "category": "entertainment",
+        "subcategory": "movie",
+        "importance_score": 5,
+        "relevance_score": 5,
+        "region": "US",
+        "tags": [
+            "movie",
+            "entertainment"
+        ],
+        "classification_reason": "The article is about US movie fans and their reaction to two major films being released on the same day.",
+        "selected_channels": [
+            "entertainment-news"
+        ]
+    },
+    "content": {
+        "title": "US fans celebrate 'Dunesday' with Avengers: Doomsday and Dune: Part Three",
+        "caption": "US movie fans are excited to see two major films, Avengers: Doomsday and Dune: Part Three, released on the same day.",
+        "hashtags": [
+            "#Dunesday",
+            "#AvengersDoomsday",
+            "#DunePartThree"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US fans celebrate 'Dunesday' with Avengers: Doomsday and Dune: Part",
+                "text": "US movie fans are excited to see two major films, Avengers: Doomsday and Dune: Part Three, released on the same day.",
+                "image_search_query": "US fans"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Two major films released on the same day",
+                "text": "Avengers: Doomsday and Dune: Part Three are being released on the same day in the United States.",
+                "image_search_query": "Two major films released on the same day United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "US fans' reaction",
+                "text": "US movie fans are excited about the opportunity to see two major films on the same day.",
+                "image_search_query": "US fans' reaction to 'Dunesday' United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:21:37+00:00"
+}
