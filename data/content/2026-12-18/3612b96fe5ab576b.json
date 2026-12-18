@@ -1,0 +1,64 @@
+{
+    "news_id": "3612b96fe5ab576b",
+    "country": "NIGERIA",
+    "main_subject": {
+        "name": "Loretta Gaius",
+        "type": "person",
+        "image_search_query": "Loretta Gaius"
+    },
+    "classification": {
+        "country": "NIGERIA",
+        "category": "politics",
+        "subcategory": "conflict",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Plateau State, Nigeria",
+        "tags": [
+            "conflict",
+            "violence",
+            "displacement",
+            "humanitarian aid"
+        ],
+        "classification_reason": "The article focuses on the conflict in Plateau State, Nigeria, involving communal attacks and displacement of people.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Survivors Describe Horror of Nigeria Communal Attacks",
+        "caption": "Loretta Gaius recounts her harrowing experience during communal violence in Nigeria.",
+        "hashtags": [
+            "#NigeriaViolence",
+            "#CommunalAttacks",
+            "#Displacement"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Survivors Describe Horror of Nigeria Communal Attacks",
+                "text": "Loretta Gaius recounts her harrowing experience during communal violence in Nigeria.",
+                "image_search_query": "Loretta Gaius"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "Survivors describe the horror of communal attacks in Nigeria.",
+                "image_search_query": "communal attacks in Nigeria"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "Survivors recount the impact of the attacks on their lives.",
+                "image_search_query": "impact of attacks on survivors Nigeria"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T00:17:57+00:00"
+}
