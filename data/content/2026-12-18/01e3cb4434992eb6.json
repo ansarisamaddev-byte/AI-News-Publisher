@@ -1,62 +1,65 @@
 {
-    "news_id": "01e3cb4434992eb6",
+  "news_id": "01e3cb4434992eb6",
+  "country": "US",
+  "main_subject": {
+    "name": "Amazon",
+    "type": "company",
+    "image_search_query": "Amazon"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Amazon",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "delivery",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "delivery",
+      "retail",
+      "competition"
+    ],
+    "classification_reason": "The article is primarily about the competition between Amazon and Walmart for faster delivery services.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "caption": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "hashtags": [
+      "#AmazonVsWalmart",
+      "#DeliveryRace"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Amazon versus Walmart – the race for faster delivery",
+        "text": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
         "image_search_query": "Amazon"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "delivery",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "delivery",
-            "retail",
-            "competition"
-        ],
-        "classification_reason": "The article is primarily about the competition between Amazon and Walmart for faster delivery services.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Amazon versus Walmart – the race for faster delivery",
-        "caption": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-        "hashtags": [
-            "#AmazonVsWalmart",
-            "#DeliveryRace"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Amazon versus Walmart – the race for faster delivery",
-                "text": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-                "image_search_query": "Amazon"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened?",
-                "text": "Amazon and Walmart are competing to offer faster delivery services. Both are expanding their delivery networks and using technology to increase speed.",
-                "image_search_query": "Amazon delivery network United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter?",
-                "text": "The competition between Amazon and Walmart is part of their broader battle for retail dominance. Faster delivery can attract more customers and increase profits.",
-                "image_search_query": "Amazon delivery technology United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:02:50+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened?",
+        "text": "Amazon and Walmart are competing to offer faster delivery services. Both are expanding their delivery networks and using technology to increase speed.",
+        "image_search_query": "Amazon delivery network United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter?",
+        "text": "The competition between Amazon and Walmart is part of their broader battle for retail dominance. Faster delivery can attract more customers and increase profits.",
+        "image_search_query": "Amazon delivery technology United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T00:02:50+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-18/01e3cb4434992eb6/video.mp4"
 }

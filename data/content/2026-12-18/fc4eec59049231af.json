@@ -1,65 +1,68 @@
 {
-    "news_id": "fc4eec59049231af",
+  "news_id": "fc4eec59049231af",
+  "country": "US",
+  "main_subject": {
+    "name": "Jeffrey Epstein",
+    "type": "person",
+    "image_search_query": "Jeffrey Epstein"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Jeffrey Epstein",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "legal",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "Jeffrey Epstein",
+      "Epstein Files Transparency Act II",
+      "Trump veto",
+      "veto override",
+      "Epstein victim lawsuits"
+    ],
+    "classification_reason": "The article is centered around the legal and political actions related to Jeffrey Epstein, including the veto override of Trump's presidential veto.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Trump Veto Override of Epstein Files Bill Becomes Law",
+    "caption": "The US Congress overrides Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
+    "hashtags": [
+      "#EpsteinFiles",
+      "#TrumpVetoOverride",
+      "#EpsteinVictimLawsuits"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump Veto Override of Epstein Files Bill Becomes Law",
+        "text": "The US Congress overrides Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
         "image_search_query": "Jeffrey Epstein"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "legal",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "Jeffrey Epstein",
-            "Epstein Files Transparency Act II",
-            "Trump veto",
-            "veto override",
-            "Epstein victim lawsuits"
-        ],
-        "classification_reason": "The article is centered around the legal and political actions related to Jeffrey Epstein, including the veto override of Trump's presidential veto.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Trump Veto Override of Epstein Files Bill Becomes Law",
-        "caption": "The US Congress overrides Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
-        "hashtags": [
-            "#EpsteinFiles",
-            "#TrumpVetoOverride",
-            "#EpsteinVictimLawsuits"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump Veto Override of Epstein Files Bill Becomes Law",
-                "text": "The US Congress overrides Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
-                "image_search_query": "Jeffrey Epstein"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Epstein Files Transparency Act II",
-                "text": "The bill, known as the Epstein Files Transparency Act II, was passed by Congress and signed into law after Trump's veto override.",
-                "image_search_query": "Epstein Files Transparency Act II United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Epstein Victim Lawsuits",
-                "text": "Three Epstein survivors filed a lawsuit on behalf of other victims, seeking stronger privacy protections ahead of any further release of the files.",
-                "image_search_query": "Epstein victim lawsuits United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T23:57:19+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Epstein Files Transparency Act II",
+        "text": "The bill, known as the Epstein Files Transparency Act II, was passed by Congress and signed into law after Trump's veto override.",
+        "image_search_query": "Epstein Files Transparency Act II United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Epstein Victim Lawsuits",
+        "text": "Three Epstein survivors filed a lawsuit on behalf of other victims, seeking stronger privacy protections ahead of any further release of the files.",
+        "image_search_query": "Epstein victim lawsuits United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T23:57:19+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-18/fc4eec59049231af/video.mp4"
 }
