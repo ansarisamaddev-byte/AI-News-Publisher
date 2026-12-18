@@ -1,0 +1,62 @@
+{
+    "news_id": "420d8676b423d56e",
+    "country": "ITALY",
+    "main_subject": {
+        "name": "Sicily",
+        "type": "place",
+        "image_search_query": "Sicily"
+    },
+    "classification": {
+        "country": "ITALY",
+        "category": "business",
+        "subcategory": "immigration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Sicily",
+        "tags": [
+            "immigration",
+            "southern Italy",
+            "economic incentives"
+        ],
+        "classification_reason": "The article is about a specific region's immigration policy and its impact.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Sicily to Offer €500 a Month to Stop Young People Leaving",
+        "caption": "Sicily has passed a measure to issue €500 monthly grants to young people who choose to stay and live on the island.",
+        "hashtags": [
+            "#SicilyImmigration",
+            "#YoungPeopleStay"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Sicily to Offer €500 a Month to Stop Young People",
+                "text": "Sicily has passed a measure to issue €500 monthly grants to young people who choose to stay and live on the island.",
+                "image_search_query": "Sicily"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+                "image_search_query": "Italy, Sicily, emigration"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter",
+                "text": "Sicily is one of Italy's poorest regions. Politicians have attempted to reverse or mitigate this trend with various incentives over the years.",
+                "image_search_query": "Italy, Sicily, emigration, incentives"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T15:54:00+00:00"
+}

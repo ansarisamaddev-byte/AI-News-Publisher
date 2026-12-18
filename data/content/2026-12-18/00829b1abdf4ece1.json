@@ -1,0 +1,63 @@
+{
+    "news_id": "00829b1abdf4ece1",
+    "country": "SPAIN",
+    "main_subject": {
+        "name": "Spain's far-right Vox party",
+        "type": "organization",
+        "image_search_query": "Spain's far-right Vox party"
+    },
+    "classification": {
+        "country": "SPAIN",
+        "category": "politics",
+        "subcategory": "far-right politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Spain",
+        "tags": [
+            "far-right",
+            "politics",
+            "Spain"
+        ],
+        "classification_reason": "The article is primarily about Spain's far-right Vox party and its political activities.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Spain's far-right Vox party faces EU fraud inquiry",
+        "caption": "Spain's far-right Vox party is under investigation by EU public prosecutors over potential budget fraud and other alleged offences.",
+        "hashtags": [
+            "#Spain",
+            "#Vox",
+            "#EUfraud"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Spain's far-right Vox party faces EU fraud inquiry",
+                "text": "Spain's far-right Vox party is under investigation by EU public prosecutors over potential budget fraud and other alleged offences.",
+                "image_search_query": "Spain's far-right Vox party"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "EU public prosecutors investigate",
+                "text": "EU public prosecutors are investigating possible budget fraud and other alleged offences against Spain's far-right Vox party.",
+                "image_search_query": "EU public prosecutors Spain"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Vox party's political headquarters",
+                "text": "Police entered Spain's far-right Vox party's political headquarters in Madrid on Thursday, after EU public prosecutors said they were investigating.",
+                "image_search_query": "Vox party's political headquarters Spain"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T22:13:02+00:00"
+}
