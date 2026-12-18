@@ -1,64 +1,67 @@
 {
-    "news_id": "1ca92453e84336ae",
+  "news_id": "1ca92453e84336ae",
+  "country": "PERU",
+  "main_subject": {
+    "name": "Peru",
+    "type": "other",
+    "image_search_query": "Peru"
+  },
+  "classification": {
     "country": "PERU",
-    "main_subject": {
-        "name": "Peru",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "environment",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Peru",
+    "tags": [
+      "Peru",
+      "El Niño",
+      "mudslide",
+      "Peruvian Andes"
+    ],
+    "classification_reason": "The article primarily discusses a mudslide in Peru's mountainous Andes region, highlighting the El Niño phenomenon and its impact on the country.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Peru Faces Devastating Mudslide in Andes",
+    "caption": "A mudslide in Peru's mountainous Andes region has killed at least 13 people and destroyed hundreds of homes, highlighting the impact of El Niño on the country.",
+    "hashtags": [
+      "#Peru",
+      "#ElNiño",
+      "#Mudslide"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Peru Faces Devastating Mudslide in Andes",
+        "text": "A mudslide in Peru's mountainous Andes region has killed at least 13 people and destroyed hundreds of homes, highlighting the impact of El Niño on the country.",
         "image_search_query": "Peru"
-    },
-    "classification": {
-        "country": "PERU",
-        "category": "technology",
-        "subcategory": "environment",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Peru",
-        "tags": [
-            "Peru",
-            "El Niño",
-            "mudslide",
-            "Peruvian Andes"
-        ],
-        "classification_reason": "The article primarily discusses a mudslide in Peru's mountainous Andes region, highlighting the El Niño phenomenon and its impact on the country.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Peru Faces Devastating Mudslide in Andes",
-        "caption": "A mudslide in Peru's mountainous Andes region has killed at least 13 people and destroyed hundreds of homes, highlighting the impact of El Niño on the country.",
-        "hashtags": [
-            "#Peru",
-            "#ElNiño",
-            "#Mudslide"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Peru Faces Devastating Mudslide in Andes",
-                "text": "A mudslide in Peru's mountainous Andes region has killed at least 13 people and destroyed hundreds of homes, highlighting the impact of El Niño on the country.",
-                "image_search_query": "Peru"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "El Niño and the Mudslide",
-                "text": "Heavy rainfall due to El Niño has exacerbated the mudslide, which has killed at least 13 people and destroyed hundreds of homes in Peru's mountainous Andes region.",
-                "image_search_query": "El Niño Peru mudslide"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact of the Mudslide",
-                "text": "The mudslide has caused significant destruction, with 68 people left homeless and 23 homes destroyed, highlighting the severe impact of El Niño on Peru.",
-                "image_search_query": "Peru mudslide aftermath"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T20:51:07+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "El Niño and the Mudslide",
+        "text": "Heavy rainfall due to El Niño has exacerbated the mudslide, which has killed at least 13 people and destroyed hundreds of homes in Peru's mountainous Andes region.",
+        "image_search_query": "El Niño Peru mudslide"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact of the Mudslide",
+        "text": "The mudslide has caused significant destruction, with 68 people left homeless and 23 homes destroyed, highlighting the severe impact of El Niño on Peru.",
+        "image_search_query": "Peru mudslide aftermath"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T20:51:07+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-18/1ca92453e84336ae/video.mp4"
 }
