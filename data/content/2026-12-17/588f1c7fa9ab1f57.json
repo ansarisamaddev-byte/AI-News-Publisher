@@ -1,0 +1,62 @@
+{
+    "news_id": "588f1c7fa9ab1f57",
+    "country": "US",
+    "main_subject": {
+        "name": "Mitch McConnell",
+        "type": "person",
+        "image_search_query": "Mitch McConnell"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "US Capitol",
+        "tags": [
+            "US Senator",
+            "politics",
+            "retirement"
+        ],
+        "classification_reason": "The article is about Mitch McConnell, a US Senator and former party leader, and his retirement from politics.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Mitch McConnell Portrait Unveiled as US Senator Retires",
+        "caption": "Former US Senator Mitch McConnell unveiled an official portrait at the US Capitol as he prepares to retire from politics.",
+        "hashtags": [
+            "#MitchMcConnell",
+            "#SenatorRetires"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Mitch McConnell Portrait Unveiled as US Senator Retires",
+                "text": "Former US Senator Mitch McConnell unveiled an official portrait at the US Capitol as he prepares to retire from politics.",
+                "image_search_query": "Mitch McConnell"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Retirement Plans",
+                "text": "Former US Senator Mitch McConnell announced plans to retire from the Senate and will leave in January.",
+                "image_search_query": "Mitch McConnell retirement United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Career Highlights",
+                "text": "McConnell led Senate Republicans for 18 years and played a key role in shaping how Congress exercised its power.",
+                "image_search_query": "Mitch McConnell Senate United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:12:48+00:00"
+}
