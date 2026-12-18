@@ -1,0 +1,74 @@
+{
+  "news_id": "420d8676b423d56e",
+  "title": "Sicily to Offer €500 a Month to Stop Young People Leaving",
+  "main_subject": {
+    "name": "Sicily",
+    "type": "place",
+    "image_search_query": "Sicily"
+  },
+  "category": "business",
+  "tags": [
+    "immigration",
+    "southern Italy",
+    "economic incentives"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-17T15:54:00+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Sicily to Offer €500 a Month to Stop Young People",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Sicily"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What Happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Italy, Sicily, emigration"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why Does It Matter",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Italy, Sicily, emigration, incentives"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}
