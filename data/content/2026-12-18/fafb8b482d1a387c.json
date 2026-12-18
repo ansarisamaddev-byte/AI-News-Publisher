@@ -1,62 +1,65 @@
 {
-    "news_id": "fafb8b482d1a387c",
+  "news_id": "fafb8b482d1a387c",
+  "country": "US",
+  "main_subject": {
+    "name": "Judge",
+    "type": "person",
+    "image_search_query": "Judge"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Judge",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "legal",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "legal",
+      "justice",
+      "subway"
+    ],
+    "classification_reason": "The story revolves around a judge's decision regarding the release of a teenager in connection with a fatal subway attack.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Judge Orders Release of Teenager in Subway Attack Case",
+    "caption": "A judge has ordered the release of a 15-year-old girl charged in connection with the fatal beating of a Chinese chef aboard a New York City subway train.",
+    "hashtags": [
+      "#Justice",
+      "#SubwaySafety"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Judge Orders Release of Teenager in Subway Attack Case",
+        "text": "A judge has ordered the release of a 15-year-old girl charged in connection with the fatal beating of a Chinese chef aboard a New York City subway train.",
         "image_search_query": "Judge"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "legal",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "legal",
-            "justice",
-            "subway"
-        ],
-        "classification_reason": "The story revolves around a judge's decision regarding the release of a teenager in connection with a fatal subway attack.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Judge Orders Release of Teenager in Subway Attack Case",
-        "caption": "A judge has ordered the release of a 15-year-old girl charged in connection with the fatal beating of a Chinese chef aboard a New York City subway train.",
-        "hashtags": [
-            "#Justice",
-            "#SubwaySafety"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Judge Orders Release of Teenager in Subway Attack Case",
-                "text": "A judge has ordered the release of a 15-year-old girl charged in connection with the fatal beating of a Chinese chef aboard a New York City subway train.",
-                "image_search_query": "Judge"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Subway Attack",
-                "text": "A 42-year-old Chinese chef, Liang, was attacked by three teenagers on a New York City subway train and died from his injuries.",
-                "image_search_query": "Liang, Chinese chef, subway attack United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Teenager's Release",
-                "text": "The 15-year-old girl charged in the attack will be released from custody, with her mother's custody and home-schooled.",
-                "image_search_query": "15-year-old, release, mother United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T01:30:09+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Subway Attack",
+        "text": "A 42-year-old Chinese chef, Liang, was attacked by three teenagers on a New York City subway train and died from his injuries.",
+        "image_search_query": "Liang, Chinese chef, subway attack United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Teenager's Release",
+        "text": "The 15-year-old girl charged in the attack will be released from custody, with her mother's custody and home-schooled.",
+        "image_search_query": "15-year-old, release, mother United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T01:30:09+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-18/fafb8b482d1a387c/video.mp4"
 }

@@ -1,63 +1,66 @@
 {
-    "news_id": "754860a9ef5076b4",
+  "news_id": "754860a9ef5076b4",
+  "country": "US",
+  "main_subject": {
+    "name": "Richard Glossip",
+    "type": "person",
+    "image_search_query": "Richard Glossip"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Richard Glossip",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "legal",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Oklahoma",
+    "tags": [
+      "death row",
+      "innocence",
+      "executions"
+    ],
+    "classification_reason": "Richard Glossip is the central figure in the article, involving his legal battle for his innocence and his release from death row.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Richard Glossip Walks Free from Death Row",
+    "caption": "Oklahoma man Richard Glossip was released from death row after a judge sentenced him to time served and probation.",
+    "hashtags": [
+      "#RichardGlossip",
+      "#DeathRow",
+      "#Innocence"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Richard Glossip Walks Free from Death Row",
+        "text": "Oklahoma man Richard Glossip was released from death row after a judge sentenced him to time served and probation.",
         "image_search_query": "Richard Glossip"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "legal",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Oklahoma",
-        "tags": [
-            "death row",
-            "innocence",
-            "executions"
-        ],
-        "classification_reason": "Richard Glossip is the central figure in the article, involving his legal battle for his innocence and his release from death row.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Richard Glossip Walks Free from Death Row",
-        "caption": "Oklahoma man Richard Glossip was released from death row after a judge sentenced him to time served and probation.",
-        "hashtags": [
-            "#RichardGlossip",
-            "#DeathRow",
-            "#Innocence"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Richard Glossip Walks Free from Death Row",
-                "text": "Oklahoma man Richard Glossip was released from death row after a judge sentenced him to time served and probation.",
-                "image_search_query": "Richard Glossip"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Death Row Battle",
-                "text": "Richard Glossip was on death row for nearly 30 years, facing nine execution dates and eating his 'last meal' three times.",
-                "image_search_query": "Death Row, Oklahoma United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Innocence and Legal Struggle",
-                "text": "Glossip was convicted of murder in 1997 but always maintained his innocence. He was sentenced to death but his conviction was overturned in 2023.",
-                "image_search_query": "Innocence, Richard Glossip United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T14:43:54+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Death Row Battle",
+        "text": "Richard Glossip was on death row for nearly 30 years, facing nine execution dates and eating his 'last meal' three times.",
+        "image_search_query": "Death Row, Oklahoma United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Innocence and Legal Struggle",
+        "text": "Glossip was convicted of murder in 1997 but always maintained his innocence. He was sentenced to death but his conviction was overturned in 2023.",
+        "image_search_query": "Innocence, Richard Glossip United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T14:43:54+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-18/754860a9ef5076b4/video.mp4"
 }
