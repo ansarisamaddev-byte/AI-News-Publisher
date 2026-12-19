@@ -1,63 +1,66 @@
 {
-    "news_id": "374e92f1621e3ab5",
+  "news_id": "374e92f1621e3ab5",
+  "country": "MEXICO",
+  "main_subject": {
+    "name": "Tulum",
+    "type": "place",
+    "image_search_query": "Tulum"
+  },
+  "classification": {
     "country": "MEXICO",
-    "main_subject": {
-        "name": "Tulum",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "tourism",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Mexico",
+    "tags": [
+      "Tulum",
+      "tourism",
+      "Mexico"
+    ],
+    "classification_reason": "The article is primarily about Tulum, a Mexican resort town, and focuses on the economic downturn in the tourism industry.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "caption": "The article discusses the economic downturn in Tulum, a Mexican resort town, and the reasons behind it, including the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
+    "hashtags": [
+      "#Tulum",
+      "#tourism",
+      "#Mexico"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+        "text": "The article discusses the economic downturn in Tulum, a Mexican resort town, and the reasons behind it, including the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
         "image_search_query": "Tulum"
-    },
-    "classification": {
-        "country": "MEXICO",
-        "category": "technology",
-        "subcategory": "tourism",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Mexico",
-        "tags": [
-            "Tulum",
-            "tourism",
-            "Mexico"
-        ],
-        "classification_reason": "The article is primarily about Tulum, a Mexican resort town, and focuses on the economic downturn in the tourism industry.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-        "caption": "The article discusses the economic downturn in Tulum, a Mexican resort town, and the reasons behind it, including the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
-        "hashtags": [
-            "#Tulum",
-            "#tourism",
-            "#Mexico"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-                "text": "The article discusses the economic downturn in Tulum, a Mexican resort town, and the reasons behind it, including the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
-                "image_search_query": "Tulum"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Reasons for the downturn",
-                "text": "The strong Mexican peso, growing concern about organized crime, and the influx of Sargassum seaweed have contributed to the economic downturn in Tulum.",
-                "image_search_query": "reasons for Tulum downturn Mexico"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on the town",
-                "text": "The economic downturn has affected the town's population and tourism industry, with some residents and travel experts blaming the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
-                "image_search_query": "impact on Tulum Mexico"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T01:58:10+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Reasons for the downturn",
+        "text": "The strong Mexican peso, growing concern about organized crime, and the influx of Sargassum seaweed have contributed to the economic downturn in Tulum.",
+        "image_search_query": "reasons for Tulum downturn Mexico"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on the town",
+        "text": "The economic downturn has affected the town's population and tourism industry, with some residents and travel experts blaming the strong peso, growing concern about organized crime, and the influx of Sargassum seaweed.",
+        "image_search_query": "impact on Tulum Mexico"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-19T01:58:10+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-19/374e92f1621e3ab5/video.mp4"
 }
