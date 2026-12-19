@@ -1,0 +1,63 @@
+{
+    "news_id": "2e74b245d747babd",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Anglo American",
+        "type": "company",
+        "image_search_query": "Anglo American"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "environmental regulations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Chile",
+        "tags": [
+            "environmental regulations",
+            "copper mine",
+            "sustainability"
+        ],
+        "classification_reason": "Chile's environmental watchdog ordered the mine to suspend operations after a copper spill, highlighting the company's compliance with environmental regulations.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Anglo American Ordered to Suspend Operations in Chile",
+        "caption": "Chile's environmental watchdog orders Anglo American's copper mine to halt operations for 10 days after a spill.",
+        "hashtags": [
+            "#AngloAmerican",
+            "#CopperMine",
+            "#EnvironmentalRegulations"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Anglo American Ordered to Suspend Operations in Chile",
+                "text": "Chile's environmental watchdog orders Anglo American's copper mine to halt operations for 10 days after a spill.",
+                "image_search_query": "Anglo American"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incident Overview",
+                "text": "Chile's environmental watchdog ordered the mine to suspend operations for 10 days after a copper spill.",
+                "image_search_query": "Chile environmental watchdog mine spill India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Incident Details",
+                "text": "The spill occurred after the mine's reservoirs were overloaded due to sudden thawing of snow.",
+                "image_search_query": "Los Bronces mine reservoirs environmental regulations India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T19:07:20+00:00"
+}
