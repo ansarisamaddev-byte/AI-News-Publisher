@@ -1,0 +1,65 @@
+{
+    "news_id": "aec9b3356666164c",
+    "country": "US",
+    "main_subject": {
+        "name": "Luigi Mangione",
+        "type": "person",
+        "image_search_query": "Luigi Mangione"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "crime",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "New York",
+        "tags": [
+            "crime",
+            "executive",
+            "healthcare",
+            "stalking",
+            "murder"
+        ],
+        "classification_reason": "Luigi Mangione is the central figure in the article, involving a high-profile case involving a healthcare executive and a federal sentence.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Luigi Mangione Sentenced to 35 Years in Prison for Stalking and Murdering Healthcare Executive",
+        "caption": "Luigi Mangione, a 28-year-old man, was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson.",
+        "hashtags": [
+            "#LuigiMangione",
+            "#UnitedHealthcare",
+            "#BrianThompson"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Luigi Mangione Sentenced to 35 Years in Prison for Stalking",
+                "text": "Luigi Mangione, a 28-year-old man, was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson.",
+                "image_search_query": "Luigi Mangione"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Stalking and Murder",
+                "text": "Mangione was sentenced to 35 years in federal prison for stalking and killing UnitedHealthcare executive Brian Thompson.",
+                "image_search_query": "stalking, murder, UnitedHealthcare United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details",
+                "text": "Mangione pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US.",
+                "image_search_query": "stalking charges, UnitedHealthcare, 2024 United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T23:54:54+00:00"
+}

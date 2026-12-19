@@ -1,0 +1,62 @@
+{
+    "news_id": "79ec5dcd8c9bf25f",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Chile firefighters and forestry workers",
+        "type": "person",
+        "image_search_query": "Chile firefighters and forestry workers"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "fire management",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Chile",
+        "tags": [
+            "fire management",
+            "Chile",
+            "fire blazes"
+        ],
+        "classification_reason": "The article is about a specific group of people (firefighters and forestry workers) who were convicted for starting fires that resulted in significant loss of life and property damage.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Chile firefighters and forestry workers jailed for deadly blazes",
+        "caption": "Chile firefighters and forestry workers convicted for starting fires that killed 138 people.",
+        "hashtags": [
+            "#ChileBlazes",
+            "#FireManagement"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Chile firefighters and forestry workers jailed for deadly blazes",
+                "text": "Chile firefighters and forestry workers convicted for starting fires that killed 138 people.",
+                "image_search_query": "Chile firefighters and forestry workers"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Fire management in Chile",
+                "text": "Chile's fire management system was inadequate, leading to the deadliest fires in its history.",
+                "image_search_query": "Chile fire management India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Fire management failures",
+                "text": "The fires were started simultaneously and quickly spread due to strong winds and high temperatures.",
+                "image_search_query": "Chile fire management failures India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T21:18:24+00:00"
+}
