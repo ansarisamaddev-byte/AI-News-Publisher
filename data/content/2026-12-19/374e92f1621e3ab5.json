@@ -62,5 +62,9 @@
   "published_at": "2026-12-19T01:58:10+00:00",
   "image_done": true,
   "video_done": true,
-  "video_path": "2026-12-19/374e92f1621e3ab5/video.mp4"
+  "video_path": "2026-12-19/374e92f1621e3ab5/video.mp4",
+  "youtube_done": true,
+  "youtube_video_id": "olnsYIj2ITo",
+  "youtube_url": "https://www.youtube.com/watch?v=olnsYIj2ITo",
+  "youtube_uploaded_at": "2026-12-19T05:45:22.269885+00:00"
 }
