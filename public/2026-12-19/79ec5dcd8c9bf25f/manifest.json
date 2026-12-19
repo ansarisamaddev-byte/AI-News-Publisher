@@ -1,0 +1,74 @@
+{
+  "news_id": "79ec5dcd8c9bf25f",
+  "title": "Chile firefighters and forestry workers jailed for deadly blazes",
+  "main_subject": {
+    "name": "Chile firefighters and forestry workers",
+    "type": "person",
+    "image_search_query": "Chile firefighters and forestry workers"
+  },
+  "category": "technology",
+  "tags": [
+    "fire management",
+    "Chile",
+    "fire blazes"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T21:18:24+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Chile firefighters and forestry workers jailed for deadly blazes",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Chile firefighters and forestry workers"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Fire management in Chile",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Chile fire management India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Fire management failures",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Chile fire management failures India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

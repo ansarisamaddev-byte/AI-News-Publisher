@@ -1,63 +1,66 @@
 {
-    "news_id": "4faab88f81e4b72e",
+  "news_id": "4faab88f81e4b72e",
+  "country": "CANADA",
+  "main_subject": {
+    "name": "Joseph-Christopher Luamba",
+    "type": "person",
+    "image_search_query": "Joseph-Christopher Luamba"
+  },
+  "classification": {
     "country": "CANADA",
-    "main_subject": {
-        "name": "Joseph-Christopher Luamba",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "racial profiling and policing",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Montreal, Quebec",
+    "tags": [
+      "racial profiling",
+      "police misconduct",
+      "Montreal police"
+    ],
+    "classification_reason": "Joseph-Christopher Luamba is the central figure in the article, a black man who challenged a Quebec road safety law allowing random traffic stops.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Canada's Supreme Court Throws Out Part of Quebec's Highway Safety Law",
+    "caption": "The Supreme Court ruled that a section of Quebec's safety code allowing random stops was invalid due to racial profiling.",
+    "hashtags": [
+      "#SupremeCourt",
+      "#RacialProfiling",
+      "#MontrealPolice"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Canada's Supreme Court Throws Out Part of Quebec's Highway Safety",
+        "text": "The Supreme Court ruled that a section of Quebec's safety code allowing random stops was invalid due to racial profiling.",
         "image_search_query": "Joseph-Christopher Luamba"
-    },
-    "classification": {
-        "country": "CANADA",
-        "category": "politics",
-        "subcategory": "racial profiling and policing",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Montreal, Quebec",
-        "tags": [
-            "racial profiling",
-            "police misconduct",
-            "Montreal police"
-        ],
-        "classification_reason": "Joseph-Christopher Luamba is the central figure in the article, a black man who challenged a Quebec road safety law allowing random traffic stops.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Canada's Supreme Court Throws Out Part of Quebec's Highway Safety Law",
-        "caption": "The Supreme Court ruled that a section of Quebec's safety code allowing random stops was invalid due to racial profiling.",
-        "hashtags": [
-            "#SupremeCourt",
-            "#RacialProfiling",
-            "#MontrealPolice"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Canada's Supreme Court Throws Out Part of Quebec's Highway Safety",
-                "text": "The Supreme Court ruled that a section of Quebec's safety code allowing random stops was invalid due to racial profiling.",
-                "image_search_query": "Joseph-Christopher Luamba"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Law",
-                "text": "Quebec's Highway Safety Code allowed random stops without cause, leading to racial profiling.",
-                "image_search_query": "Quebec Highway Safety Code Canada"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Case",
-                "text": "Luamba challenged the law, claiming he was pulled over nearly a dozen times without cause.",
-                "image_search_query": "Joseph-Christopher Luamba case Canada"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T19:09:26+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Law",
+        "text": "Quebec's Highway Safety Code allowed random stops without cause, leading to racial profiling.",
+        "image_search_query": "Quebec Highway Safety Code Canada"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Case",
+        "text": "Luamba challenged the law, claiming he was pulled over nearly a dozen times without cause.",
+        "image_search_query": "Joseph-Christopher Luamba case Canada"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-18T19:09:26+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-19/4faab88f81e4b72e/video.mp4"
 }

@@ -1,64 +1,67 @@
 {
-    "news_id": "da1a2bfb0891841b",
+  "news_id": "da1a2bfb0891841b",
+  "country": "US",
+  "main_subject": {
+    "name": "Gannon Ken Van Dyke",
+    "type": "person",
+    "image_search_query": "Gannon Ken Van Dyke"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Gannon Ken Van Dyke",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "wire fraud",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "wire fraud",
+      "polymarket",
+      "nicolás maduro",
+      "us army"
+    ],
+    "classification_reason": "The main subject is a US Army soldier found guilty of wire fraud, which is a specific technology-related crime.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "US Army Soldier Found Guilty of Wire Fraud",
+    "caption": "A US Army soldier was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
+    "hashtags": [
+      "#wirefrauddoctor",
+      "#polymarket",
+      "#nicolásmaduro"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Army Soldier Found Guilty of Wire Fraud",
+        "text": "A US Army soldier was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
         "image_search_query": "Gannon Ken Van Dyke"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "wire fraud",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "wire fraud",
-            "polymarket",
-            "nicolás maduro",
-            "us army"
-        ],
-        "classification_reason": "The main subject is a US Army soldier found guilty of wire fraud, which is a specific technology-related crime.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "US Army Soldier Found Guilty of Wire Fraud",
-        "caption": "A US Army soldier was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
-        "hashtags": [
-            "#wirefrauddoctor",
-            "#polymarket",
-            "#nicolásmaduro"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Army Soldier Found Guilty of Wire Fraud",
-                "text": "A US Army soldier was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
-                "image_search_query": "Gannon Ken Van Dyke"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Wire Fraud Conviction",
-                "text": "Gannon Ken Van Dyke, a US Army soldier, was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
-                "image_search_query": "wire fraud conviction United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Bet on Maduro's Oust",
-                "text": "Van Dyke placed tens of thousands of dollars' worth of bets on the ousting of Venezuelan leader Nicolás Maduro using a Polymarket platform.",
-                "image_search_query": "bet on Maduro's oust United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T00:12:39+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Wire Fraud Conviction",
+        "text": "Gannon Ken Van Dyke, a US Army soldier, was found guilty of wire fraud for betting on the ousting of Venezuelan leader Nicolás Maduro.",
+        "image_search_query": "wire fraud conviction United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Bet on Maduro's Oust",
+        "text": "Van Dyke placed tens of thousands of dollars' worth of bets on the ousting of Venezuelan leader Nicolás Maduro using a Polymarket platform.",
+        "image_search_query": "bet on Maduro's oust United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-19T00:12:39+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-19/da1a2bfb0891841b/video.mp4"
 }
