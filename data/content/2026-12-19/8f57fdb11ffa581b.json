@@ -1,0 +1,66 @@
+{
+    "news_id": "8f57fdb11ffa581b",
+    "country": "JAPAN",
+    "main_subject": {
+        "name": "Japan",
+        "type": "other",
+        "image_search_query": "Japan"
+    },
+    "classification": {
+        "country": "JAPAN",
+        "category": "business",
+        "subcategory": "defense spending",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Asia",
+        "tags": [
+            "Japan",
+            "defense spending",
+            "China",
+            "Taiwan",
+            "North Korea",
+            "regional tensions"
+        ],
+        "classification_reason": "The article focuses on Japan's defense spending and its response to regional challenges, including China, Taiwan, and North Korea.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Japan Approves Record Defense Spending Boost Amid Regional Crisis",
+        "caption": "Japan has approved a record defense spending boost, responding to an increasingly complex and severe regional environment.",
+        "hashtags": [
+            "#JapanDefense",
+            "#DefenseSpending",
+            "#RegionalCrisis"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Japan Approves Record Defense Spending Boost Amid Regional Crisis",
+                "text": "Japan has approved a record defense spending boost, responding to an increasingly complex and severe regional environment.",
+                "image_search_query": "Japan"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Regional Challenges",
+                "text": "Japan faces growing threats from Russia, North Korea, and China, leading to a major national security strategy overhaul.",
+                "image_search_query": "Japan faces growing threats"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Defense Spending Increase",
+                "text": "Japan has approved a record defense spending boost, totaling 66.3 trillion yen (Â£321bn) in military spending, a 54% increase on the current 2022 budget.",
+                "image_search_query": "Japan defense spending increase"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T03:10:23+00:00"
+}
