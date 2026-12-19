@@ -1,0 +1,63 @@
+{
+    "news_id": "50b3a0211ab55a1d",
+    "country": "KENYA",
+    "main_subject": {
+        "name": "Selpheranne Omukami",
+        "type": "person",
+        "image_search_query": "Selpheranne Omukami"
+    },
+    "classification": {
+        "country": "KENYA",
+        "category": "health",
+        "subcategory": "cancer",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "East Africa",
+        "tags": [
+            "Kenya",
+            "cancer",
+            "health"
+        ],
+        "classification_reason": "The article is centered around Selpheranne Omukami's experience with cancer in Kenya.",
+        "selected_channels": [
+            "health-news"
+        ]
+    },
+    "content": {
+        "title": "A Beggar's Journey: The Financial Burden of Cancer in Kenya",
+        "caption": "A beggar's journey to cancer treatment in Kenya, highlighting the financial strain faced by patients.",
+        "hashtags": [
+            "#KenyaCancer",
+            "#FinancialBurden",
+            "#Beggar'sJourney"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "A Beggar's Journey: The Financial Burden of Cancer in Kenya",
+                "text": "A beggar's journey to cancer treatment in Kenya, highlighting the financial strain faced by patients.",
+                "image_search_query": "Selpheranne Omukami"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Financial Strain",
+                "text": "The high cost of cancer treatment in Kenya, including drugs and medical expenses.",
+                "image_search_query": "Kenya cancer treatment"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Impact",
+                "text": "The financial burden of cancer treatment on patients and their families.",
+                "image_search_query": "Kenya cancer patient"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:28:59+00:00"
+}
