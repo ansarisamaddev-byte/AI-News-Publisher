@@ -1,64 +1,67 @@
 {
-    "news_id": "85a9cb64731de381",
+  "news_id": "85a9cb64731de381",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Fiji",
+    "type": "other",
+    "image_search_query": "Fiji"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Fiji",
-        "type": "other",
+    "category": "science",
+    "subcategory": "climate change",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "South Pacific",
+    "tags": [
+      "El Niño",
+      "drought",
+      "disaster",
+      "climate change"
+    ],
+    "classification_reason": "The article discusses the effects of El Niño on Fiji, including drought, water shortages, and the extension of a national state of disaster.",
+    "selected_channels": [
+      "science-news"
+    ]
+  },
+  "content": {
+    "title": "Fiji Extends State of Disaster as El Niño Fuels Severe Drought",
+    "caption": "Fiji faces severe drought due to El Niño, prompting extension of state of disaster.",
+    "hashtags": [
+      "#ElNiño",
+      "#Drought",
+      "#FijiDisaster"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Fiji Extends State of Disaster as El Niño Fuels Severe",
+        "text": "Fiji faces severe drought due to El Niño, prompting extension of state of disaster.",
         "image_search_query": "Fiji"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "science",
-        "subcategory": "climate change",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "South Pacific",
-        "tags": [
-            "El Niño",
-            "drought",
-            "disaster",
-            "climate change"
-        ],
-        "classification_reason": "The article discusses the effects of El Niño on Fiji, including drought, water shortages, and the extension of a national state of disaster.",
-        "selected_channels": [
-            "science-news"
-        ]
-    },
-    "content": {
-        "title": "Fiji Extends State of Disaster as El Niño Fuels Severe Drought",
-        "caption": "Fiji faces severe drought due to El Niño, prompting extension of state of disaster.",
-        "hashtags": [
-            "#ElNiño",
-            "#Drought",
-            "#FijiDisaster"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Fiji Extends State of Disaster as El Niño Fuels Severe",
-                "text": "Fiji faces severe drought due to El Niño, prompting extension of state of disaster.",
-                "image_search_query": "Fiji"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "El Niño and Drought",
-                "text": "El Niño triggers severe drought in South Pacific island nation, prompting state of disaster extension.",
-                "image_search_query": "El Niño drought South Pacific India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Water Supplies",
-                "text": "More than 65% of Fiji's monitored water sources are at critical levels, prompting state of disaster extension.",
-                "image_search_query": "Fiji water supplies critical levels India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T04:47:47+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "El Niño and Drought",
+        "text": "El Niño triggers severe drought in South Pacific island nation, prompting state of disaster extension.",
+        "image_search_query": "El Niño drought South Pacific India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Water Supplies",
+        "text": "More than 65% of Fiji's monitored water sources are at critical levels, prompting state of disaster extension.",
+        "image_search_query": "Fiji water supplies critical levels India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-19T04:47:47+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-19/85a9cb64731de381/video.mp4"
 }
