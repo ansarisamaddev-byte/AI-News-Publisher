@@ -1,0 +1,62 @@
+{
+    "news_id": "46caf4f167d91de2",
+    "country": "US",
+    "main_subject": {
+        "name": "Luigi Mangione",
+        "type": "person",
+        "image_search_query": "Luigi Mangione"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "criminal justice",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "criminal justice",
+            "sentencing",
+            "Luigi Mangione"
+        ],
+        "classification_reason": "Luigi Mangione is the central figure in the criminal justice story.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Luigi Mangione Sentenced to Over 35 Years in Prison",
+        "caption": "Luigi Mangione was sentenced to over 35 years in prison after admitting to stalking and shooting healthcare chief executive Brian Thompson.",
+        "hashtags": [
+            "#criminaljustice",
+            "#sentencing"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Luigi Mangione Sentenced to Over 35 Years in Prison",
+                "text": "Luigi Mangione was sentenced to over 35 years in prison after admitting to stalking and shooting healthcare chief executive Brian Thompson.",
+                "image_search_query": "Luigi Mangione"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Inside the Sentencing Hearing",
+                "text": "Inside the sentencing hearing, statements from Thompson's closest family, including his widow, children and mother, described how they hoped 'the thought of a mother's broken heart' will haunt Mangione.",
+                "image_search_query": "Inside the sentencing hearing Luigi Mangione United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Thompson's Family Testified",
+                "text": "Thompson's family testified inside the sentencing hearing, including his widow, children and mother, who described how they hoped 'the thought of a mother's broken heart' will haunt Mangione.",
+                "image_search_query": "Thompson's family testified United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:16:22+00:00"
+}
