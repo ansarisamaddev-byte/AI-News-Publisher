@@ -1,0 +1,63 @@
+{
+    "news_id": "9221ae2c3c768e94",
+    "country": "CHINA",
+    "main_subject": {
+        "name": "Dune",
+        "type": "product",
+        "image_search_query": "Dune"
+    },
+    "classification": {
+        "country": "CHINA",
+        "category": "technology",
+        "subcategory": "film",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "China",
+        "tags": [
+            "Dune",
+            "film",
+            "China"
+        ],
+        "classification_reason": "The main subject is Dune, a film, and the article discusses its Chinese premiere and subsequent cancellations due to government sensitivity.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Dune: Part Three Premiere Canceled in China",
+        "caption": "The Chinese premiere of Dune: Part Three has been cancelled, prompting concerns over the film's sensitivity to Chinese government regulations.",
+        "hashtags": [
+            "#Dune",
+            "#Dune3",
+            "#ChinaPremiere"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Dune: Part Three Premiere Canceled in China",
+                "text": "The Chinese premiere of Dune: Part Three has been cancelled, prompting concerns over the film's sensitivity to Chinese government regulations.",
+                "image_search_query": "Dune"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Background",
+                "text": "The film's costume designer's comments about an outfit inspired by the Dalai Lama have led to the cancellation of screenings in China.",
+                "image_search_query": "Dune, costume designer, Dalai Lama China"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The film's director, Denis Villeneuve, was due to attend the premiere, but the cancellation has prompted concerns over the film's sensitivity to Chinese government regulations.",
+                "image_search_query": "Dune, Denis Villeneuve, China"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T08:04:25+00:00"
+}

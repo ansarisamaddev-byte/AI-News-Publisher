@@ -1,0 +1,64 @@
+{
+    "news_id": "c2124e05d806c046",
+    "country": "HONG KONG",
+    "main_subject": {
+        "name": "Joshua Wong",
+        "type": "person",
+        "image_search_query": "Joshua Wong"
+    },
+    "classification": {
+        "country": "HONG KONG",
+        "category": "technology",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Hong Kong",
+        "tags": [
+            "Hong Kong activist",
+            "pro-democracy movement",
+            "national security law",
+            "politics"
+        ],
+        "classification_reason": "The article is primarily about Joshua Wong, a Hong Kong activist, and his experiences under the national security law.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Joshua Wong's Letters: A Tale of Resilience and Fear",
+        "caption": "A collection of letters written by Joshua Wong to his friends and family, detailing his experiences in prison and his hopes for the future.",
+        "hashtags": [
+            "#JoshuaWong",
+            "#HongKongProDemocracy",
+            "#NationalSecurityLaw"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Joshua Wong's Letters: A Tale of Resilience and Fear",
+                "text": "A collection of letters written by Joshua Wong to his friends and family, detailing his experiences in prison and his hopes for the future.",
+                "image_search_query": "Joshua Wong"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Letters to Friends",
+                "text": "The letters are a way for Wong to hold onto the city and the people who had moved on, while his world had stopped.",
+                "image_search_query": "Letters to Friends Hong Kong"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Letters to Family",
+                "text": "The letters also took on a more resigned tone, with Wong expressing fears of being forgotten and of everyone else moving on without him.",
+                "image_search_query": "Letters to Family Hong Kong"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T23:01:59+00:00"
+}
