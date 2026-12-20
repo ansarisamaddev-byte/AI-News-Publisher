@@ -1,0 +1,69 @@
+{
+    "news_id": "3040a44c85de53a0",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Ukraine",
+        "type": "person",
+        "image_search_query": "Ukraine"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "",
+        "tags": [
+            "Ukraine",
+            "Russia",
+            "Crimea",
+            "bridge",
+            "annexation",
+            "anniversary"
+        ],
+        "classification_reason": "Ukraine's military strikes on a key bridge connecting Russia to Crimea, Russia's response, and the ongoing conflict",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ukraine Strikes Russian Bridge to Crimea, Russia Says",
+        "caption": "Ukraine launches military strikes on a key bridge connecting Russia to Crimea, Russia's response.",
+        "hashtags": [
+            "#Ukraine",
+            "#Russia",
+            "#Crimea",
+            "#bridge",
+            "#annexation",
+            "#anniversary"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukraine Strikes Russian Bridge to Crimea, Russia Says",
+                "text": "Ukraine launches military strikes on a key bridge connecting Russia to Crimea, Russia's response.",
+                "image_search_query": "Ukraine"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Ukraine Strikes",
+                "text": "Ukraine launches military strikes on a key bridge connecting Russia to Crimea.",
+                "image_search_query": "Ukraine strikes Russian bridge Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Russia's Response",
+                "text": "Russia's response to Ukraine's strikes on the bridge.",
+                "image_search_query": "Russia's response to Ukraine's strikes on the bridge"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T05:13:33+00:00"
+}
