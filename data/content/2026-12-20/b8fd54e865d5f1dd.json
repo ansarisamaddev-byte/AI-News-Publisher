@@ -1,0 +1,60 @@
+{
+    "news_id": "b8fd54e865d5f1dd",
+    "country": "ISRAEL",
+    "main_subject": {
+        "name": "Benjamin Netanyahu",
+        "type": "person",
+        "image_search_query": "Benjamin Netanyahu"
+    },
+    "classification": {
+        "country": "ISRAEL",
+        "category": "politics",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Israel",
+        "tags": [
+            "Israeli politician"
+        ],
+        "classification_reason": "Benjamin Netanyahu is the central figure in the article regarding protests against his government.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Thousands Rally Against New Israeli Government in Tel Aviv",
+        "caption": "Protesters gathered in Tel Aviv to oppose the new government led by Gadi Eisenkot.",
+        "hashtags": [
+            "#ProtestsTel Aviv",
+            "#NetanyahuOpposition"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Thousands Rally Against New Israeli Government in Tel Aviv",
+                "text": "Protesters gathered in Tel Aviv to oppose the new government led by Gadi Eisenkot.",
+                "image_search_query": "Benjamin Netanyahu"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Protests Turn Violent",
+                "text": "Dozens of officers were injured after the protests turned violent, with water cannon and tear gas used to disperse the crowds.",
+                "image_search_query": "Violent protests Tel Aviv Israel"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Protests Against Netanyahu",
+                "text": "Supporters of former Prime Minister Benjamin Netanyahu rallied against the new government, highlighting the opposition to his leadership.",
+                "image_search_query": "Protests Netanyahu Tel Aviv Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T00:16:54+00:00"
+}
