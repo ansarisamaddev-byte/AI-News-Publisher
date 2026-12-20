@@ -1,63 +1,66 @@
 {
-    "news_id": "c1d9eef13a253074",
+  "news_id": "c1d9eef13a253074",
+  "country": "GERMANY",
+  "main_subject": {
+    "name": "Debbie",
+    "type": "person",
+    "image_search_query": "Debbie"
+  },
+  "classification": {
     "country": "GERMANY",
-    "main_subject": {
-        "name": "Debbie",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "open prison reform",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "",
+    "tags": [
+      "open prison",
+      "family environment",
+      "rehabilitation"
+    ],
+    "classification_reason": "The article is about a family environment for young offenders in Germany, focusing on the concept of open prison reform.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Debbie and Carsten's Family Home for Young Offenders",
+    "caption": "Debbie and Carsten, the house parents of the Seehaus open prison, share a home with young offenders.",
+    "hashtags": [
+      "#openprison",
+      "#familyenvironment",
+      "#rehabilitation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Debbie and Carsten's Family Home for Young Offenders",
+        "text": "Debbie and Carsten, the house parents of the Seehaus open prison, share a home with young offenders.",
         "image_search_query": "Debbie"
-    },
-    "classification": {
-        "country": "GERMANY",
-        "category": "technology",
-        "subcategory": "open prison reform",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "",
-        "tags": [
-            "open prison",
-            "family environment",
-            "rehabilitation"
-        ],
-        "classification_reason": "The article is about a family environment for young offenders in Germany, focusing on the concept of open prison reform.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Debbie and Carsten's Family Home for Young Offenders",
-        "caption": "Debbie and Carsten, the house parents of the Seehaus open prison, share a home with young offenders.",
-        "hashtags": [
-            "#openprison",
-            "#familyenvironment",
-            "#rehabilitation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Debbie and Carsten's Family Home for Young Offenders",
-                "text": "Debbie and Carsten, the house parents of the Seehaus open prison, share a home with young offenders.",
-                "image_search_query": "Debbie"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Seehaus Open Prison",
-                "text": "The Seehaus open prison is a family environment for young offenders in Germany, founded by entrepreneur Tobias Merckle.",
-                "image_search_query": "Seehaus open prison Germany"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Debbie and Carsten's Role",
-                "text": "Debbie and Carsten, the house parents, oversee the young offenders and provide a family-like environment.",
-                "image_search_query": "Debbie and Carsten role Germany"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:49:44+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Seehaus Open Prison",
+        "text": "The Seehaus open prison is a family environment for young offenders in Germany, founded by entrepreneur Tobias Merckle.",
+        "image_search_query": "Seehaus open prison Germany"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Debbie and Carsten's Role",
+        "text": "Debbie and Carsten, the house parents, oversee the young offenders and provide a family-like environment.",
+        "image_search_query": "Debbie and Carsten role Germany"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-20T00:49:44+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-20/c1d9eef13a253074/video.mp4"
 }
