@@ -1,63 +1,66 @@
 {
-    "news_id": "89a53e119fa4c38c",
+  "news_id": "89a53e119fa4c38c",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Hezbollah",
+    "type": "organization",
+    "image_search_query": "Hezbollah"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Hezbollah",
-        "type": "organization",
+    "category": "politics",
+    "subcategory": "Hezbollah and Lebanese government relations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Lebanon",
+    "tags": [
+      "Hezbollah",
+      "Lebanese government",
+      "Israeli relations"
+    ],
+    "classification_reason": "The article is about Hezbollah's protests and the government's response, focusing on the political and regional dynamics between Hezbollah and the Lebanese government.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "caption": "Hezbollah supporters gather in central Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
+    "hashtags": [
+      "#Hezbollah",
+      "#LebaneseGovernment",
+      "#IsraeliRelations"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+        "text": "Hezbollah supporters gather in central Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
         "image_search_query": "Hezbollah"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "Hezbollah and Lebanese government relations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Lebanon",
-        "tags": [
-            "Hezbollah",
-            "Lebanese government",
-            "Israeli relations"
-        ],
-        "classification_reason": "The article is about Hezbollah's protests and the government's response, focusing on the political and regional dynamics between Hezbollah and the Lebanese government.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "caption": "Hezbollah supporters gather in central Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
-        "hashtags": [
-            "#Hezbollah",
-            "#LebaneseGovernment",
-            "#IsraeliRelations"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-                "text": "Hezbollah supporters gather in central Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
-                "image_search_query": "Hezbollah"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Hezbollah protests",
-                "text": "Hezbollah supporters protest in Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
-                "image_search_query": "Hezbollah protests in Beirut Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Hezbollah and Lebanese government relations",
-                "text": "The Lebanese government's decision to disarm Hezbollah is part of a deal between Lebanon and Israel, externally brokered by the US, which Hezbollah has condemned as capitulation.",
-                "image_search_query": "Hezbollah and Lebanese government relations Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T16:23:27+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Hezbollah protests",
+        "text": "Hezbollah supporters protest in Beirut, with the Lebanese government's decision to disarm the group intensifying tensions.",
+        "image_search_query": "Hezbollah protests in Beirut Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Hezbollah and Lebanese government relations",
+        "text": "The Lebanese government's decision to disarm Hezbollah is part of a deal between Lebanon and Israel, externally brokered by the US, which Hezbollah has condemned as capitulation.",
+        "image_search_query": "Hezbollah and Lebanese government relations Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-20T16:23:27+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-20/89a53e119fa4c38c/video.mp4"
 }
