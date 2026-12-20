@@ -1,63 +1,66 @@
 {
-    "news_id": "b0897459b50d50a2",
+  "news_id": "b0897459b50d50a2",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Eisenkot",
+    "type": "person",
+    "image_search_query": "Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Eisenkot",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "Israeli government",
+      "protests",
+      "violence"
+    ],
+    "classification_reason": "The article is centered around the Israeli Prime Minister Gadi Eisenkot and his response to anti-government protests.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Israeli Prime Minister Eisenkot Calls for Calm Amid Protests",
+    "caption": "Israeli Prime Minister Gadi Eisenkot addresses protesters after anti-government demonstrations in Tel Aviv.",
+    "hashtags": [
+      "#IsraeliProtests",
+      "#Eisenkot",
+      "#ProtestsCalm"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Israeli Prime Minister Eisenkot Calls for Calm Amid Protests",
+        "text": "Israeli Prime Minister Gadi Eisenkot addresses protesters after anti-government demonstrations in Tel Aviv.",
         "image_search_query": "Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "Israeli government",
-            "protests",
-            "violence"
-        ],
-        "classification_reason": "The article is centered around the Israeli Prime Minister Gadi Eisenkot and his response to anti-government protests.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Israeli Prime Minister Eisenkot Calls for Calm Amid Protests",
-        "caption": "Israeli Prime Minister Gadi Eisenkot addresses protesters after anti-government demonstrations in Tel Aviv.",
-        "hashtags": [
-            "#IsraeliProtests",
-            "#Eisenkot",
-            "#ProtestsCalm"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Israeli Prime Minister Eisenkot Calls for Calm Amid Protests",
-                "text": "Israeli Prime Minister Gadi Eisenkot addresses protesters after anti-government demonstrations in Tel Aviv.",
-                "image_search_query": "Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Protests and Violence",
-                "text": "Protests against the government of Prime Minister Gadi Eisenkot turned violent, with dozens of police officers injured.",
-                "image_search_query": "Protests and violence Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Eisenkot's Response",
-                "text": "Eisenkot calls for calm and demands a 'solid Jewish majority' in the government.",
-                "image_search_query": "Eisenkot calls for calm Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T11:14:22+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Protests and Violence",
+        "text": "Protests against the government of Prime Minister Gadi Eisenkot turned violent, with dozens of police officers injured.",
+        "image_search_query": "Protests and violence Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Eisenkot's Response",
+        "text": "Eisenkot calls for calm and demands a 'solid Jewish majority' in the government.",
+        "image_search_query": "Eisenkot calls for calm Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-20T11:14:22+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-20/b0897459b50d50a2/video.mp4"
 }

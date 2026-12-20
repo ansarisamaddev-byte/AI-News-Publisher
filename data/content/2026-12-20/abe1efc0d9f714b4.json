@@ -1,65 +1,68 @@
 {
-    "news_id": "abe1efc0d9f714b4",
+  "news_id": "abe1efc0d9f714b4",
+  "country": "IRAN",
+  "main_subject": {
+    "name": "Iran",
+    "type": "other",
+    "image_search_query": "Iran"
+  },
+  "classification": {
     "country": "IRAN",
-    "main_subject": {
-        "name": "Iran",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "gaming",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Iran",
+    "tags": [
+      "gaming",
+      "violence",
+      "nudity",
+      "children"
+    ],
+    "classification_reason": "Iran's gaming regulator banned Grand Theft Auto VI over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Iran Bans Grand Theft Auto VI Over Violence and Nudity",
+    "caption": "Iran's gaming regulator banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
+    "hashtags": [
+      "#IranBan",
+      "#GTA6Ban",
+      "#ViolenceBan",
+      "#NudityBan"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Iran Bans Grand Theft Auto VI Over Violence and Nudity",
+        "text": "Iran's gaming regulator banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
         "image_search_query": "Iran"
-    },
-    "classification": {
-        "country": "IRAN",
-        "category": "technology",
-        "subcategory": "gaming",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Iran",
-        "tags": [
-            "gaming",
-            "violence",
-            "nudity",
-            "children"
-        ],
-        "classification_reason": "Iran's gaming regulator banned Grand Theft Auto VI over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Iran Bans Grand Theft Auto VI Over Violence and Nudity",
-        "caption": "Iran's gaming regulator banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
-        "hashtags": [
-            "#IranBan",
-            "#GTA6Ban",
-            "#ViolenceBan",
-            "#NudityBan"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Iran Bans Grand Theft Auto VI Over Violence and Nudity",
-                "text": "Iran's gaming regulator banned the sale and distribution of Grand Theft Auto VI (GTA 6) over content including violence and nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
-                "image_search_query": "Iran"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Ban Reasons",
-                "text": "The ban is due to content including violence, nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
-                "image_search_query": "Ban reasons GTA 6 Iran"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The ban aims to prevent disruption to the economic activities of gaming businesses and protect children.",
-                "image_search_query": "Impact GTA 6 Iran"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T09:37:08+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Ban Reasons",
+        "text": "The ban is due to content including violence, nudity, sexual content, drug use, and unconventional relationships unsuitable for children.",
+        "image_search_query": "Ban reasons GTA 6 Iran"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The ban aims to prevent disruption to the economic activities of gaming businesses and protect children.",
+        "image_search_query": "Impact GTA 6 Iran"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-20T09:37:08+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-20/abe1efc0d9f714b4/video.mp4"
 }
