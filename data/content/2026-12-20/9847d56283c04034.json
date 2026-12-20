@@ -1,0 +1,63 @@
+{
+    "news_id": "9847d56283c04034",
+    "country": "KENYA",
+    "main_subject": {
+        "name": "Hiking",
+        "type": "product",
+        "image_search_query": "Hiking"
+    },
+    "classification": {
+        "country": "KENYA",
+        "category": "technology",
+        "subcategory": "adventure",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Kenya",
+        "tags": [
+            "hiking",
+            "adventure",
+            "mountain climbing"
+        ],
+        "classification_reason": "The article primarily discusses the growing popularity of hiking in Kenya, including the risks involved and the challenges faced by experienced hikers.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Hiking Boom in Kenya: A Growing Passion for Adventure",
+        "caption": "As more Kenyans take up hiking, the number of accidents and fatalities is also rising.",
+        "hashtags": [
+            "#Hiking",
+            "#AdventureTravel",
+            "#Kenya"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Hiking Boom in Kenya: A Growing Passion for Adventure",
+                "text": "As more Kenyans take up hiking, the number of accidents and fatalities is also rising.",
+                "image_search_query": "Hiking"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What is Hiking?",
+                "text": "Hiking is a popular outdoor activity involving walking or hiking on trails.",
+                "image_search_query": "Hiking trails in Kenya"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Hiking is Popular in Kenya?",
+                "text": "Hiking is popular in Kenya due to its scenic beauty and diverse terrain.",
+                "image_search_query": "Hiking in Kenya"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T01:15:27+00:00"
+}

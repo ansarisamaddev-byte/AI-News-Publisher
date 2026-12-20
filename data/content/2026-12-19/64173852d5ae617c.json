@@ -1,0 +1,63 @@
+{
+    "news_id": "64173852d5ae617c",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Ukraine",
+        "type": "other",
+        "image_search_query": "Ukraine"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "politics",
+        "subcategory": "terrorism",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Europe",
+        "tags": [
+            "Ukraine",
+            "terrorism",
+            "Russia"
+        ],
+        "classification_reason": "The article primarily discusses the involvement of Russia in a terrorist attack in Ukraine.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Ukraine Identifies Suspect in Car Bomb Attack on Senior General",
+        "caption": "Ukraine has identified a suspect in a car bomb attack that killed a senior general in Kyiv.",
+        "hashtags": [
+            "#Ukraine",
+            "#CarBomb",
+            "#SeniorGeneral"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukraine Identifies Suspect in Car Bomb Attack on Senior General",
+                "text": "Ukraine has identified a suspect in a car bomb attack that killed a senior general in Kyiv.",
+                "image_search_query": "Ukraine"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Ukraine's security service SBU identified a suspect in a car bomb attack that killed a senior general in Kyiv.",
+                "image_search_query": "car bomb attack, senior general, SBU Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "The attack was part of a Russian 'trap' and involved several high-ranking military figures.",
+                "image_search_query": "Russian trap, military figures, Ukraine Russia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T15:59:59+00:00"
+}
