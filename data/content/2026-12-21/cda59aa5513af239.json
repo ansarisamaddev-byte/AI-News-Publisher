@@ -1,0 +1,63 @@
+{
+    "news_id": "cda59aa5513af239",
+    "country": "SAUDI ARABIA",
+    "main_subject": {
+        "name": "Saudi Arabia",
+        "type": "other",
+        "image_search_query": "Saudi Arabia"
+    },
+    "classification": {
+        "country": "SAUDI ARABIA",
+        "category": "politics",
+        "subcategory": "international relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Saudi Arabia",
+        "tags": [
+            "Saudi Arabia",
+            "international relations",
+            "politics"
+        ],
+        "classification_reason": "The article discusses Saudi Arabia's diplomatic situation and its response to allegations of sexual assault.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Saudi Arabia Warns UK Diplomats Must Respect UK Laws",
+        "caption": "Saudi Arabia has issued a warning to its diplomats based in the UK, stating that they must respect UK laws. This comes after a report in The Sun on Sunday alleging two Saudi diplomats fled the UK after allegations of rape from two women in London.",
+        "hashtags": [
+            "#SaudiArabia",
+            "#UKDiplomats",
+            "#SexualAssault"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Saudi Arabia Warns UK Diplomats Must Respect UK Laws",
+                "text": "Saudi Arabia has issued a warning to its diplomats based in the UK, stating that they must respect UK laws. This comes after a report in The Sun on Sunday alleging two Saudi diplomats fled",
+                "image_search_query": "Saudi Arabia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Report Alleges Two Saudi Diplomats Fled UK",
+                "text": "A report in The Sun on Sunday alleges two Saudi diplomats fled the UK after allegations of rape from two women in London.",
+                "image_search_query": "The Sun on Sunday Saudi diplomats Saudi Arabia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Metropolitan Police Receives Reports of Two Separate Alleged Rapes",
+                "text": "The Metropolitan Police received reports in October of two separate alleged rapes in different parts of the capital. One man was arrested and later released, with no further action taken.",
+                "image_search_query": "Metropolitan Police London Saudi Arabia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T09:28:34+00:00"
+}

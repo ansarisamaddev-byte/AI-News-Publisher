@@ -1,0 +1,63 @@
+{
+    "news_id": "7897fa763b3e6ea7",
+    "country": "US",
+    "main_subject": {
+        "name": "US",
+        "type": "other",
+        "image_search_query": "US"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "weather",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "weather",
+            "travel",
+            "transportation"
+        ],
+        "classification_reason": "The article primarily discusses weather conditions affecting travel and transportation in the US.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "US braces for winter storm disrupting Christmas travel",
+        "caption": "US transportation officials expect a powerful winter storm to disrupt holiday travel.",
+        "hashtags": [
+            "#weather",
+            "#travel",
+            "#transportation"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US braces for winter storm disrupting Christmas travel",
+                "text": "US transportation officials expect a powerful winter storm to disrupt holiday travel.",
+                "image_search_query": "US"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Impact of the storm",
+                "text": "The storm is expected to affect several states in the south including Alabama, Mississippi, and Louisiana.",
+                "image_search_query": "US winter storm impact United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Travel disruptions",
+                "text": "Heavy rain is expected in the southeast around Georgia, Florida, and the Carolinas, causing significant disruptions.",
+                "image_search_query": "US winter storm details United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T12:46:25+00:00"
+}
