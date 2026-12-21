@@ -1,0 +1,74 @@
+{
+  "news_id": "cda59aa5513af239",
+  "title": "Saudi Arabia Warns UK Diplomats Must Respect UK Laws",
+  "main_subject": {
+    "name": "Saudi Arabia",
+    "type": "other",
+    "image_search_query": "Saudi Arabia"
+  },
+  "category": "politics",
+  "tags": [
+    "Saudi Arabia",
+    "international relations",
+    "politics"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T09:28:34+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Saudi Arabia Warns UK Diplomats Must Respect UK Laws",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Saudi Arabia"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Report Alleges Two Saudi Diplomats Fled UK",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "The Sun on Sunday Saudi diplomats Saudi Arabia"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Metropolitan Police Receives Reports of Two Separate Alleged Rapes",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Metropolitan Police London Saudi Arabia"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

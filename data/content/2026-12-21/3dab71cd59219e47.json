@@ -1,65 +1,68 @@
 {
-    "news_id": "3dab71cd59219e47",
+  "news_id": "3dab71cd59219e47",
+  "country": "US",
+  "main_subject": {
+    "name": "Lance Henriksen",
+    "type": "person",
+    "image_search_query": "Lance Henriksen"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Lance Henriksen",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "entertainment",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "actor",
+      "entertainment",
+      "terminator",
+      "alien"
+    ],
+    "classification_reason": "The article is about Lance Henriksen, an actor who was involved in several films and TV shows, including Terminator and Aliens.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Lance Henriksen, Terminator and Alien Actor, Dies at 86",
+    "caption": "US actor Lance Henriksen, known for his roles in Terminator and Aliens, has passed away at the age of 86.",
+    "hashtags": [
+      "#LanceHenriksen",
+      "#Terminator",
+      "#Aliens",
+      "#Actor"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Lance Henriksen, Terminator and Alien Actor, Dies at 86",
+        "text": "US actor Lance Henriksen, known for his roles in Terminator and Aliens, has passed away at the age of 86.",
         "image_search_query": "Lance Henriksen"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "entertainment",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "actor",
-            "entertainment",
-            "terminator",
-            "alien"
-        ],
-        "classification_reason": "The article is about Lance Henriksen, an actor who was involved in several films and TV shows, including Terminator and Aliens.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Lance Henriksen, Terminator and Alien Actor, Dies at 86",
-        "caption": "US actor Lance Henriksen, known for his roles in Terminator and Aliens, has passed away at the age of 86.",
-        "hashtags": [
-            "#LanceHenriksen",
-            "#Terminator",
-            "#Aliens",
-            "#Actor"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Lance Henriksen, Terminator and Alien Actor, Dies at 86",
-                "text": "US actor Lance Henriksen, known for his roles in Terminator and Aliens, has passed away at the age of 86.",
-                "image_search_query": "Lance Henriksen"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "Lance Henriksen was a prolific actor who starred in several films and TV shows, including Terminator and Aliens.",
-                "image_search_query": "Terminator, Aliens, TV series Millennium United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "Henriksen was born in New York and dropped out of school at the age of 12, but went on to become a successful actor.",
-                "image_search_query": "Lance Henriksen, actor United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T13:01:36+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "Lance Henriksen was a prolific actor who starred in several films and TV shows, including Terminator and Aliens.",
+        "image_search_query": "Terminator, Aliens, TV series Millennium United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "Henriksen was born in New York and dropped out of school at the age of 12, but went on to become a successful actor.",
+        "image_search_query": "Lance Henriksen, actor United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T13:01:36+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-21/3dab71cd59219e47/video.mp4"
 }

@@ -1,64 +1,67 @@
 {
-    "news_id": "d619b2ce32909553",
+  "news_id": "d619b2ce32909553",
+  "country": "JAPAN",
+  "main_subject": {
+    "name": "One Piece, Naruto and Bleach creators",
+    "type": "person",
+    "image_search_query": "One Piece, Naruto and Bleach creators"
+  },
+  "classification": {
     "country": "JAPAN",
-    "main_subject": {
-        "name": "One Piece, Naruto and Bleach creators",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "comics and animation",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Japan",
+    "tags": [
+      "comics",
+      "animation",
+      "manga"
+    ],
+    "classification_reason": "The article is about the creators of popular Japanese manga and anime series.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Creators of One Piece, Naruto and Bleach Announce Plans at Jump Festa",
+    "caption": "The creators of One Piece, Naruto and Bleach reveal their plans for the next year at the Jump Festa 2027 convention.",
+    "hashtags": [
+      "#OnePiece",
+      "#Naruto",
+      "#Bleach",
+      "#JumpFesta"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Creators of One Piece, Naruto and Bleach Announce Plans at",
+        "text": "The creators of One Piece, Naruto and Bleach reveal their plans for the next year at the Jump Festa 2027 convention.",
         "image_search_query": "One Piece, Naruto and Bleach creators"
-    },
-    "classification": {
-        "country": "JAPAN",
-        "category": "technology",
-        "subcategory": "comics and animation",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Japan",
-        "tags": [
-            "comics",
-            "animation",
-            "manga"
-        ],
-        "classification_reason": "The article is about the creators of popular Japanese manga and anime series.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Creators of One Piece, Naruto and Bleach Announce Plans at Jump Festa",
-        "caption": "The creators of One Piece, Naruto and Bleach reveal their plans for the next year at the Jump Festa 2027 convention.",
-        "hashtags": [
-            "#OnePiece",
-            "#Naruto",
-            "#Bleach",
-            "#JumpFesta"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Creators of One Piece, Naruto and Bleach Announce Plans at",
-                "text": "The creators of One Piece, Naruto and Bleach reveal their plans for the next year at the Jump Festa 2027 convention.",
-                "image_search_query": "One Piece, Naruto and Bleach creators"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Jump Festa 2027",
-                "text": "The Jump Festa 2027 convention is a fan event dedicated to animation and comics.",
-                "image_search_query": "Jump Festa 2027 Japan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "One Piece",
-                "text": "One Piece is set to release a Netflix reboot in February, and a new feature-length animation God Valley is due to be released on August 6, 2027.",
-                "image_search_query": "One Piece God Valley Japan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T12:15:31+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Jump Festa 2027",
+        "text": "The Jump Festa 2027 convention is a fan event dedicated to animation and comics.",
+        "image_search_query": "Jump Festa 2027 Japan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "One Piece",
+        "text": "One Piece is set to release a Netflix reboot in February, and a new feature-length animation God Valley is due to be released on August 6, 2027.",
+        "image_search_query": "One Piece God Valley Japan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T12:15:31+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-21/d619b2ce32909553/video.mp4"
 }

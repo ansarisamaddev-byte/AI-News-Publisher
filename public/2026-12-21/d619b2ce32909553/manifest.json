@@ -1,0 +1,74 @@
+{
+  "news_id": "d619b2ce32909553",
+  "title": "Creators of One Piece, Naruto and Bleach Announce Plans at Jump Festa",
+  "main_subject": {
+    "name": "One Piece, Naruto and Bleach creators",
+    "type": "person",
+    "image_search_query": "One Piece, Naruto and Bleach creators"
+  },
+  "category": "technology",
+  "tags": [
+    "comics",
+    "animation",
+    "manga"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T12:15:31+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Creators of One Piece, Naruto and Bleach Announce Plans at",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "One Piece, Naruto and Bleach creators"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Jump Festa 2027",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jump Festa 2027 Japan"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "One Piece",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "One Piece God Valley Japan"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2462/live/36c9ec60-fd2b-11f1-92be-130b135e015a.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}
