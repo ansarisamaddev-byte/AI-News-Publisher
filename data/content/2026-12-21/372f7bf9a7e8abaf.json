@@ -1,0 +1,65 @@
+{
+    "news_id": "372f7bf9a7e8abaf",
+    "country": "GREECE",
+    "main_subject": {
+        "name": "Aristotle",
+        "type": "person",
+        "image_search_query": "Aristotle"
+    },
+    "classification": {
+        "country": "GREECE",
+        "category": "education",
+        "subcategory": "educational function",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Greece",
+        "tags": [
+            "ancient Greece",
+            "Aristotle",
+            "Alexander the Great",
+            "education"
+        ],
+        "classification_reason": "The discovery of a large mosaic at an ancient school where Aristotle is believed to have taught Alexander the Great is significant as it highlights the educational function of the site.",
+        "selected_channels": [
+            "education-news"
+        ]
+    },
+    "content": {
+        "title": "Ancient School Unearthed with Mosaic Featuring Aristotle",
+        "caption": "A large mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece, where Aristotle is widely believed to have taught Alexander the Great.",
+        "hashtags": [
+            "#AncientSchool",
+            "#Macedonia",
+            "#Aristotle",
+            "#AlexanderTheGreat"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ancient School Unearthed with Mosaic Featuring Aristotle",
+                "text": "A large mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece, where Aristotle is widely believed to have taught Alexander the Great.",
+                "image_search_query": "Aristotle"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Discovery of the Mosaic",
+                "text": "The mosaic, measuring approximately 150 square meters, was unearthed during an excavation at the Royal Gymnasium of Mieza, near the village of Naousa, in northern Greece.",
+                "image_search_query": "Mieza Royal Gymnasium Naousa Greece"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Significance of the Discovery",
+                "text": "The discovery is significant as it highlights the educational function of the site, which is believed to have been used by Aristotle to teach Alexander the Great.",
+                "image_search_query": "Ancient School Education Function Greece"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T17:59:27+00:00"
+}

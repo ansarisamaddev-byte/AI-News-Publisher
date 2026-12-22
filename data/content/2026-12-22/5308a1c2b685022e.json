@@ -1,0 +1,61 @@
+{
+    "news_id": "5308a1c2b685022e",
+    "country": "ICELAND",
+    "main_subject": {
+        "name": "Iceland",
+        "type": "place",
+        "image_search_query": "Iceland"
+    },
+    "classification": {
+        "country": "ICELAND",
+        "category": "science",
+        "subcategory": "polar bears",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "",
+        "tags": [
+            "polar bears",
+            "Iceland"
+        ],
+        "classification_reason": "The article is about polar bears in Iceland, which is a specific place.",
+        "selected_channels": [
+            "science-news"
+        ]
+    },
+    "content": {
+        "title": "Iceland Shoots Dead Polar Bears After Rare Sightings",
+        "caption": "Two polar bears, thought to be a mother and her cub, were shot dead after being spotted on an ice floe in Iceland.",
+        "hashtags": [
+            "polar bears",
+            "Iceland"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Iceland Shoots Dead Polar Bears After Rare Sightings",
+                "text": "Two polar bears, thought to be a mother and her cub, were shot dead after being spotted on an ice floe in Iceland.",
+                "image_search_query": "Iceland"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Rare Sightings",
+                "text": "The polar bears, thought to be a mother and her cub, were spotted on an ice floe in Iceland.",
+                "image_search_query": "Iceland polar bears ice floe"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Reason for Killing",
+                "text": "The bears were shot dead as they were considered a danger to humans in Iceland, where there is no native polar bear population.",
+                "image_search_query": "Iceland polar bears danger humans"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T18:58:37+00:00"
+}
