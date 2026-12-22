@@ -1,0 +1,64 @@
+{
+    "news_id": "9b69f4a36feeff0e",
+    "country": "IRAN",
+    "main_subject": {
+        "name": "Iran",
+        "type": "other",
+        "image_search_query": "Iran"
+    },
+    "classification": {
+        "country": "IRAN",
+        "category": "technology",
+        "subcategory": "terrorism",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Middle East",
+        "tags": [
+            "terrorism",
+            "Iran",
+            "US",
+            "Iraq"
+        ],
+        "classification_reason": "Iran accuses US of drone strike in Iraq, leading to war escalation",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Iran Accuses US of Drone Strike in Iraq",
+        "caption": "Iran blames the US for a deadly drone strike in Iraq that killed three Iranians and an Iraqi.",
+        "hashtags": [
+            "#Iran",
+            "#US",
+            "#Iraq"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Iran Accuses US of Drone Strike in Iraq",
+                "text": "Iran blames the US for a deadly drone strike in Iraq that killed three Iranians and an Iraqi.",
+                "image_search_query": "Iran"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Iran accuses the US of a drone strike in Iraq that killed three Iranians and an Iraqi.",
+                "image_search_query": "Iran drone strike in Iraq"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "The strike is seen as a retaliation for Iran's war with the US and Israel since February.",
+                "image_search_query": "Iran war with US and Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T12:47:13+00:00"
+}
