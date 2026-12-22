@@ -1,0 +1,65 @@
+{
+    "news_id": "51bbf9b791202b94",
+    "country": "US",
+    "main_subject": {
+        "name": "SpaceX",
+        "type": "company",
+        "image_search_query": "SpaceX"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "space exploration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "SpaceX",
+            "Space Exploration",
+            "Spaceflight",
+            "Orbital Rocket"
+        ],
+        "classification_reason": "SpaceX is the primary subject of the article focusing on its historic double catch of Starship rocket stages.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "SpaceX Completes Historic Double Catch of Starship Rocket Stages",
+        "caption": "SpaceX successfully recovered both stages of an orbital rocket, marking the first time both stages of an orbital rocket have been recovered.",
+        "hashtags": [
+            "#SpaceX",
+            "#Spaceflight",
+            "#OrbitalRocket",
+            "#SpaceExploration"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "SpaceX Completes Historic Double Catch of Starship Rocket Stages",
+                "text": "SpaceX successfully recovered both stages of an orbital rocket, marking the first time both stages of an orbital rocket have been recovered.",
+                "image_search_query": "SpaceX"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "SpaceX completed its first-ever double catch after successfully catching Starship Flight 16's upper stage on Tuesday afternoon.",
+                "image_search_query": "SpaceX Starship rocket recovery United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "This historic achievement marks the first time both stages of an orbital rocket have been recovered.",
+                "image_search_query": "SpaceX Starship rocket stages United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T20:13:34+00:00"
+}

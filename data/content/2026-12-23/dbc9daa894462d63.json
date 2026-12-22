@@ -1,0 +1,63 @@
+{
+    "news_id": "dbc9daa894462d63",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Zelensky",
+        "type": "person",
+        "image_search_query": "Zelensky"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "politics",
+        "subcategory": "war",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Ukraine",
+        "tags": [
+            "Ukraine",
+            "Zelensky",
+            "ballistic missile"
+        ],
+        "classification_reason": "Zelensky is the central figure in the article about Ukraine's new ballistic missile.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Ukraine's President Claims First Successful Hit by Domestic Ballistic Missile",
+        "caption": "Ukraine's President Zelensky claims a domestically-produced ballistic missile successfully hit a Russian target for the first time.",
+        "hashtags": [
+            "#Ukraine",
+            "#Zelensky",
+            "#ballisticmissile"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukraine's President Claims First Successful Hit by Domestic Ballistic Missile",
+                "text": "Ukraine's President Zelensky claims a domestically-produced ballistic missile successfully hit a Russian target for the first time.",
+                "image_search_query": "Zelensky"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Context",
+                "text": "Russia and Ukraine intensify their attacks on bridges ahead of the first of three 48-hour ceasefires, and Ukraine's President Zelensky claims a domestically-produced ballistic missile was used against a Russian military target today.",
+                "image_search_query": "Russia and Ukraine attacks on bridges"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Details",
+                "text": "Zelensky claimed the FP-7, a domestically-produced ballistic missile, was used against a Russian military target today.",
+                "image_search_query": "Zelensky FP-7 ballistic missile Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T20:04:03+00:00"
+}

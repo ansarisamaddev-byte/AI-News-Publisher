@@ -1,0 +1,63 @@
+{
+    "news_id": "b92e44493f5db599",
+    "country": "SOUTH AFRICA",
+    "main_subject": {
+        "name": "Herman Mashaba",
+        "type": "person",
+        "image_search_query": "Herman Mashaba"
+    },
+    "classification": {
+        "country": "SOUTH AFRICA",
+        "category": "business",
+        "subcategory": "government",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "South Africa",
+        "tags": [
+            "South African mayor",
+            "city services",
+            "debt collection"
+        ],
+        "classification_reason": "The article is primarily about the actions of a South African mayor in managing the city's finances and resolving unpaid debts.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "South African Mayor Herman Mashaba Disconnects Services to Nigerian Diplomatic Mission",
+        "caption": "Herman Mashaba, the mayor of Johannesburg, South Africa, cuts electricity and water services to Nigeria's diplomatic mission over unpaid bills.",
+        "hashtags": [
+            "#SouthAfricanMayor",
+            "#JohannesburgMayor",
+            "#NigerianDiplomaticMission"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "South African Mayor Herman Mashaba Disconnects Services to Nigerian Diplomatic",
+                "text": "Herman Mashaba, the mayor of Johannesburg, South Africa, cuts electricity and water services to Nigeria's diplomatic mission over unpaid bills.",
+                "image_search_query": "Herman Mashaba"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Debt Collection Drive",
+                "text": "Mashaba has been on a debt-collection drive since returning as mayor, targeting businesses, homes, government entities, and religious sites.",
+                "image_search_query": "South African mayor, Johannesburg, debt collection South Africa"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Nigerian Consulate's Debt",
+                "text": "The Nigerian consulate owes 8.1 million rand ($450,000; £350,000) to the city, most of it accumulated in the last three months.",
+                "image_search_query": "Nigerian Consulate, Johannesburg, debt South Africa"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T18:05:19+00:00"
+}

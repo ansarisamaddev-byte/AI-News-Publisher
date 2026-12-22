@@ -1,0 +1,63 @@
+{
+    "news_id": "18b09a03e6209909",
+    "country": "US",
+    "main_subject": {
+        "name": "Trump",
+        "type": "person",
+        "image_search_query": "Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "corruption",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "corruption",
+            "Donald Trump",
+            "Red Cross headquarters"
+        ],
+        "classification_reason": "The article focuses on the sale of a historic building near the White House to Trump's library foundation, which is seen as a conflict of interest and corruption.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump Confirms Deal to Sell Historic Building Near White House to His Library Foundation",
+        "caption": "President Donald Trump confirms the sale of the historic American Red Cross headquarters in Washington DC to his presidential library foundation.",
+        "hashtags": [
+            "#Trump",
+            "#RedCrossHeadquarters",
+            "#WhiteHouse"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump Confirms Deal to Sell Historic Building Near White House",
+                "text": "President Donald Trump confirms the sale of the historic American Red Cross headquarters in Washington DC to his presidential library foundation.",
+                "image_search_query": "Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+                "image_search_query": "Red Cross headquarters United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "The GSA plans to sell the property to Trump's foundation for $25m (Â£20m), less than a quarter of its assessed value.",
+                "image_search_query": "GSA, Trump foundation United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T21:08:21+00:00"
+}
