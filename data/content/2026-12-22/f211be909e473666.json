@@ -1,64 +1,67 @@
 {
-    "news_id": "f211be909e473666",
+  "news_id": "f211be909e473666",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Torrent Power",
+    "type": "company",
+    "image_search_query": "Torrent Power"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Torrent Power",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "clean energy",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Western Ghats",
+    "tags": [
+      "clean energy",
+      "pumped storage",
+      "bio-diversity",
+      "forest conservation"
+    ],
+    "classification_reason": "The article is primarily about the environmental impact of a clean energy project in the Western Ghats, focusing on the company Torrent Power and its project.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Torrent Power Faces Opposition Over Western Ghats Biodiversity Hotspot",
+    "caption": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+    "hashtags": [
+      "#cleanenergy",
+      "#bio-diversity",
+      "#forestconservation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Torrent Power Faces Opposition Over Western Ghats Biodiversity Hotspot",
+        "text": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
         "image_search_query": "Torrent Power"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "clean energy",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Western Ghats",
-        "tags": [
-            "clean energy",
-            "pumped storage",
-            "bio-diversity",
-            "forest conservation"
-        ],
-        "classification_reason": "The article is primarily about the environmental impact of a clean energy project in the Western Ghats, focusing on the company Torrent Power and its project.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Torrent Power Faces Opposition Over Western Ghats Biodiversity Hotspot",
-        "caption": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-        "hashtags": [
-            "#cleanenergy",
-            "#bio-diversity",
-            "#forestconservation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Torrent Power Faces Opposition Over Western Ghats Biodiversity Hotspot",
-                "text": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-                "image_search_query": "Torrent Power"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Opposition to the Saidongar-1 Project",
-                "text": "Opposition to the Saidongar-1 project intensified in October when videos of tree-felling went viral.",
-                "image_search_query": "Opposition to Saidongar-1 project India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Forests and Communities",
-                "text": "Torrent Power is clearing part of the forest to build a pumped-storage hydropower facility, affecting 1,500 residents and 48,000 trees.",
-                "image_search_query": "Impact on forests and communities India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T23:06:49+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Opposition to the Saidongar-1 Project",
+        "text": "Opposition to the Saidongar-1 project intensified in October when videos of tree-felling went viral.",
+        "image_search_query": "Opposition to Saidongar-1 project India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Forests and Communities",
+        "text": "Torrent Power is clearing part of the forest to build a pumped-storage hydropower facility, affecting 1,500 residents and 48,000 trees.",
+        "image_search_query": "Impact on forests and communities India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T23:06:49+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/f211be909e473666/video.mp4"
 }

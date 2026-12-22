@@ -1,67 +1,70 @@
 {
-    "news_id": "1ee7a3ad851236fb",
+  "news_id": "1ee7a3ad851236fb",
+  "country": "DENMARK",
+  "main_subject": {
+    "name": "Jens-Frederik Nielsen",
+    "type": "person",
+    "image_search_query": "Jens-Frederik Nielsen"
+  },
+  "classification": {
     "country": "DENMARK",
-    "main_subject": {
-        "name": "Jens-Frederik Nielsen",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Greenland",
+    "tags": [
+      "Greenland",
+      "US",
+      "Venezuela",
+      "Denmark",
+      "Prime Minister"
+    ],
+    "classification_reason": "The article is centered around Jens-Frederik Nielsen, the Prime Minister of Greenland, and his concerns about potential US military actions.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Greenland's Prime Minister Warns of US Military Threat",
+    "caption": "Jens-Frederik Nielsen, Greenland's Prime Minister, expresses fears of a similar operation to the US seizure of Venezuela's President Nicolas Maduro.",
+    "hashtags": [
+      "#Greenland",
+      "#US",
+      "#Venezuela",
+      "#Denmark",
+      "#PrimeMinister"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Greenland's Prime Minister Warns of US Military Threat",
+        "text": "Jens-Frederik Nielsen, Greenland's Prime Minister, expresses fears of a similar operation to the US seizure of Venezuela's President Nicolas Maduro.",
         "image_search_query": "Jens-Frederik Nielsen"
-    },
-    "classification": {
-        "country": "DENMARK",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Greenland",
-        "tags": [
-            "Greenland",
-            "US",
-            "Venezuela",
-            "Denmark",
-            "Prime Minister"
-        ],
-        "classification_reason": "The article is centered around Jens-Frederik Nielsen, the Prime Minister of Greenland, and his concerns about potential US military actions.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Greenland's Prime Minister Warns of US Military Threat",
-        "caption": "Jens-Frederik Nielsen, Greenland's Prime Minister, expresses fears of a similar operation to the US seizure of Venezuela's President Nicolas Maduro.",
-        "hashtags": [
-            "#Greenland",
-            "#US",
-            "#Venezuela",
-            "#Denmark",
-            "#PrimeMinister"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Greenland's Prime Minister Warns of US Military Threat",
-                "text": "Jens-Frederik Nielsen, Greenland's Prime Minister, expresses fears of a similar operation to the US seizure of Venezuela's President Nicolas Maduro.",
-                "image_search_query": "Jens-Frederik Nielsen"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Preparations Made in Case of US Military Action",
-                "text": "Greenland's Prime Minister Jens-Frederik Nielsen revealed that preparations were made in case he was seized by US military forces during a dispute over the island.",
-                "image_search_query": "Greenland, US, Venezuela, Prime Minister Denmark"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Preparations and Contingency Plans",
-                "text": "Greenland's Prime Minister Jens-Frederik Nielsen and Foreign Minister MÃºte Egede discussed precautions and contingency plans to ensure the Greenlandic government would still function.",
-                "image_search_query": "Jens-Frederik Nielsen, MÃºte Egede, Greenland, contingency plans Denmark"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T16:47:35+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Preparations Made in Case of US Military Action",
+        "text": "Greenland's Prime Minister Jens-Frederik Nielsen revealed that preparations were made in case he was seized by US military forces during a dispute over the island.",
+        "image_search_query": "Greenland, US, Venezuela, Prime Minister Denmark"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Preparations and Contingency Plans",
+        "text": "Greenland's Prime Minister Jens-Frederik Nielsen and Foreign Minister MÃºte Egede discussed precautions and contingency plans to ensure the Greenlandic government would still function.",
+        "image_search_query": "Jens-Frederik Nielsen, MÃºte Egede, Greenland, contingency plans Denmark"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T16:47:35+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-21/1ee7a3ad851236fb/video.mp4"
 }

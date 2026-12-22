@@ -1,62 +1,65 @@
 {
-    "news_id": "431c96b37230d485",
+  "news_id": "431c96b37230d485",
+  "country": "US",
+  "main_subject": {
+    "name": "Trump",
+    "type": "person",
+    "image_search_query": "Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Trump",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "legal",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "legal",
+      "politics",
+      "president"
+    ],
+    "classification_reason": "The article is about legal challenges to President Trump's attempt to rename Lake Ontario to Lake America.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Trump Faces Legal Challenge Over Lake Ontario Name Change",
+    "caption": "President Donald Trump attempts to rename Lake Ontario to Lake America, but legal challenges have been filed.",
+    "hashtags": [
+      "#TrumpLegal",
+      "#LakeOntarioName"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump Faces Legal Challenge Over Lake Ontario Name Change",
+        "text": "President Donald Trump attempts to rename Lake Ontario to Lake America, but legal challenges have been filed.",
         "image_search_query": "Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "legal",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "legal",
-            "politics",
-            "president"
-        ],
-        "classification_reason": "The article is about legal challenges to President Trump's attempt to rename Lake Ontario to Lake America.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Trump Faces Legal Challenge Over Lake Ontario Name Change",
-        "caption": "President Donald Trump attempts to rename Lake Ontario to Lake America, but legal challenges have been filed.",
-        "hashtags": [
-            "#TrumpLegal",
-            "#LakeOntarioName"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump Faces Legal Challenge Over Lake Ontario Name Change",
-                "text": "President Donald Trump attempts to rename Lake Ontario to Lake America, but legal challenges have been filed.",
-                "image_search_query": "Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Legal Challenges",
-                "text": "Legal challenges have been filed against President Trump's attempt to rename Lake Ontario to Lake America.",
-                "image_search_query": "Lake Ontario name change United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The legal challenges have caused economic, administrative, and tourism harms to the city of Rochester and Monroe County.",
-                "image_search_query": "legal challenges impact United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T15:23:05+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Legal Challenges",
+        "text": "Legal challenges have been filed against President Trump's attempt to rename Lake Ontario to Lake America.",
+        "image_search_query": "Lake Ontario name change United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The legal challenges have caused economic, administrative, and tourism harms to the city of Rochester and Monroe County.",
+        "image_search_query": "legal challenges impact United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T15:23:05+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-21/431c96b37230d485/video.mp4"
 }
