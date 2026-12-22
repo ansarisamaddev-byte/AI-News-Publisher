@@ -1,66 +1,69 @@
 {
-    "news_id": "9c4ed2d272b24054",
+  "news_id": "9c4ed2d272b24054",
+  "country": "SERBIA",
+  "main_subject": {
+    "name": "Serbia",
+    "type": "other",
+    "image_search_query": "Serbia"
+  },
+  "classification": {
     "country": "SERBIA",
-    "main_subject": {
-        "name": "Serbia",
-        "type": "other",
+    "category": "business",
+    "subcategory": "accident",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Serbia",
+    "tags": [
+      "accident",
+      "blaze",
+      "BariÄ",
+      "Belgrade",
+      "Serbia"
+    ],
+    "classification_reason": "Serbia is the central subject of the article, focusing on a devastating blast at a munitions factory and its aftermath.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Serbia Blast Death Toll Rises to 20",
+    "caption": "Serbian authorities have confirmed 22 deaths and 16 injuries in the devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia.",
+    "hashtags": [
+      "#SerbiaBlaze",
+      "#BariÄ",
+      "#Belgrade",
+      "#SerbiaAccident"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Serbia Blast Death Toll Rises to 20",
+        "text": "Serbian authorities have confirmed 22 deaths and 16 injuries in the devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia.",
         "image_search_query": "Serbia"
-    },
-    "classification": {
-        "country": "SERBIA",
-        "category": "business",
-        "subcategory": "accident",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Serbia",
-        "tags": [
-            "accident",
-            "blaze",
-            "BariÄ",
-            "Belgrade",
-            "Serbia"
-        ],
-        "classification_reason": "Serbia is the central subject of the article, focusing on a devastating blast at a munitions factory and its aftermath.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Serbia Blast Death Toll Rises to 20",
-        "caption": "Serbian authorities have confirmed 22 deaths and 16 injuries in the devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia.",
-        "hashtags": [
-            "#SerbiaBlaze",
-            "#BariÄ",
-            "#Belgrade",
-            "#SerbiaAccident"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Serbia Blast Death Toll Rises to 20",
-                "text": "Serbian authorities have confirmed 22 deaths and 16 injuries in the devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia.",
-                "image_search_query": "Serbia"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "A devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia, has killed 22 people and injured 16 others.",
-                "image_search_query": "Serbia blast aftermath"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The blast has caused further explosions and fires around BariÄ, and has led to the displacement of thousands of people.",
-                "image_search_query": "Serbia blast impact"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:57:35+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "A devastating blast at the Prva Iskra munitions factory in BariÄ, Serbia, has killed 22 people and injured 16 others.",
+        "image_search_query": "Serbia blast aftermath"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The blast has caused further explosions and fires around BariÄ, and has led to the displacement of thousands of people.",
+        "image_search_query": "Serbia blast impact"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T12:57:35+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/9c4ed2d272b24054/video.mp4"
 }
