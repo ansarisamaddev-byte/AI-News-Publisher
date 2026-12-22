@@ -1,61 +1,64 @@
 {
-    "news_id": "673edea9ba5f3ab7",
+  "news_id": "673edea9ba5f3ab7",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Gadi Eisenkot",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "Israeli politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "Israeli politics",
+      "prime minister"
+    ],
+    "classification_reason": "The article is primarily about Gadi Eisenkot, Israel's new prime minister, and his interactions with US President Donald Trump.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Israel's New Prime Minister Gadi Eisenkot to Meet Trump for First Time",
+    "caption": "Gadi Eisenkot, Israel's new prime minister, is in Florida to meet US President Donald Trump for the first time since taking office.",
+    "hashtags": [
+      "#IsraeliPolitics",
+      "#GadiEisenkot"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Israel's New Prime Minister Gadi Eisenkot to Meet Trump for",
+        "text": "Gadi Eisenkot, Israel's new prime minister, is in Florida to meet US President Donald Trump for the first time since taking office.",
         "image_search_query": "Gadi Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "Israeli politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "Israeli politics",
-            "prime minister"
-        ],
-        "classification_reason": "The article is primarily about Gadi Eisenkot, Israel's new prime minister, and his interactions with US President Donald Trump.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Israel's New Prime Minister Gadi Eisenkot to Meet Trump for First Time",
-        "caption": "Gadi Eisenkot, Israel's new prime minister, is in Florida to meet US President Donald Trump for the first time since taking office.",
-        "hashtags": [
-            "#IsraeliPolitics",
-            "#GadiEisenkot"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Israel's New Prime Minister Gadi Eisenkot to Meet Trump for",
-                "text": "Gadi Eisenkot, Israel's new prime minister, is in Florida to meet US President Donald Trump for the first time since taking office.",
-                "image_search_query": "Gadi Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Meeting with Trump",
-                "text": "Eisenkot is in Florida to meet US President Donald Trump for the first time since taking office.",
-                "image_search_query": "Florida, Trump, meeting Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Iran Agenda",
-                "text": "The meeting is expected to discuss Iran's nuclear threat and possible further strikes against Iran.",
-                "image_search_query": "Iran, nuclear threat, strikes Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:11:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Meeting with Trump",
+        "text": "Eisenkot is in Florida to meet US President Donald Trump for the first time since taking office.",
+        "image_search_query": "Florida, Trump, meeting Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Iran Agenda",
+        "text": "The meeting is expected to discuss Iran's nuclear threat and possible further strikes against Iran.",
+        "image_search_query": "Iran, nuclear threat, strikes Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T12:11:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/673edea9ba5f3ab7/video.mp4"
 }

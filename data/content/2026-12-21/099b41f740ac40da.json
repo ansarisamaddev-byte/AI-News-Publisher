@@ -1,61 +1,64 @@
 {
-    "news_id": "099b41f740ac40da",
+  "news_id": "099b41f740ac40da",
+  "country": "LEBANON",
+  "main_subject": {
+    "name": "Tarek Bitar",
+    "type": "person",
+    "image_search_query": "Tarek Bitar"
+  },
+  "classification": {
     "country": "LEBANON",
-    "main_subject": {
-        "name": "Tarek Bitar",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "investigation",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Lebanon",
+    "tags": [
+      "Lebanese politics",
+      "investigation"
+    ],
+    "classification_reason": "The article is primarily about Tarek Bitar's role in the investigation into the Beirut port explosion, which is a significant political event in Lebanon.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Lebanese Judge Issues New Arrest Warrants for Port Explosion Investigation",
+    "caption": "A Lebanese judge has issued new arrest warrants for several former senior officials in the investigation of the 2020 Beirut port explosion.",
+    "hashtags": [
+      "#LebanesePolitics",
+      "#Investigation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Lebanese Judge Issues New Arrest Warrants for Port Explosion Investigation",
+        "text": "A Lebanese judge has issued new arrest warrants for several former senior officials in the investigation of the 2020 Beirut port explosion.",
         "image_search_query": "Tarek Bitar"
-    },
-    "classification": {
-        "country": "LEBANON",
-        "category": "politics",
-        "subcategory": "investigation",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Lebanon",
-        "tags": [
-            "Lebanese politics",
-            "investigation"
-        ],
-        "classification_reason": "The article is primarily about Tarek Bitar's role in the investigation into the Beirut port explosion, which is a significant political event in Lebanon.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Lebanese Judge Issues New Arrest Warrants for Port Explosion Investigation",
-        "caption": "A Lebanese judge has issued new arrest warrants for several former senior officials in the investigation of the 2020 Beirut port explosion.",
-        "hashtags": [
-            "#LebanesePolitics",
-            "#Investigation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Lebanese Judge Issues New Arrest Warrants for Port Explosion Investigation",
-                "text": "A Lebanese judge has issued new arrest warrants for several former senior officials in the investigation of the 2020 Beirut port explosion.",
-                "image_search_query": "Tarek Bitar"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Port Explosion and Investigation",
-                "text": "The 2020 Beirut port explosion devastated the city and killed 220 people, prompting a thorough investigation into the cause and responsibility.",
-                "image_search_query": "Lebanese port explosion Lebanon"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "New Arrest Warrants",
-                "text": "Tarek Bitar, the judge investigating the explosion, has issued new arrest warrants for several former senior officials.",
-                "image_search_query": "Tarek Bitar arrest warrants Lebanon"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T17:38:19+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Port Explosion and Investigation",
+        "text": "The 2020 Beirut port explosion devastated the city and killed 220 people, prompting a thorough investigation into the cause and responsibility.",
+        "image_search_query": "Lebanese port explosion Lebanon"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "New Arrest Warrants",
+        "text": "Tarek Bitar, the judge investigating the explosion, has issued new arrest warrants for several former senior officials.",
+        "image_search_query": "Tarek Bitar arrest warrants Lebanon"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-21T17:38:19+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-21/099b41f740ac40da/video.mp4"
 }

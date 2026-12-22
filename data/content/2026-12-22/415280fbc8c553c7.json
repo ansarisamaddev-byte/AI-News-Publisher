@@ -1,65 +1,68 @@
 {
-    "news_id": "415280fbc8c553c7",
+  "news_id": "415280fbc8c553c7",
+  "country": "US",
+  "main_subject": {
+    "name": "Roblox",
+    "type": "company",
+    "image_search_query": "Roblox"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Roblox",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "gaming",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "gaming",
+      "child safety",
+      "FTC",
+      "Roblox"
+    ],
+    "classification_reason": "The article is primarily about Roblox, a gaming platform, and its legal actions against the FTC.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "FTC Sues Roblox and CEO for 'Empty Promises' on Child Safety",
+    "caption": "The US Federal Trade Commission (FTC) is accusing Roblox of prioritizing revenue over child safety, leading to allegations of exposing children to harmful content.",
+    "hashtags": [
+      "#FTC",
+      "#Roblox",
+      "#ChildSafety",
+      "#FTCComplaint"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "FTC Sues Roblox and CEO for 'Empty Promises' on Child",
+        "text": "The US Federal Trade Commission (FTC) is accusing Roblox of prioritizing revenue over child safety, leading to allegations of exposing children to harmful content.",
         "image_search_query": "Roblox"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "gaming",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "gaming",
-            "child safety",
-            "FTC",
-            "Roblox"
-        ],
-        "classification_reason": "The article is primarily about Roblox, a gaming platform, and its legal actions against the FTC.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "FTC Sues Roblox and CEO for 'Empty Promises' on Child Safety",
-        "caption": "The US Federal Trade Commission (FTC) is accusing Roblox of prioritizing revenue over child safety, leading to allegations of exposing children to harmful content.",
-        "hashtags": [
-            "#FTC",
-            "#Roblox",
-            "#ChildSafety",
-            "#FTCComplaint"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "FTC Sues Roblox and CEO for 'Empty Promises' on Child",
-                "text": "The US Federal Trade Commission (FTC) is accusing Roblox of prioritizing revenue over child safety, leading to allegations of exposing children to harmful content.",
-                "image_search_query": "Roblox"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "FTC Complaint",
-                "text": "The FTC filed a complaint against Roblox, alleging the company made 'empty promises' about child protection with 'devastating' consequences.",
-                "image_search_query": "FTC Roblox complaint United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "FTC Allegations",
-                "text": "The FTC claims Roblox violated the Children's Online Privacy Protection Act (COPPA) by allowing children under 13 to 'publicly share their personal information' in chat, including voice chat, without first getting parental consent.",
-                "image_search_query": "FTC Roblox COPPA United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T11:56:42+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "FTC Complaint",
+        "text": "The FTC filed a complaint against Roblox, alleging the company made 'empty promises' about child protection with 'devastating' consequences.",
+        "image_search_query": "FTC Roblox complaint United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "FTC Allegations",
+        "text": "The FTC claims Roblox violated the Children's Online Privacy Protection Act (COPPA) by allowing children under 13 to 'publicly share their personal information' in chat, including voice chat, without first getting parental consent.",
+        "image_search_query": "FTC Roblox COPPA United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T11:56:42+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/415280fbc8c553c7/video.mp4"
 }

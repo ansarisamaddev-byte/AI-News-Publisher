@@ -1,63 +1,66 @@
 {
-    "news_id": "584ed3669dfae413",
+  "news_id": "584ed3669dfae413",
+  "country": "IRAN",
+  "main_subject": {
+    "name": "Azar",
+    "type": "person",
+    "image_search_query": "Azar"
+  },
+  "classification": {
     "country": "IRAN",
-    "main_subject": {
-        "name": "Azar",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "human rights",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Iran",
+    "tags": [
+      "Iranian rights",
+      "torture",
+      "executions"
+    ],
+    "classification_reason": "The article focuses on human rights abuses in Iran, targeting a specific individual who is a victim of these abuses.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Iranian Rights Activist Azar Speaks Out",
+    "caption": "Azar, a rights activist, shares her story of torture and executions in Iran.",
+    "hashtags": [
+      "#IranianRights",
+      "#Torture",
+      "#Executions"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Iranian Rights Activist Azar Speaks Out",
+        "text": "Azar, a rights activist, shares her story of torture and executions in Iran.",
         "image_search_query": "Azar"
-    },
-    "classification": {
-        "country": "IRAN",
-        "category": "politics",
-        "subcategory": "human rights",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Iran",
-        "tags": [
-            "Iranian rights",
-            "torture",
-            "executions"
-        ],
-        "classification_reason": "The article focuses on human rights abuses in Iran, targeting a specific individual who is a victim of these abuses.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Iranian Rights Activist Azar Speaks Out",
-        "caption": "Azar, a rights activist, shares her story of torture and executions in Iran.",
-        "hashtags": [
-            "#IranianRights",
-            "#Torture",
-            "#Executions"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Iranian Rights Activist Azar Speaks Out",
-                "text": "Azar, a rights activist, shares her story of torture and executions in Iran.",
-                "image_search_query": "Azar"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened?",
-                "text": "Azar, a rights activist, was arrested and tortured in Iran. She was beaten and interrogated at a police station.",
-                "image_search_query": "Iranian rights activist Iran"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter?",
-                "text": "Azar's story highlights the systematic use of torture and abuse in Iran, including threats to kill, rape, and abuse of relatives.",
-                "image_search_query": "Iranian rights abuses Iran"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T06:00:17+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened?",
+        "text": "Azar, a rights activist, was arrested and tortured in Iran. She was beaten and interrogated at a police station.",
+        "image_search_query": "Iranian rights activist Iran"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter?",
+        "text": "Azar's story highlights the systematic use of torture and abuse in Iran, including threats to kill, rape, and abuse of relatives.",
+        "image_search_query": "Iranian rights abuses Iran"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T06:00:17+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/584ed3669dfae413/video.mp4"
 }
