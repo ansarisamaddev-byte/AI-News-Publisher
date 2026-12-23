@@ -1,0 +1,64 @@
+{
+    "news_id": "9498ada475d6057c",
+    "country": "FINLAND",
+    "main_subject": {
+        "name": "Finland",
+        "type": "other",
+        "image_search_query": "Finland"
+    },
+    "classification": {
+        "country": "FINLAND",
+        "category": "technology",
+        "subcategory": "defense",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Finland",
+        "tags": [
+            "Finland",
+            "air force",
+            "unidentified object",
+            "Russia"
+        ],
+        "classification_reason": "The article primarily discusses Finland's response to an unidentified object crossing its border with Russia, focusing on the country's defense measures.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Finland Shoots Down Unidentified Object Over Eastern Border",
+        "caption": "Finland's Air Force shot down an unidentified aerial object that crossed its eastern border with Russia.",
+        "hashtags": [
+            "#Finland",
+            "#AirForce",
+            "#UnidentifiedObject"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Finland Shoots Down Unidentified Object Over Eastern Border",
+                "text": "Finland's Air Force shot down an unidentified aerial object that crossed its eastern border with Russia.",
+                "image_search_query": "Finland"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Event Overview",
+                "text": "The object was likely an unmanned aircraft or missile, and was destroyed in a sparsely populated area in central Finland.",
+                "image_search_query": "Finland unidentified object destroyed"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details",
+                "text": "The object was tracked by fighter jets and destroyed at 11:55 (09:55 GMT) in an area where the risk to the public was minimal.",
+                "image_search_query": "Finland unidentified object destroyed details"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:54:36+00:00"
+}

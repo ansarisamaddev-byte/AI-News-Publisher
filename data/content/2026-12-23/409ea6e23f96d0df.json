@@ -1,0 +1,63 @@
+{
+    "news_id": "409ea6e23f96d0df",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Kyiv",
+        "type": "place",
+        "image_search_query": "Kyiv"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "technology",
+        "subcategory": "war",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Kyiv",
+        "tags": [
+            "Ukraine",
+            "war",
+            "Ukraine war"
+        ],
+        "classification_reason": "The article is about a specific city in Ukraine that was the target of a series of attacks.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Deadly Russian Missile Strikes Damage Homes and School Ahead of Ceasefire",
+        "caption": "Ukrainian President Volodymyr Zelensky calls for international attention to Russian war crimes.",
+        "hashtags": [
+            "#Ukraine",
+            "#warcrimes",
+            "#RussianWar"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Deadly Russian Missile Strikes Damage Homes and School Ahead of",
+                "text": "Ukrainian President Volodymyr Zelensky calls for international attention to Russian war crimes.",
+                "image_search_query": "Kyiv"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Deadly Strike",
+                "text": "At least 14 people killed, 22 injured in Russian air attacks in Kyiv ahead of ceasefire.",
+                "image_search_query": "Russian air attacks in Kyiv Ukraine"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Ceasefire",
+                "text": "First of three 48-hour ceasefires set to begin on Wednesday night.",
+                "image_search_query": "Ceasefires in Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T14:08:12+00:00"
+}
