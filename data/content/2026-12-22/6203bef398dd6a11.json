@@ -1,63 +1,66 @@
 {
-    "news_id": "6203bef398dd6a11",
+  "news_id": "6203bef398dd6a11",
+  "country": "DR CONGO",
+  "main_subject": {
+    "name": "Dr Geraldine O'Hara",
+    "type": "person",
+    "image_search_query": "Dr Geraldine O'Hara"
+  },
+  "classification": {
     "country": "DR CONGO",
-    "main_subject": {
-        "name": "Dr Geraldine O'Hara",
-        "type": "person",
+    "category": "health",
+    "subcategory": "Ebola virus disease",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Democratic Republic of Congo",
+    "tags": [
+      "Ebola outbreak",
+      "Dr Geraldine O'Hara",
+      "Democratic Republic of Congo"
+    ],
+    "classification_reason": "Dr Geraldine O'Hara is the central figure in the Ebola outbreak in DR Congo, and her experience and involvement are the core of the news story.",
+    "selected_channels": [
+      "health-news"
+    ]
+  },
+  "content": {
+    "title": "Inside the fight to stop Ebola spreading in DR Congo",
+    "caption": "A doctor specializing in infectious diseases has been helping tackle the outbreak of the virus in DR Congo.",
+    "hashtags": [
+      "#EbolaOutbreak",
+      "#DrGeraldineOHara",
+      "#DemocraticRepublicofCongo"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Inside the fight to stop Ebola spreading in DR Congo",
+        "text": "A doctor specializing in infectious diseases has been helping tackle the outbreak of the virus in DR Congo.",
         "image_search_query": "Dr Geraldine O'Hara"
-    },
-    "classification": {
-        "country": "DR CONGO",
-        "category": "health",
-        "subcategory": "Ebola virus disease",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Democratic Republic of Congo",
-        "tags": [
-            "Ebola outbreak",
-            "Dr Geraldine O'Hara",
-            "Democratic Republic of Congo"
-        ],
-        "classification_reason": "Dr Geraldine O'Hara is the central figure in the Ebola outbreak in DR Congo, and her experience and involvement are the core of the news story.",
-        "selected_channels": [
-            "health-news"
-        ]
-    },
-    "content": {
-        "title": "Inside the fight to stop Ebola spreading in DR Congo",
-        "caption": "A doctor specializing in infectious diseases has been helping tackle the outbreak of the virus in DR Congo.",
-        "hashtags": [
-            "#EbolaOutbreak",
-            "#DrGeraldineOHara",
-            "#DemocraticRepublicofCongo"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Inside the fight to stop Ebola spreading in DR Congo",
-                "text": "A doctor specializing in infectious diseases has been helping tackle the outbreak of the virus in DR Congo.",
-                "image_search_query": "Dr Geraldine O'Hara"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Ebola outbreak in DR Congo",
-                "text": "An outbreak of Ebola was declared in the Democratic Republic of Congo and Uganda, killing more than 6000 people.",
-                "image_search_query": "Ebola outbreak DR Congo"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Dr Geraldine O'Hara's involvement",
-                "text": "Dr Geraldine O'Hara is an Irish doctor specialising in infectious diseases who worked in Sierra Leone during the Ebola outbreak in 2014.",
-                "image_search_query": "Dr Geraldine O'Hara DR Congo"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T07:35:32+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Ebola outbreak in DR Congo",
+        "text": "An outbreak of Ebola was declared in the Democratic Republic of Congo and Uganda, killing more than 6000 people.",
+        "image_search_query": "Ebola outbreak DR Congo"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Dr Geraldine O'Hara's involvement",
+        "text": "Dr Geraldine O'Hara is an Irish doctor specialising in infectious diseases who worked in Sierra Leone during the Ebola outbreak in 2014.",
+        "image_search_query": "Dr Geraldine O'Hara DR Congo"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T07:35:32+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-22/6203bef398dd6a11/video.mp4"
 }
