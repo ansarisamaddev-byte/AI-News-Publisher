@@ -1,0 +1,64 @@
+{
+    "news_id": "7b1def862e29212b",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Diego Maradona",
+        "type": "person",
+        "image_search_query": "Diego Maradona"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "sports",
+        "subcategory": "football",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Buenos Aires, Argentina",
+        "tags": [
+            "football",
+            "Diego Maradona",
+            "medical team",
+            "homicide"
+        ],
+        "classification_reason": "The article is about the death of Diego Maradona, a famous football player, and the legal proceedings related to his death.",
+        "selected_channels": [
+            "sports-news"
+        ]
+    },
+    "content": {
+        "title": "Argentina's Medical Team Guilty of Contributing to Diego Maradona's Death",
+        "caption": "The medical team of Diego Maradona, a famous football player, was found guilty of contributing to his death in 2020.",
+        "hashtags": [
+            "#DiegoMaradona",
+            "#Argentina",
+            "#MedicalTeam"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Argentina's Medical Team Guilty of Contributing to Diego Maradona's Death",
+                "text": "The medical team of Diego Maradona, a famous football player, was found guilty of contributing to his death in 2020.",
+                "image_search_query": "Diego Maradona"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Medical Team",
+                "text": "The medical team of Diego Maradona was found guilty of contributing to his death in 2020.",
+                "image_search_query": "Argentina's Medical Team India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Trial",
+                "text": "The trial of the medical team of Diego Maradona was held in 2020.",
+                "image_search_query": "Argentina's Medical Team Trial India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:58:06+00:00"
+}
