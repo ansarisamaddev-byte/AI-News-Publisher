@@ -1,63 +1,66 @@
 {
-    "news_id": "7cc90ea7a0d81ce4",
+  "news_id": "7cc90ea7a0d81ce4",
+  "country": "US",
+  "main_subject": {
+    "name": "Donald Trump",
+    "type": "person",
+    "image_search_query": "Donald Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Donald Trump",
-        "type": "person",
+    "category": "business",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "president",
+      "administration",
+      "Red Cross"
+    ],
+    "classification_reason": "The main subject is Donald Trump, the President of the United States, involved in a significant business deal related to the American Red Cross.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Donald Trump's $25m deal to buy American Red Cross building",
+    "caption": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
+    "hashtags": [
+      "#DonaldTrump",
+      "#RedCross",
+      "#TrumpFoundation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Donald Trump's $25m deal to buy American Red Cross building",
+        "text": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
         "image_search_query": "Donald Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "president",
-            "administration",
-            "Red Cross"
-        ],
-        "classification_reason": "The main subject is Donald Trump, the President of the United States, involved in a significant business deal related to the American Red Cross.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Donald Trump's $25m deal to buy American Red Cross building",
-        "caption": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
-        "hashtags": [
-            "#DonaldTrump",
-            "#RedCross",
-            "#TrumpFoundation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Donald Trump's $25m deal to buy American Red Cross building",
-                "text": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
-                "image_search_query": "Donald Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "The main purpose of the deal was the expansion of the White House, but the deal has raised legal and ethical questions.",
-                "image_search_query": "American Red Cross headquarters United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter",
-                "text": "The deal is significant because it involves the Trump administration and the American Red Cross, raising questions about the president's priorities and the ethical implications of such a transaction.",
-                "image_search_query": "Donald Trump, American Red Cross United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T23:17:10+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "The main purpose of the deal was the expansion of the White House, but the deal has raised legal and ethical questions.",
+        "image_search_query": "American Red Cross headquarters United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter",
+        "text": "The deal is significant because it involves the Trump administration and the American Red Cross, raising questions about the president's priorities and the ethical implications of such a transaction.",
+        "image_search_query": "Donald Trump, American Red Cross United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-22T23:17:10+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-23/7cc90ea7a0d81ce4/video.mp4"
 }

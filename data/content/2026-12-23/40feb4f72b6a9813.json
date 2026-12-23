@@ -1,64 +1,67 @@
 {
-    "news_id": "40feb4f72b6a9813",
+  "news_id": "40feb4f72b6a9813",
+  "country": "US",
+  "main_subject": {
+    "name": "Trump",
+    "type": "person",
+    "image_search_query": "Trump"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Trump",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Florida",
+    "tags": [
+      "US",
+      "politics",
+      "Trump"
+    ],
+    "classification_reason": "The article is primarily about US President Donald Trump's interactions with Israeli Prime Minister Gadi Eisenkot.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Trump and Eisenkot Discuss Iran, Gaza Peace Plan",
+    "caption": "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot and discusses Iran's nuclear program and the Gaza peace plan.",
+    "hashtags": [
+      "#Trump",
+      "#Eisenkot",
+      "#Iran",
+      "#Gaza"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Trump and Eisenkot Discuss Iran, Gaza Peace Plan",
+        "text": "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot and discusses Iran's nuclear program and the Gaza peace plan.",
         "image_search_query": "Trump"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Florida",
-        "tags": [
-            "US",
-            "politics",
-            "Trump"
-        ],
-        "classification_reason": "The article is primarily about US President Donald Trump's interactions with Israeli Prime Minister Gadi Eisenkot.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Trump and Eisenkot Discuss Iran, Gaza Peace Plan",
-        "caption": "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot and discusses Iran's nuclear program and the Gaza peace plan.",
-        "hashtags": [
-            "#Trump",
-            "#Eisenkot",
-            "#Iran",
-            "#Gaza"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Trump and Eisenkot Discuss Iran, Gaza Peace Plan",
-                "text": "US President Donald Trump meets with Israeli Prime Minister Gadi Eisenkot and discusses Iran's nuclear program and the Gaza peace plan.",
-                "image_search_query": "Trump"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Iran's Nuclear Program",
-                "text": "US President Donald Trump discusses Iran's nuclear program with Israeli Prime Minister Gadi Eisenkot.",
-                "image_search_query": "Iran's nuclear program United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Gaza Peace Plan",
-                "text": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot discuss the Gaza peace plan.",
-                "image_search_query": "Gaza peace plan United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T10:59:03+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Iran's Nuclear Program",
+        "text": "US President Donald Trump discusses Iran's nuclear program with Israeli Prime Minister Gadi Eisenkot.",
+        "image_search_query": "Iran's nuclear program United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Gaza Peace Plan",
+        "text": "US President Donald Trump and Israeli Prime Minister Gadi Eisenkot discuss the Gaza peace plan.",
+        "image_search_query": "Gaza peace plan United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-23T10:59:03+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-23/40feb4f72b6a9813/video.mp4"
 }
