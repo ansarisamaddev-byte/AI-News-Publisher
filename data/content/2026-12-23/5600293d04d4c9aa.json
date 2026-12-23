@@ -1,0 +1,64 @@
+{
+    "news_id": "5600293d04d4c9aa",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Ukraine",
+        "type": "other",
+        "image_search_query": "Ukraine"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Eastern Ukraine",
+        "tags": [
+            "Ukraine",
+            "Russia",
+            "Ukrainian War",
+            "Ceasefires"
+        ],
+        "classification_reason": "The article discusses the ongoing conflict between Ukraine and Russia, focusing on the Ukrainian capital Kyiv and the surrounding regions.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ukraine Faces Brutal Russian Air Strikes Ahead of Ceasefires",
+        "caption": "Ukraine is facing intense Russian air strikes in the lead-up to the first of three 48-hour ceasefires set to begin on Wednesday night.",
+        "hashtags": [
+            "#UkraineWar",
+            "#RussianInvasion",
+            "#Ceasefires"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukraine Faces Brutal Russian Air Strikes Ahead of Ceasefires",
+                "text": "Ukraine is facing intense Russian air strikes in the lead-up to the first of three 48-hour ceasefires set to begin on Wednesday night.",
+                "image_search_query": "Ukraine"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Russian Air Strikes",
+                "text": "Russian forces are conducting sustained attacks on Kyiv, Zaporizhzhia, and Dnipro, with at least 10 people killed and 2 dozen injured.",
+                "image_search_query": "Russian Air Strikes, Kyiv, Zaporizhzhia, Dnipro Ukraine"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact of Strikes",
+                "text": "The attacks have caused power outages, injuries, and fatalities, with over 360,000 families left without power.",
+                "image_search_query": "Impact of Strikes, Power Outages, Injuries, Fatalities Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T12:40:43+00:00"
+}

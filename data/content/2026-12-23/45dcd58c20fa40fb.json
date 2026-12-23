@@ -1,0 +1,65 @@
+{
+    "news_id": "45dcd58c20fa40fb",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Peru",
+        "type": "other",
+        "image_search_query": "Peru"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "earthquake",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Peru",
+        "tags": [
+            "Peru",
+            "mudslide",
+            "El Niño",
+            "landslide",
+            "Peru landslides"
+        ],
+        "classification_reason": "The article is primarily about mudslides in Peru, which is a country, and the subcategory is related to earthquake and landslides.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Dozens killed in mudslide in Peru",
+        "caption": "Mudslides continue to cause devastation in Peru, with at least 31 people dead and dozens injured.",
+        "hashtags": [
+            "#PeruMudslide",
+            "#ElNiño",
+            "#PeruLandslide"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Dozens killed in mudslide in Peru",
+                "text": "Mudslides continue to cause devastation in Peru, with at least 31 people dead and dozens injured.",
+                "image_search_query": "Peru"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Mudslide Details",
+                "text": "At least 31 people killed, dozens injured.",
+                "image_search_query": "Peru mudslide details India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Mudslide Impact",
+                "text": "Rescue efforts ongoing, some survivors escaped by breaking bus windows.",
+                "image_search_query": "Peru mudslide impact India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T10:18:51+00:00"
+}
