@@ -1,0 +1,63 @@
+{
+    "news_id": "9032cdad9c8c5d24",
+    "country": "US",
+    "main_subject": {
+        "name": "US military action against Cuba",
+        "type": "event",
+        "image_search_query": "US military action against Cuba"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "international relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "US military action",
+            "Cuba",
+            "international relations"
+        ],
+        "classification_reason": "The article discusses the possibility of US military action against Cuba, which is a significant geopolitical event.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "US military action against Cuba: Speculation intensifies",
+        "caption": "The Trump administration's suggestion of military action against Cuba has sparked speculation about potential US actions.",
+        "hashtags": [
+            "#USMilitaryAction",
+            "#Cuba",
+            "#InternationalRelations"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US military action against Cuba: Speculation intensifies",
+                "text": "The Trump administration's suggestion of military action against Cuba has sparked speculation about potential US actions.",
+                "image_search_query": "US military action against Cuba"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Background",
+                "text": "The US has imposed an oil blockade on Cuba, causing economic crisis.",
+                "image_search_query": "US oil blockade on Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Training Exercises",
+                "text": "US military conducting training exercises near Cuban waters.",
+                "image_search_query": "US military training exercises near Cuban waters United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T19:30:36+00:00"
+}

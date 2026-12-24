@@ -1,0 +1,63 @@
+{
+    "news_id": "68601bb01536e7c5",
+    "country": "BELGIUM",
+    "main_subject": {
+        "name": "King Philippe",
+        "type": "person",
+        "image_search_query": "King Philippe"
+    },
+    "classification": {
+        "country": "BELGIUM",
+        "category": "politics",
+        "subcategory": "political crisis",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Belgium",
+        "tags": [
+            "Belgium",
+            "King Philippe",
+            "political crisis"
+        ],
+        "classification_reason": "The article is about King Philippe's Christmas message calling for an end to the political crisis in Belgium.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "King Philippe Calls for End to Political Crisis in Belgium",
+        "caption": "King Philippe, Belgium's king, calls for a swift end to the country's political crisis in his Christmas Eve address.",
+        "hashtags": [
+            "#Belgium",
+            "#KingPhilippe",
+            "#PoliticalCrisis"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "King Philippe Calls for End to Political Crisis in Belgium",
+                "text": "King Philippe, Belgium's king, calls for a swift end to the country's political crisis in his Christmas Eve address.",
+                "image_search_query": "King Philippe"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "De Wever Resigns as Prime Minister",
+                "text": "Bart De Wever, the prime minister of Belgium, resigns after five-party coalition's failure to agree on an austerity budget.",
+                "image_search_query": "De Wever resignation Belgium"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "King Philippe's Address",
+                "text": "King Philippe addresses the country, calling for a swift end to the political crisis and urging for a fully functioning government with an ambitious, unifying vision.",
+                "image_search_query": "King Philippe Christmas message Belgium"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T16:58:08+00:00"
+}

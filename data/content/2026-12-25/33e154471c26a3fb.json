@@ -1,0 +1,63 @@
+{
+    "news_id": "33e154471c26a3fb",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Major Roman Farat",
+        "type": "person",
+        "image_search_query": "Major Roman Farat"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "technology",
+        "subcategory": "defense",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Sumy, Ukraine",
+        "tags": [
+            "Ukraine",
+            "Sumy",
+            "Airmobile Brigade"
+        ],
+        "classification_reason": "Major Roman Farat is a military commander in the Airmobile Brigade, directly involved in the ongoing conflict in Ukraine.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Major Roman Farat: Airmobile Brigade Commander in Ukraine",
+        "caption": "Major Roman Farat, commander of the 68th Airmobile Brigade, discusses the ongoing conflict in Ukraine and the importance of the ceasefire.",
+        "hashtags": [
+            "#Ukraine",
+            "#AirmobileBrigade",
+            "#MajorRomanFarat"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Major Roman Farat: Airmobile Brigade Commander in Ukraine",
+                "text": "Major Roman Farat, commander of the 68th Airmobile Brigade, discusses the ongoing conflict in Ukraine and the importance of the ceasefire.",
+                "image_search_query": "Major Roman Farat"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Conflict in Ukraine",
+                "text": "The ongoing conflict in Ukraine between Russia and Ukraine continues, with the Airmobile Brigade commander discussing the importance of the ceasefire.",
+                "image_search_query": "Ukraine, Sumy, Airmobile Brigade"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Airmobile Brigade",
+                "text": "The Airmobile Brigade is a key unit in the Ukrainian military, responsible for rapid deployment and combat operations in the kill zone.",
+                "image_search_query": "Airmobile Brigade, Sumy Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T20:56:02+00:00"
+}
