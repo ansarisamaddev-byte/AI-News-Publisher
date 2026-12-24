@@ -1,0 +1,63 @@
+{
+    "news_id": "e0e4f03e113c347b",
+    "country": "SOUTH KOREA",
+    "main_subject": {
+        "name": "Chey Tae-won",
+        "type": "person",
+        "image_search_query": "Chey Tae-won"
+    },
+    "classification": {
+        "country": "SOUTH KOREA",
+        "category": "business",
+        "subcategory": "corporate governance",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "South Korea",
+        "tags": [
+            "divorce",
+            "SK Group",
+            "chaebol"
+        ],
+        "classification_reason": "The article is primarily about the legal battle and settlement of a South Korean businessman's divorce case involving his company, SK Group.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "SK Group Chairman's Divorce Case Ends with $700M Settlement",
+        "caption": "The Supreme Court in South Korea has confirmed a $700 million settlement in the nine-year legal battle between SK Group chairman Chey Tae-won and his ex-wife.",
+        "hashtags": [
+            "#SKGroup",
+            "#CheyTaewon",
+            "#Divorce"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "SK Group Chairman's Divorce Case Ends with $700M Settlement",
+                "text": "The Supreme Court in South Korea has confirmed a $700 million settlement in the nine-year legal battle between SK Group chairman Chey Tae-won and his ex-wife.",
+                "image_search_query": "Chey Tae-won"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Legal Battle",
+                "text": "The nine-year legal battle over finances and corporate ownership gripped South Korea.",
+                "image_search_query": "legal battle Chey Tae-won South Korea"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Settlement Details",
+                "text": "The Supreme Court upheld a lower court ruling that Chey was entitled to a third of the marital assets.",
+                "image_search_query": "settlement details Chey Tae-won South Korea"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T03:20:17+00:00"
+}

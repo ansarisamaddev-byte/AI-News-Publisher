@@ -1,0 +1,65 @@
+{
+    "news_id": "d4103f1083f655b7",
+    "country": "US",
+    "main_subject": {
+        "name": "Elon Musk",
+        "type": "person",
+        "image_search_query": "Elon Musk"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "Elon Musk",
+            "SpaceX",
+            "Ukraine",
+            "Starlink"
+        ],
+        "classification_reason": "Elon Musk is the central figure in the SpaceX Starlink incident in Ukraine.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Elon Musk's SpaceX Imposes Speed Limits on Starlink in Ukraine",
+        "caption": "Elon Musk's SpaceX has restricted Starlink internet service in Ukraine over drone use, justifying it as necessary for the US government's contract obligations.",
+        "hashtags": [
+            "Elon Musk",
+            "SpaceX",
+            "Ukraine",
+            "Starlink"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Elon Musk's SpaceX Imposes Speed Limits on Starlink in Ukraine",
+                "text": "Elon Musk's SpaceX has restricted Starlink internet service in Ukraine over drone use, justifying it as necessary for the US government's contract obligations.",
+                "image_search_query": "Elon Musk"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Ukraine's Drone Activity",
+                "text": "Ukraine has engaged in extensive unauthorised drone activity during its war with Russia, which SpaceX claims violates its contract with the US government.",
+                "image_search_query": "Ukraine drone activity United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Starlink Service",
+                "text": "The restrictions on Starlink speeds in Ukraine have hindered operations for days, leading to a significant increase in civilian casualties.",
+                "image_search_query": "Starlink restrictions impact United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T23:54:02+00:00"
+}
