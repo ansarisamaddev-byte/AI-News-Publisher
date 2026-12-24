@@ -1,0 +1,74 @@
+{
+  "news_id": "4f15e726888d972e",
+  "title": "KFC's Christmas Campaign in Japan",
+  "main_subject": {
+    "name": "KFC",
+    "type": "company",
+    "image_search_query": "KFC"
+  },
+  "category": "technology",
+  "tags": [
+    "KFC",
+    "Christmas",
+    "Japan"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-23T23:00:52+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "KFC's Christmas Campaign in Japan",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "KFC"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "The Fried Chicken Bucket",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "KFC Christmas bucket Japan"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "The Strawberry Shortcake",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Japanese Christmas cake Japan"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

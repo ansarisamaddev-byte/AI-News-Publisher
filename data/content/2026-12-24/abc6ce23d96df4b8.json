@@ -1,62 +1,65 @@
 {
-    "news_id": "abc6ce23d96df4b8",
+  "news_id": "abc6ce23d96df4b8",
+  "country": "US",
+  "main_subject": {
+    "name": "American",
+    "type": "person",
+    "image_search_query": "American"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "American",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "weather",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "weather",
+      "travel",
+      "travelers"
+    ],
+    "classification_reason": "The article is primarily about severe weather affecting American travelers and airports.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Severe Weather Disrupts Christmas Travel",
+    "caption": "American travelers face disruptions as severe storms hit the US, causing flight cancellations and road closures.",
+    "hashtags": [
+      "#WeatherDisruption",
+      "#TravelCancellations"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Severe Weather Disrupts Christmas Travel",
+        "text": "American travelers face disruptions as severe storms hit the US, causing flight cancellations and road closures.",
         "image_search_query": "American"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "weather",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "weather",
-            "travel",
-            "travelers"
-        ],
-        "classification_reason": "The article is primarily about severe weather affecting American travelers and airports.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Severe Weather Disrupts Christmas Travel",
-        "caption": "American travelers face disruptions as severe storms hit the US, causing flight cancellations and road closures.",
-        "hashtags": [
-            "#WeatherDisruption",
-            "#TravelCancellations"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Severe Weather Disrupts Christmas Travel",
-                "text": "American travelers face disruptions as severe storms hit the US, causing flight cancellations and road closures.",
-                "image_search_query": "American"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened?",
-                "text": "Severe storms swept across parts of the US, disrupting Christmas travel plans for millions of Americans.",
-                "image_search_query": "severe storms American travelers United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why Does It Matter?",
-                "text": "The storms caused flight cancellations and road closures, leading to significant disruptions for travelers.",
-                "image_search_query": "travel disruptions severe storms United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T01:46:12+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened?",
+        "text": "Severe storms swept across parts of the US, disrupting Christmas travel plans for millions of Americans.",
+        "image_search_query": "severe storms American travelers United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why Does It Matter?",
+        "text": "The storms caused flight cancellations and road closures, leading to significant disruptions for travelers.",
+        "image_search_query": "travel disruptions severe storms United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T01:46:12+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/abc6ce23d96df4b8/video.mp4"
 }

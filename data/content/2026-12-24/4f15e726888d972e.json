@@ -1,63 +1,66 @@
 {
-    "news_id": "4f15e726888d972e",
+  "news_id": "4f15e726888d972e",
+  "country": "JAPAN",
+  "main_subject": {
+    "name": "KFC",
+    "type": "company",
+    "image_search_query": "KFC"
+  },
+  "classification": {
     "country": "JAPAN",
-    "main_subject": {
-        "name": "KFC",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "food",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Tokyo",
+    "tags": [
+      "KFC",
+      "Christmas",
+      "Japan"
+    ],
+    "classification_reason": "The article is primarily about KFC's Christmas campaign in Japan, focusing on the company's strategy and the impact of the campaign on the local market.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "KFC's Christmas Campaign in Japan",
+    "caption": "KFC's Christmas campaign in Japan, including its fried chicken bucket and strawberry shortcake, has become popular among Japanese families and singles alike.",
+    "hashtags": [
+      "#KFCChristmas",
+      "#ChristmasInJapan",
+      "#FriedChickenChristmas"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "KFC's Christmas Campaign in Japan",
+        "text": "KFC's Christmas campaign in Japan, including its fried chicken bucket and strawberry shortcake, has become popular among Japanese families and singles alike.",
         "image_search_query": "KFC"
-    },
-    "classification": {
-        "country": "JAPAN",
-        "category": "technology",
-        "subcategory": "food",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Tokyo",
-        "tags": [
-            "KFC",
-            "Christmas",
-            "Japan"
-        ],
-        "classification_reason": "The article is primarily about KFC's Christmas campaign in Japan, focusing on the company's strategy and the impact of the campaign on the local market.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "KFC's Christmas Campaign in Japan",
-        "caption": "KFC's Christmas campaign in Japan, including its fried chicken bucket and strawberry shortcake, has become popular among Japanese families and singles alike.",
-        "hashtags": [
-            "#KFCChristmas",
-            "#ChristmasInJapan",
-            "#FriedChickenChristmas"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "KFC's Christmas Campaign in Japan",
-                "text": "KFC's Christmas campaign in Japan, including its fried chicken bucket and strawberry shortcake, has become popular among Japanese families and singles alike.",
-                "image_search_query": "KFC"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Fried Chicken Bucket",
-                "text": "KFC's fried chicken bucket, which has won over a nation, is the best-known part of Christmas in Japan, eaten by millions of Japanese people.",
-                "image_search_query": "KFC Christmas bucket Japan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Strawberry Shortcake",
-                "text": "The classic Japanese Christmas cake has its own origin story, and it's older than the fried chicken. In 1910, Fujiya sold its first Christmas cake, a sugar-glazed European fruitcake, in Yokohama city.",
-                "image_search_query": "Japanese Christmas cake Japan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T23:00:52+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Fried Chicken Bucket",
+        "text": "KFC's fried chicken bucket, which has won over a nation, is the best-known part of Christmas in Japan, eaten by millions of Japanese people.",
+        "image_search_query": "KFC Christmas bucket Japan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Strawberry Shortcake",
+        "text": "The classic Japanese Christmas cake has its own origin story, and it's older than the fried chicken. In 1910, Fujiya sold its first Christmas cake, a sugar-glazed European fruitcake, in Yokohama city.",
+        "image_search_query": "Japanese Christmas cake Japan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-23T23:00:52+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/4f15e726888d972e/video.mp4"
 }

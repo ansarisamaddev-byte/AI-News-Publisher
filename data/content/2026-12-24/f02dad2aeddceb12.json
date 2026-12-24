@@ -1,63 +1,66 @@
 {
-    "news_id": "f02dad2aeddceb12",
+  "news_id": "f02dad2aeddceb12",
+  "country": "BANGLADESH",
+  "main_subject": {
+    "name": "Sheikh Hasina",
+    "type": "person",
+    "image_search_query": "Sheikh Hasina"
+  },
+  "classification": {
     "country": "BANGLADESH",
-    "main_subject": {
-        "name": "Sheikh Hasina",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "political figures",
+    "importance_score": 9,
+    "relevance_score": 9,
+    "region": "Bangladesh",
+    "tags": [
+      "Bangladesh",
+      "Sheikh Hasina",
+      "prime minister"
+    ],
+    "classification_reason": "Sheikh Hasina is the central figure in the article, focusing on her political career, her return to Bangladesh, and the political and social implications of her return.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Sheikh Hasina's Promise to Return to Bangladesh",
+    "caption": "Sheikh Hasina, Bangladesh's longest-serving prime minister, has vowed to return to the country after facing the death sentence over her crackdown on protesters in 2024.",
+    "hashtags": [
+      "#SheikhHasina",
+      "#BangladeshPrimeMinister",
+      "#ReturnToBangladesh"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Sheikh Hasina's Promise to Return to Bangladesh",
+        "text": "Sheikh Hasina, Bangladesh's longest-serving prime minister, has vowed to return to the country after facing the death sentence over her crackdown on protesters in 2024.",
         "image_search_query": "Sheikh Hasina"
-    },
-    "classification": {
-        "country": "BANGLADESH",
-        "category": "politics",
-        "subcategory": "political figures",
-        "importance_score": 9,
-        "relevance_score": 9,
-        "region": "Bangladesh",
-        "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "prime minister"
-        ],
-        "classification_reason": "Sheikh Hasina is the central figure in the article, focusing on her political career, her return to Bangladesh, and the political and social implications of her return.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Sheikh Hasina's Promise to Return to Bangladesh",
-        "caption": "Sheikh Hasina, Bangladesh's longest-serving prime minister, has vowed to return to the country after facing the death sentence over her crackdown on protesters in 2024.",
-        "hashtags": [
-            "#SheikhHasina",
-            "#BangladeshPrimeMinister",
-            "#ReturnToBangladesh"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Sheikh Hasina's Promise to Return to Bangladesh",
-                "text": "Sheikh Hasina, Bangladesh's longest-serving prime minister, has vowed to return to the country after facing the death sentence over her crackdown on protesters in 2024.",
-                "image_search_query": "Sheikh Hasina"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Return to Bangladesh",
-                "text": "Sheikh Hasina, who has been in exile in India since 2024, has vowed to return to Bangladesh after facing the death sentence over her crackdown on protesters in 2024.",
-                "image_search_query": "Bangladesh, Sheikh Hasina"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Political Implications",
-                "text": "The return of Sheikh Hasina to Bangladesh is a significant political event, as it could lead to domestic unrest and international criticism.",
-                "image_search_query": "Sheikh Hasina, return, politics Bangladesh"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T23:00:48+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Return to Bangladesh",
+        "text": "Sheikh Hasina, who has been in exile in India since 2024, has vowed to return to Bangladesh after facing the death sentence over her crackdown on protesters in 2024.",
+        "image_search_query": "Bangladesh, Sheikh Hasina"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Political Implications",
+        "text": "The return of Sheikh Hasina to Bangladesh is a significant political event, as it could lead to domestic unrest and international criticism.",
+        "image_search_query": "Sheikh Hasina, return, politics Bangladesh"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-23T23:00:48+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/f02dad2aeddceb12/video.mp4"
 }
