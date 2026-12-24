@@ -1,0 +1,63 @@
+{
+    "news_id": "2506ea03c00fa9f2",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Hezbollah",
+        "type": "organization",
+        "image_search_query": "Hezbollah"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Beirut, Lebanon",
+        "tags": [
+            "Hezbollah",
+            "protests",
+            "disarmament"
+        ],
+        "classification_reason": "The article discusses Hezbollah's protests and disarming efforts in Lebanon.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Hezbollah protesters disrupt Beirut airport access amid escalating protests",
+        "caption": "Hezbollah supporters block roads and airports in Beirut, intensifying anti-government protests.",
+        "hashtags": [
+            "#HezbollahProtests",
+            "#BeirutProtests",
+            "#Disarmament"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Hezbollah protesters disrupt Beirut airport access amid escalating protests",
+                "text": "Hezbollah supporters block roads and airports in Beirut, intensifying anti-government protests.",
+                "image_search_query": "Hezbollah"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Protests and Disarmament Efforts",
+                "text": "Hezbollah has been holding protests to urge disarmament, while the government refuses to back down.",
+                "image_search_query": "Hezbollah protesters with yellow flags India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Infrastructure",
+                "text": "Protests have disrupted access to the airport, causing delays and causing damage to infrastructure.",
+                "image_search_query": "Hezbollah protesters burning olive trees India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:56:28+00:00"
+}

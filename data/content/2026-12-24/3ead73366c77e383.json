@@ -1,0 +1,63 @@
+{
+    "news_id": "3ead73366c77e383",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Dr Sivaranjani Santosh",
+        "type": "person",
+        "image_search_query": "Dr Sivaranjani Santosh"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "health",
+        "subcategory": "healthcare",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Delhi",
+        "tags": [
+            "pediatrician",
+            "healthcare",
+            "social media"
+        ],
+        "classification_reason": "Dr Sivaranjani Santosh is the central figure in the article, focusing on her healthcare activism and campaign against misleading marketing of oral rehydration products.",
+        "selected_channels": [
+            "health-news"
+        ]
+    },
+    "content": {
+        "title": "Dr Sivaranjani Santosh's Healthcare Activism",
+        "caption": "A pediatrician fights against misleading marketing of oral rehydration products in India.",
+        "hashtags": [
+            "#DrSantosh",
+            "#HealthcareActivism",
+            "#OralRehydration"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Dr Sivaranjani Santosh's Healthcare Activism",
+                "text": "A pediatrician fights against misleading marketing of oral rehydration products in India.",
+                "image_search_query": "Dr Sivaranjani Santosh"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Campaign",
+                "text": "Dr Santosh's campaign against misleading marketing of oral rehydration products.",
+                "image_search_query": "Dr Santosh campaign India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Impact",
+                "text": "The campaign's impact on regulatory changes and public awareness.",
+                "image_search_query": "Dr Santosh impact India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T22:54:43+00:00"
+}
