@@ -1,0 +1,72 @@
+{
+  "news_id": "a5dc5d2d68a920ca",
+  "title": "Ukrainians Enjoy Calm During Christmas Ceasefire",
+  "main_subject": {
+    "name": "Ukrainians",
+    "type": "person",
+    "image_search_query": "Ukrainians"
+  },
+  "category": "business",
+  "tags": [
+    "Ukrainians"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T12:22:55+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Ukrainians Enjoy Calm During Christmas Ceasefire",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ukrainians"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Ceasefire Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Russia Ukraine Christmas ceasefire"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Ukrainians",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Ukrainians Christmas ceasefire impact Ukraine"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

@@ -1,63 +1,66 @@
 {
-    "news_id": "e27dca1367a77838",
+  "news_id": "e27dca1367a77838",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Meta",
+    "type": "company",
+    "image_search_query": "Meta"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Meta",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "privacy",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Netherlands",
+    "tags": [
+      "privacy",
+      "smart glasses",
+      "GDPR"
+    ],
+    "classification_reason": "Meta's smart glasses were banned in the Netherlands due to privacy concerns.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
+    "caption": "Meta must stop selling its smart glasses in the Netherlands due to privacy concerns.",
+    "hashtags": [
+      "#privacy",
+      "#smartglasses",
+      "#GDPR"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
+        "text": "Meta must stop selling its smart glasses in the Netherlands due to privacy concerns.",
         "image_search_query": "Meta"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "privacy",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Netherlands",
-        "tags": [
-            "privacy",
-            "smart glasses",
-            "GDPR"
-        ],
-        "classification_reason": "Meta's smart glasses were banned in the Netherlands due to privacy concerns.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
-        "caption": "Meta must stop selling its smart glasses in the Netherlands due to privacy concerns.",
-        "hashtags": [
-            "#privacy",
-            "#smartglasses",
-            "#GDPR"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Meta Smart Glasses Banned in Netherlands Over Privacy Concerns",
-                "text": "Meta must stop selling its smart glasses in the Netherlands due to privacy concerns.",
-                "image_search_query": "Meta"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "The Dutch court banned Meta from selling its smart glasses in the Netherlands due to privacy concerns.",
-                "image_search_query": "Dutch court Meta smart glasses privacy India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The ruling represents an upswell in public sentiment against smart glasses from a privacy standpoint.",
-                "image_search_query": "public sentiment smart glasses privacy India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T12:32:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "The Dutch court banned Meta from selling its smart glasses in the Netherlands due to privacy concerns.",
+        "image_search_query": "Dutch court Meta smart glasses privacy India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The ruling represents an upswell in public sentiment against smart glasses from a privacy standpoint.",
+        "image_search_query": "public sentiment smart glasses privacy India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T12:32:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/e27dca1367a77838/video.mp4"
 }
