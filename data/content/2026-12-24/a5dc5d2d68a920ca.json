@@ -1,0 +1,60 @@
+{
+    "news_id": "a5dc5d2d68a920ca",
+    "country": "UKRAINE",
+    "main_subject": {
+        "name": "Ukrainians",
+        "type": "person",
+        "image_search_query": "Ukrainians"
+    },
+    "classification": {
+        "country": "UKRAINE",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Ukraine",
+        "tags": [
+            "Ukrainians"
+        ],
+        "classification_reason": "The article is about Ukrainians' experience during a ceasefire.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ukrainians Enjoy Calm During Christmas Ceasefire",
+        "caption": "Ukrainians celebrate a two-day Christmas ceasefire, with some relief and skepticism.",
+        "hashtags": [
+            "#Ukrainians",
+            "#ChristmasCeasefire"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukrainians Enjoy Calm During Christmas Ceasefire",
+                "text": "Ukrainians celebrate a two-day Christmas ceasefire, with some relief and skepticism.",
+                "image_search_query": "Ukrainians"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Ceasefire Details",
+                "text": "A two-day Christmas ceasefire between Russia and Ukraine appears to be holding after coming into effect late on Wednesday evening, according to authorities.",
+                "image_search_query": "Russia Ukraine Christmas ceasefire"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Ukrainians",
+                "text": "At least 16 people were killed in heavy Russian strikes in the hours before the ceasefire took hold.",
+                "image_search_query": "Ukrainians Christmas ceasefire impact Ukraine"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T12:22:55+00:00"
+}
