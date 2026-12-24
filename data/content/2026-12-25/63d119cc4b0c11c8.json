@@ -1,63 +1,66 @@
 {
-    "news_id": "63d119cc4b0c11c8",
+  "news_id": "63d119cc4b0c11c8",
+  "country": "US",
+  "main_subject": {
+    "name": "John F Kennedy International Airport",
+    "type": "place",
+    "image_search_query": "John F Kennedy International Airport"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "John F Kennedy International Airport",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "transportation",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "New York",
+    "tags": [
+      "airport",
+      "travel",
+      "weather"
+    ],
+    "classification_reason": "The airport is the central location affected by the weather events described.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "John F Kennedy International Airport Faces Ground Stops Due to High Winds",
+    "caption": "John F Kennedy International Airport (JFK) in New York faces ground stops due to high winds, causing delays and cancellations.",
+    "hashtags": [
+      "#JFK",
+      "#NewYork",
+      "#TravelDisruption"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "John F Kennedy International Airport Faces Ground Stops Due to",
+        "text": "John F Kennedy International Airport (JFK) in New York faces ground stops due to high winds, causing delays and cancellations.",
         "image_search_query": "John F Kennedy International Airport"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "transportation",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "New York",
-        "tags": [
-            "airport",
-            "travel",
-            "weather"
-        ],
-        "classification_reason": "The airport is the central location affected by the weather events described.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "John F Kennedy International Airport Faces Ground Stops Due to High Winds",
-        "caption": "John F Kennedy International Airport (JFK) in New York faces ground stops due to high winds, causing delays and cancellations.",
-        "hashtags": [
-            "#JFK",
-            "#NewYork",
-            "#TravelDisruption"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "John F Kennedy International Airport Faces Ground Stops Due to",
-                "text": "John F Kennedy International Airport (JFK) in New York faces ground stops due to high winds, causing delays and cancellations.",
-                "image_search_query": "John F Kennedy International Airport"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Weather Conditions",
-                "text": "High winds at JFK airport cause delays and cancellations.",
-                "image_search_query": "High winds at JFK airport United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Travel",
-                "text": "JFK airport experiences ground stops due to high winds.",
-                "image_search_query": "Ground stops at JFK airport United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T21:22:33+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Weather Conditions",
+        "text": "High winds at JFK airport cause delays and cancellations.",
+        "image_search_query": "High winds at JFK airport United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Travel",
+        "text": "JFK airport experiences ground stops due to high winds.",
+        "image_search_query": "Ground stops at JFK airport United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T21:22:33+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-25/63d119cc4b0c11c8/video.mp4"
 }

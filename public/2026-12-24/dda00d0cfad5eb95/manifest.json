@@ -1,0 +1,74 @@
+{
+  "news_id": "dda00d0cfad5eb95",
+  "title": "US Military Tracks Santa's Progress",
+  "main_subject": {
+    "name": "North American Aerospace Defense Command",
+    "type": "organization",
+    "image_search_query": "North American Aerospace Defense Command"
+  },
+  "category": "technology",
+  "tags": [
+    "Santa Tracker",
+    "Military Technology",
+    "Global Tracking"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T18:08:52+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "US Military Tracks Santa's Progress",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "North American Aerospace Defense Command"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Santa Tracker History",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Santa Tracker History United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Santa Tracker Technology",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Santa Tracker Technology United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

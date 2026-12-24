@@ -1,63 +1,66 @@
 {
-    "news_id": "dda00d0cfad5eb95",
+  "news_id": "dda00d0cfad5eb95",
+  "country": "US",
+  "main_subject": {
+    "name": "North American Aerospace Defense Command",
+    "type": "organization",
+    "image_search_query": "North American Aerospace Defense Command"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "North American Aerospace Defense Command",
-        "type": "organization",
+    "category": "technology",
+    "subcategory": "satellite tracking",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "North America",
+    "tags": [
+      "Santa Tracker",
+      "Military Technology",
+      "Global Tracking"
+    ],
+    "classification_reason": "The article is about the annual Santa Tracker program of the North American Aerospace Defense Command, which involves satellite, fighter jets, and radar systems.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "US Military Tracks Santa's Progress",
+    "caption": "The North American Aerospace Defense Command uses satellites, fighter jets, and radar systems to track Santa's location on Christmas Eve.",
+    "hashtags": [
+      "SantaTracker",
+      "MilitaryTechnology",
+      "GlobalTracking"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Military Tracks Santa's Progress",
+        "text": "The North American Aerospace Defense Command uses satellites, fighter jets, and radar systems to track Santa's location on Christmas Eve.",
         "image_search_query": "North American Aerospace Defense Command"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "satellite tracking",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "North America",
-        "tags": [
-            "Santa Tracker",
-            "Military Technology",
-            "Global Tracking"
-        ],
-        "classification_reason": "The article is about the annual Santa Tracker program of the North American Aerospace Defense Command, which involves satellite, fighter jets, and radar systems.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "US Military Tracks Santa's Progress",
-        "caption": "The North American Aerospace Defense Command uses satellites, fighter jets, and radar systems to track Santa's location on Christmas Eve.",
-        "hashtags": [
-            "SantaTracker",
-            "MilitaryTechnology",
-            "GlobalTracking"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Military Tracks Santa's Progress",
-                "text": "The North American Aerospace Defense Command uses satellites, fighter jets, and radar systems to track Santa's location on Christmas Eve.",
-                "image_search_query": "North American Aerospace Defense Command"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Santa Tracker History",
-                "text": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-                "image_search_query": "Santa Tracker History United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Santa Tracker Technology",
-                "text": "Satellites, fighter jets, and radar systems are used to track Santa's location on Christmas Eve.",
-                "image_search_query": "Santa Tracker Technology United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T18:08:52+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Santa Tracker History",
+        "text": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+        "image_search_query": "Santa Tracker History United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Santa Tracker Technology",
+        "text": "Satellites, fighter jets, and radar systems are used to track Santa's location on Christmas Eve.",
+        "image_search_query": "Santa Tracker Technology United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T18:08:52+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/dda00d0cfad5eb95/video.mp4"
 }
