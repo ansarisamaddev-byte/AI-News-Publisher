@@ -1,59 +1,62 @@
 {
-    "news_id": "8c23a6ec2ac10274",
+  "news_id": "8c23a6ec2ac10274",
+  "country": "AUSTRALIA",
+  "main_subject": {
+    "name": "Cathal Lynch",
+    "type": "person",
+    "image_search_query": "Cathal Lynch"
+  },
+  "classification": {
     "country": "AUSTRALIA",
-    "main_subject": {
-        "name": "Cathal Lynch",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "social media",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Australia",
+    "tags": [
+      "Australian backpacker, Christmas party, Sydney beaches"
+    ],
+    "classification_reason": "The article is primarily about Cathal Lynch's experiences and the annual Christmas party at Bronte Beach in Sydney, Australia.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Cathal Lynch Celebrates Christmas at Bronte Beach",
+    "caption": "Cathal Lynch, an Irish backpacker, shares his memories of the annual Christmas party at Bronte Beach in Sydney, Australia.",
+    "hashtags": [
+      "#CathalLynch, #ChristmasParty, #BronteBeach"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cathal Lynch Celebrates Christmas at Bronte Beach",
+        "text": "Cathal Lynch, an Irish backpacker, shares his memories of the annual Christmas party at Bronte Beach in Sydney, Australia.",
         "image_search_query": "Cathal Lynch"
-    },
-    "classification": {
-        "country": "AUSTRALIA",
-        "category": "technology",
-        "subcategory": "social media",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Australia",
-        "tags": [
-            "Australian backpacker, Christmas party, Sydney beaches"
-        ],
-        "classification_reason": "The article is primarily about Cathal Lynch's experiences and the annual Christmas party at Bronte Beach in Sydney, Australia.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Cathal Lynch Celebrates Christmas at Bronte Beach",
-        "caption": "Cathal Lynch, an Irish backpacker, shares his memories of the annual Christmas party at Bronte Beach in Sydney, Australia.",
-        "hashtags": [
-            "#CathalLynch, #ChristmasParty, #BronteBeach"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cathal Lynch Celebrates Christmas at Bronte Beach",
-                "text": "Cathal Lynch, an Irish backpacker, shares his memories of the annual Christmas party at Bronte Beach in Sydney, Australia.",
-                "image_search_query": "Cathal Lynch"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Annual Christmas Party",
-                "text": "The annual Christmas party at Bronte Beach in Sydney, Australia, is a popular event for Irish and English expats who gather on 25 December to celebrate Christmas.",
-                "image_search_query": "Christmas party, Bronte Beach, Sydney, Australia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The 2026 Event",
-                "text": "In 2026, the annual Christmas party at Bronte Beach was attended by thousands of people, with some estimates reaching up to 15,000, causing tension and littering issues.",
-                "image_search_query": "2026 Christmas party, Bronte Beach, Sydney, Australia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T19:55:03+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Annual Christmas Party",
+        "text": "The annual Christmas party at Bronte Beach in Sydney, Australia, is a popular event for Irish and English expats who gather on 25 December to celebrate Christmas.",
+        "image_search_query": "Christmas party, Bronte Beach, Sydney, Australia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The 2026 Event",
+        "text": "In 2026, the annual Christmas party at Bronte Beach was attended by thousands of people, with some estimates reaching up to 15,000, causing tension and littering issues.",
+        "image_search_query": "2026 Christmas party, Bronte Beach, Sydney, Australia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-23T19:55:03+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/8c23a6ec2ac10274/video.mp4"
 }

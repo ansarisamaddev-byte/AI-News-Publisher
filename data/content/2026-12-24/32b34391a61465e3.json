@@ -1,63 +1,66 @@
 {
-    "news_id": "32b34391a61465e3",
+  "news_id": "32b34391a61465e3",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Peru",
+    "type": "other",
+    "image_search_query": "Peru"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Peru",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "natural disasters",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Peru",
+    "tags": [
+      "landslide",
+      "El Niño",
+      "Peru"
+    ],
+    "classification_reason": "The article primarily discusses a devastating landslide in Peru, linked to El Niño, and the response to the disaster.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Peru landslide death toll jumps as rescue efforts continue",
+    "caption": "Heavy rains linked to El Niño caused a landslide that buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
+    "hashtags": [
+      "#landslide",
+      "#ElNiño",
+      "#Peru"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Peru landslide death toll jumps as rescue efforts continue",
+        "text": "Heavy rains linked to El Niño caused a landslide that buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
         "image_search_query": "Peru"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "natural disasters",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Peru",
-        "tags": [
-            "landslide",
-            "El Niño",
-            "Peru"
-        ],
-        "classification_reason": "The article primarily discusses a devastating landslide in Peru, linked to El Niño, and the response to the disaster.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Peru landslide death toll jumps as rescue efforts continue",
-        "caption": "Heavy rains linked to El Niño caused a landslide that buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
-        "hashtags": [
-            "#landslide",
-            "#ElNiño",
-            "#Peru"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Peru landslide death toll jumps as rescue efforts continue",
-                "text": "Heavy rains linked to El Niño caused a landslide that buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
-                "image_search_query": "Peru"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "A landslide in Peru buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
-                "image_search_query": "El Niño Peru landslide India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter",
-                "text": "The landslide was caused by heavy rains linked to El Niño, which is already the strongest in decades and possibly centuries.",
-                "image_search_query": "Peru landslide El Niño India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T03:38:18+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "A landslide in Peru buried vehicles and destroyed part of a highway, killing at least 54 people and missing 60 others.",
+        "image_search_query": "El Niño Peru landslide India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter",
+        "text": "The landslide was caused by heavy rains linked to El Niño, which is already the strongest in decades and possibly centuries.",
+        "image_search_query": "Peru landslide El Niño India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T03:38:18+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/32b34391a61465e3/video.mp4"
 }
