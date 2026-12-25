@@ -1,0 +1,74 @@
+{
+  "news_id": "c3485574c9b7bab6",
+  "title": "Nasa Shares Image of 'Christmas Tree' Star Cluster",
+  "main_subject": {
+    "name": "Nasa",
+    "type": "organization",
+    "image_search_query": "Nasa"
+  },
+  "category": "science",
+  "tags": [
+    "astronomy",
+    "space exploration",
+    "Nasa"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T14:22:48+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Nasa Shares Image of 'Christmas Tree' Star Cluster",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Nasa"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Relevant Context",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Christmas tree star cluster Milky Way galaxy United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Key Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Christmas tree star cluster stars United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "scientific research laboratory"
+      }
+    }
+  ]
+}
