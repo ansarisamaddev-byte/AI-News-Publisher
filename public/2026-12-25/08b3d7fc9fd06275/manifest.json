@@ -1,0 +1,73 @@
+{
+  "news_id": "08b3d7fc9fd06275",
+  "title": "At least 115 killed in severe flooding in Kinshasa",
+  "main_subject": {
+    "name": "Kinshasa",
+    "type": "place",
+    "image_search_query": "Kinshasa"
+  },
+  "category": "technology",
+  "tags": [
+    "floods",
+    "Kinshasa"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T23:14:26+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "At least 115 killed in severe flooding in Kinshasa",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kinshasa"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kinshasa flood victims Democratic Republic Of Congo"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why it matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kinshasa flood aftermath Democratic Republic Of Congo"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

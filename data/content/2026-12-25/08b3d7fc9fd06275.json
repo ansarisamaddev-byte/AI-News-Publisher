@@ -1,61 +1,64 @@
 {
-    "news_id": "08b3d7fc9fd06275",
+  "news_id": "08b3d7fc9fd06275",
+  "country": "DEMOCRATIC REPUBLIC OF CONGO",
+  "main_subject": {
+    "name": "Kinshasa",
+    "type": "place",
+    "image_search_query": "Kinshasa"
+  },
+  "classification": {
     "country": "DEMOCRATIC REPUBLIC OF CONGO",
-    "main_subject": {
-        "name": "Kinshasa",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "floods",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "Kinshasa, Democratic Republic of Congo",
+    "tags": [
+      "floods",
+      "Kinshasa"
+    ],
+    "classification_reason": "The article is about severe flooding in Kinshasa, the capital of the Democratic Republic of Congo.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "At least 115 killed in severe flooding in Kinshasa",
+    "caption": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people.",
+    "hashtags": [
+      "#KinshasaFloods",
+      "#FloodsInKinshasa"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "At least 115 killed in severe flooding in Kinshasa",
+        "text": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people.",
         "image_search_query": "Kinshasa"
-    },
-    "classification": {
-        "country": "DEMOCRATIC REPUBLIC OF CONGO",
-        "category": "technology",
-        "subcategory": "floods",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "Kinshasa, Democratic Republic of Congo",
-        "tags": [
-            "floods",
-            "Kinshasa"
-        ],
-        "classification_reason": "The article is about severe flooding in Kinshasa, the capital of the Democratic Republic of Congo.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "At least 115 killed in severe flooding in Kinshasa",
-        "caption": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people.",
-        "hashtags": [
-            "#KinshasaFloods",
-            "#FloodsInKinshasa"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "At least 115 killed in severe flooding in Kinshasa",
-                "text": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people.",
-                "image_search_query": "Kinshasa"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "Severe flooding in Kinshasa has killed at least 115 people.",
-                "image_search_query": "Kinshasa flood victims Democratic Republic Of Congo"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why it matters",
-                "text": "The flooding has destroyed communities along the banks of the Congo river and killed some people.",
-                "image_search_query": "Kinshasa flood aftermath Democratic Republic Of Congo"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T23:14:26+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "Severe flooding in Kinshasa has killed at least 115 people.",
+        "image_search_query": "Kinshasa flood victims Democratic Republic Of Congo"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why it matters",
+        "text": "The flooding has destroyed communities along the banks of the Congo river and killed some people.",
+        "image_search_query": "Kinshasa flood aftermath Democratic Republic Of Congo"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T23:14:26+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-25/08b3d7fc9fd06275/video.mp4"
 }

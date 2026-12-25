@@ -1,63 +1,66 @@
 {
-    "news_id": "75e52bf72b46c732",
+  "news_id": "75e52bf72b46c732",
+  "country": "SOUTH AFRICA",
+  "main_subject": {
+    "name": "Sbahle Mpisane",
+    "type": "person",
+    "image_search_query": "Sbahle Mpisane"
+  },
+  "classification": {
     "country": "SOUTH AFRICA",
-    "main_subject": {
-        "name": "Sbahle Mpisane",
-        "type": "person",
+    "category": "business",
+    "subcategory": "celebrity",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Johannesburg",
+    "tags": [
+      "South African influencer",
+      "fitness influencer",
+      "reality TV star"
+    ],
+    "classification_reason": "The article is about a South African fitness influencer and reality TV star who was found dead.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "South African Fitness Influencer Sbahle Mpisane Found Dead",
+    "caption": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg.",
+    "hashtags": [
+      "#SouthAfricanInfluencer",
+      "#FitnessInfluencer",
+      "#RealityTVStar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "South African Fitness Influencer Sbahle Mpisane Found Dead",
+        "text": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg.",
         "image_search_query": "Sbahle Mpisane"
-    },
-    "classification": {
-        "country": "SOUTH AFRICA",
-        "category": "business",
-        "subcategory": "celebrity",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Johannesburg",
-        "tags": [
-            "South African influencer",
-            "fitness influencer",
-            "reality TV star"
-        ],
-        "classification_reason": "The article is about a South African fitness influencer and reality TV star who was found dead.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "South African Fitness Influencer Sbahle Mpisane Found Dead",
-        "caption": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg.",
-        "hashtags": [
-            "#SouthAfricanInfluencer",
-            "#FitnessInfluencer",
-            "#RealityTVStar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "South African Fitness Influencer Sbahle Mpisane Found Dead",
-                "text": "A South African fitness influencer and reality TV star, Sbahle Mpisane, has been found dead in Johannesburg.",
-                "image_search_query": "Sbahle Mpisane"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "A 33-year-old South African fitness influencer and reality TV star, Sbahle Mpisane, was found dead in Johannesburg.",
-                "image_search_query": "South African fitness influencer found dead South Africa"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why Does It Matter",
-                "text": "Mpisane was a fitness influencer and reality TV star with over 2.4 million followers on Instagram.",
-                "image_search_query": "South African fitness influencer details South Africa"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T19:26:38+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "A 33-year-old South African fitness influencer and reality TV star, Sbahle Mpisane, was found dead in Johannesburg.",
+        "image_search_query": "South African fitness influencer found dead South Africa"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why Does It Matter",
+        "text": "Mpisane was a fitness influencer and reality TV star with over 2.4 million followers on Instagram.",
+        "image_search_query": "South African fitness influencer details South Africa"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-25T19:26:38+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-26/75e52bf72b46c732/video.mp4"
 }
