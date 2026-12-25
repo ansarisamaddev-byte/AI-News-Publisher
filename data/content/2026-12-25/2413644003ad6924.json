@@ -1,0 +1,63 @@
+{
+    "news_id": "2413644003ad6924",
+    "country": "KENYA",
+    "main_subject": {
+        "name": "Kosovo",
+        "type": "place",
+        "image_search_query": "Kosovo"
+    },
+    "classification": {
+        "country": "KENYA",
+        "category": "technology",
+        "subcategory": "informal settlements",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Nairobi, Kenya",
+        "tags": [
+            "informal settlements",
+            "Kenya",
+            "Kosovo"
+        ],
+        "classification_reason": "The article is about a place called Kosovo, which is not a country but a settlement in Kenya.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Kosovo: A Hidden Church Community in Nairobi",
+        "caption": "A hidden church community in Nairobi, Kenya, faces demolition threats as the national government reconstructs the roundabout.",
+        "hashtags": [
+            "#informalsettlements",
+            "#Kenya",
+            "#Kosovo"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Kosovo: A Hidden Church Community in Nairobi",
+                "text": "A hidden church community in Nairobi, Kenya, faces demolition threats as the national government reconstructs the roundabout.",
+                "image_search_query": "Kosovo"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Roundabout",
+                "text": "The roundabout lies on one of Nairobi's busiest roads, Waiyaki Way, with a red dirt path cutting through the center.",
+                "image_search_query": "Nairobi, Kenya, roundabout"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "The Churches",
+                "text": "About 50 churches are located on the roundabout, each with its own music and services.",
+                "image_search_query": "Nairobi, Kenya, churches"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T00:09:13+00:00"
+}

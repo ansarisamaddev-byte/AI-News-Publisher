@@ -1,0 +1,60 @@
+{
+    "news_id": "1a50a51f4c0107d9",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Russia",
+        "type": "other",
+        "image_search_query": "Russia"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "technology",
+        "subcategory": "other",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Russia",
+        "tags": [
+            "Russia"
+        ],
+        "classification_reason": "Russia is the central subject of the article, focusing on its actions and reactions to the ceasefire.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Russia's Response to Christmas Truce Ceasefire",
+        "caption": "Russia's actions and reactions following the Christmas truce ceasefire.",
+        "hashtags": [
+            "#Russia",
+            "#ChristmasCeasefire"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Russia's Response to Christmas Truce Ceasefire",
+                "text": "Russia's actions and reactions following the Christmas truce ceasefire.",
+                "image_search_query": "Russia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Russia's Actions",
+                "text": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.",
+                "image_search_query": "Russia invasion Ukraine"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Russia's Reactions",
+                "text": "Russia accused Ukraine of repeated violations of the ceasefire, while Ukraine accused Russia of over 500 violations.",
+                "image_search_query": "Russia Ukraine ceasefire violations"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T21:14:34+00:00"
+}
