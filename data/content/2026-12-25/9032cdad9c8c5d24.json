@@ -62,5 +62,9 @@
   "published_at": "2026-12-24T19:30:36+00:00",
   "image_done": true,
   "video_done": true,
-  "video_path": "2026-12-25/9032cdad9c8c5d24/video.mp4"
+  "video_path": "2026-12-25/9032cdad9c8c5d24/video.mp4",
+  "youtube_done": true,
+  "youtube_video_id": "TExS_G094Hs",
+  "youtube_url": "https://www.youtube.com/watch?v=TExS_G094Hs",
+  "youtube_uploaded_at": "2026-12-25T06:59:47.993561+00:00"
 }
