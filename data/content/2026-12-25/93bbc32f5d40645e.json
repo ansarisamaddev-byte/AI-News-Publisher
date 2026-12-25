@@ -1,0 +1,64 @@
+{
+    "news_id": "93bbc32f5d40645e",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Ukrainians",
+        "type": "person",
+        "image_search_query": "Ukrainians"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Sumy",
+        "tags": [
+            "Ukrainians",
+            "Christmas ceasefire",
+            "silence",
+            "war-weary"
+        ],
+        "classification_reason": "The article focuses on the impact of the Christmas ceasefire on Ukrainian civilians, particularly those who have lost loved ones in the war.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Ukrainians Fear the Silence: Christmas Truce Brings Unease",
+        "caption": "Ukrainian civilians fear the lull in shelling after the Christmas ceasefire.",
+        "hashtags": [
+            "#Ukrainians",
+            "#ChristmasTruce",
+            "#Silence"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Ukrainians Fear the Silence: Christmas Truce Brings Unease",
+                "text": "Ukrainian civilians fear the lull in shelling after the Christmas ceasefire.",
+                "image_search_query": "Ukrainians"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Christmas Truce",
+                "text": "The first day of a two-day Christmas truce brings uneasy calm to the city of Sumy.",
+                "image_search_query": "Christmas truce in Sumy India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Civilians",
+                "text": "The ceasefire brings little reprieve for the war-weary city of Sumy, with Ukrainian civilians fearing the lull in shelling.",
+                "image_search_query": "Impact on Ukrainian civilians India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T19:53:56+00:00"
+}

@@ -1,0 +1,62 @@
+{
+    "news_id": "c3485574c9b7bab6",
+    "country": "US",
+    "main_subject": {
+        "name": "Nasa",
+        "type": "organization",
+        "image_search_query": "Nasa"
+    },
+    "classification": {
+        "country": "US",
+        "category": "science",
+        "subcategory": "astronomy and space exploration",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "astronomy",
+            "space exploration",
+            "Nasa"
+        ],
+        "classification_reason": "The article is about Nasa sharing an image of a Christmas tree star cluster, which is a scientific discovery.",
+        "selected_channels": [
+            "science-news"
+        ]
+    },
+    "content": {
+        "title": "Nasa Shares Image of 'Christmas Tree' Star Cluster",
+        "caption": "Nasa releases an image of a Christmas tree-shaped star cluster, revealing interstellar gas and dust.",
+        "hashtags": [
+            "#Nasa",
+            "#ChristmasTreeStarCluster"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Nasa Shares Image of 'Christmas Tree' Star Cluster",
+                "text": "Nasa releases an image of a Christmas tree-shaped star cluster, revealing interstellar gas and dust.",
+                "image_search_query": "Nasa"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The Christmas tree-shaped star cluster is about 2,500 light-years from Earth and is part of the Milky Way galaxy.",
+                "image_search_query": "Christmas tree star cluster Milky Way galaxy United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Details",
+                "text": "The stars resemble blue and pink twinkling ornaments and shine through a gas and dust cloud.",
+                "image_search_query": "Christmas tree star cluster stars United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T14:22:48+00:00"
+}
