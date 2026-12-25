@@ -1,64 +1,67 @@
 {
-    "news_id": "ff72cc7bca685daa",
+  "news_id": "ff72cc7bca685daa",
+  "country": "SOUTH AFRICA",
+  "main_subject": {
+    "name": "Rutendo Matinyarare",
+    "type": "person",
+    "image_search_query": "Rutendo Matinyarare"
+  },
+  "classification": {
     "country": "SOUTH AFRICA",
-    "main_subject": {
-        "name": "Rutendo Matinyarare",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "political activist",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "South Africa",
+    "tags": [
+      "Zimbabwean anti-sanctions activist",
+      "political activist",
+      "gun violence",
+      "sanctions"
+    ],
+    "classification_reason": "The article is primarily about Rutendo Matinyarare, a prominent Zimbabwean anti-sanctions activist who was killed in South Africa.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
+    "caption": "A Zimbabwean anti-sanctions activist was killed in South Africa, sparking a double murder inquiry.",
+    "hashtags": [
+      "#ZimbabweanAntiSanctions",
+      "#RutendoMatinyarare",
+      "#SouthAfricaMurder"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
+        "text": "A Zimbabwean anti-sanctions activist was killed in South Africa, sparking a double murder inquiry.",
         "image_search_query": "Rutendo Matinyarare"
-    },
-    "classification": {
-        "country": "SOUTH AFRICA",
-        "category": "politics",
-        "subcategory": "political activist",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "South Africa",
-        "tags": [
-            "Zimbabwean anti-sanctions activist",
-            "political activist",
-            "gun violence",
-            "sanctions"
-        ],
-        "classification_reason": "The article is primarily about Rutendo Matinyarare, a prominent Zimbabwean anti-sanctions activist who was killed in South Africa.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
-        "caption": "A Zimbabwean anti-sanctions activist was killed in South Africa, sparking a double murder inquiry.",
-        "hashtags": [
-            "#ZimbabweanAntiSanctions",
-            "#RutendoMatinyarare",
-            "#SouthAfricaMurder"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
-                "text": "A Zimbabwean anti-sanctions activist was killed in South Africa, sparking a double murder inquiry.",
-                "image_search_query": "Rutendo Matinyarare"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "Rutendo Matinyarare, a prominent Zimbabwean anti-sanctions activist, was shot dead alongside another man near the capital, Pretoria.",
-                "image_search_query": "South African police murder inquiry South Africa"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter",
-                "text": "Matinyarare was critical of Zimbabwe's president of late and had campaigned against sanctions, which were imposed on the country in the early 2000s.",
-                "image_search_query": "Rutendo Matinyarare's campaign South Africa"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T12:35:23+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "Rutendo Matinyarare, a prominent Zimbabwean anti-sanctions activist, was shot dead alongside another man near the capital, Pretoria.",
+        "image_search_query": "South African police murder inquiry South Africa"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter",
+        "text": "Matinyarare was critical of Zimbabwe's president of late and had campaigned against sanctions, which were imposed on the country in the early 2000s.",
+        "image_search_query": "Rutendo Matinyarare's campaign South Africa"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T12:35:23+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-24/ff72cc7bca685daa/video.mp4"
 }

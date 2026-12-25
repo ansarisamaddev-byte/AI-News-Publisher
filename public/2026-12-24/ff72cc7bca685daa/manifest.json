@@ -1,0 +1,75 @@
+{
+  "news_id": "ff72cc7bca685daa",
+  "title": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
+  "main_subject": {
+    "name": "Rutendo Matinyarare",
+    "type": "person",
+    "image_search_query": "Rutendo Matinyarare"
+  },
+  "category": "politics",
+  "tags": [
+    "Zimbabwean anti-sanctions activist",
+    "political activist",
+    "gun violence",
+    "sanctions"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-24T12:35:23+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Zimbabwean anti-sanctions activist Rutendo Matinyarare shot dead in South Africa",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rutendo Matinyarare"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "South African police murder inquiry South Africa"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why does it matter",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Rutendo Matinyarare's campaign South Africa"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}
