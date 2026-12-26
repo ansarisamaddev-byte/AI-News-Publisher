@@ -1,0 +1,61 @@
+{
+    "news_id": "3fcff874eb77be04",
+    "country": "GERMANY",
+    "main_subject": {
+        "name": "Helmut Kohl",
+        "type": "person",
+        "image_search_query": "Helmut Kohl"
+    },
+    "classification": {
+        "country": "GERMANY",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "politician",
+            "Helmut Kohl"
+        ],
+        "classification_reason": "Helmut Kohl was a prominent German politician and Chancellor who played a significant role in the 1989 fall of the Berlin Wall.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "The Fall of the Berlin Wall: A Turning Point in International Affairs",
+        "caption": "Helmut Kohl, the German Chancellor who played a crucial role in the 1989 fall of the Berlin Wall, is remembered as a key figure in international affairs.",
+        "hashtags": [
+            "#HelmutKohl",
+            "#BerlinWallFall"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "The Fall of the Berlin Wall: A Turning Point in",
+                "text": "Helmut Kohl, the German Chancellor who played a crucial role in the 1989 fall of the Berlin Wall, is remembered as a key figure in international affairs.",
+                "image_search_query": "Helmut Kohl"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Fall of the Berlin Wall",
+                "text": "The fall of the Berlin Wall in 1989 was a turning point in international affairs, and Helmut Kohl played a crucial role in this event.",
+                "image_search_query": "Berlin Wall, Helmut Kohl Germany"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Key Facts",
+                "text": "Helmut Kohl was a prominent German politician and Chancellor who led the country through the 1989 fall of the Berlin Wall.",
+                "image_search_query": "Helmut Kohl, Berlin Wall Germany"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T00:02:53+00:00"
+}
