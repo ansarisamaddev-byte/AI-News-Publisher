@@ -1,0 +1,63 @@
+{
+    "news_id": "b4b7d56e693152fe",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "India",
+        "type": "other",
+        "image_search_query": "India"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "social media",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "social media",
+            "memes",
+            "politics",
+            "internet"
+        ],
+        "classification_reason": "The article primarily discusses the Indian internet and its impact on politics, popular culture, and social media trends in 2026.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "India's Social Media Landscape in 2026",
+        "caption": "This article explores the key social media trends and events that defined the Indian internet in 2026, including memes, personalities, and moments that shaped how Indians engaged with politics, popular culture, and much else.",
+        "hashtags": [
+            "#IndiaSocialMedia",
+            "#2026SocialMedia"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "India's Social Media Landscape in 2026",
+                "text": "This article explores the key social media trends and events that defined the Indian internet in 2026, including memes, personalities, and moments that shaped how Indians engaged with politics, popular culture, and much else.",
+                "image_search_query": "India"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Memes and Social Media Trends",
+                "text": "The year began with a wave of nostalgia-driven trends and retro filters. What followed were viral moments from parliament, cinema, sport, and even the country's most unassuming street corners.",
+                "image_search_query": "memes, social media trends, 2026 India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impactful Moments",
+                "text": "The 'memefication' of political discourse, including the 'clock it' and 'rizz' slang, and the rise of 'teri chachi thodayi hai' as a meme for teasing overly protective friends.",
+                "image_search_query": "impactful moments, 2026 India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T02:46:24+00:00"
+}
