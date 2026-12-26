@@ -1,67 +1,70 @@
 {
-    "news_id": "133392b9d0b4e85b",
+  "news_id": "133392b9d0b4e85b",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Pope Leo XIV",
+    "type": "person",
+    "image_search_query": "Pope Leo XIV"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Pope Leo XIV",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "religious",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "religious",
+      "Pope",
+      "Christmas",
+      "Ukraine",
+      "Gaza",
+      "Sudan"
+    ],
+    "classification_reason": "The article is about Pope Leo XIV's Christmas blessing and his remarks on the darkness and suffering of children in various locations.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Pope Leo XIV Prays for Children in Ukraine, Gaza and Sudan",
+    "caption": "Pope Leo XIV speaks about the darkness of ongoing conflicts and the suffering of children in Gaza, Ukraine and Sudan.",
+    "hashtags": [
+      "#PopeLeo",
+      "#ChristmasBlessing",
+      "#Darkness",
+      "#Children"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Pope Leo XIV Prays for Children in Ukraine, Gaza and",
+        "text": "Pope Leo XIV speaks about the darkness of ongoing conflicts and the suffering of children in Gaza, Ukraine and Sudan.",
         "image_search_query": "Pope Leo XIV"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "technology",
-        "subcategory": "religious",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "religious",
-            "Pope",
-            "Christmas",
-            "Ukraine",
-            "Gaza",
-            "Sudan"
-        ],
-        "classification_reason": "The article is about Pope Leo XIV's Christmas blessing and his remarks on the darkness and suffering of children in various locations.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Pope Leo XIV Prays for Children in Ukraine, Gaza and Sudan",
-        "caption": "Pope Leo XIV speaks about the darkness of ongoing conflicts and the suffering of children in Gaza, Ukraine and Sudan.",
-        "hashtags": [
-            "#PopeLeo",
-            "#ChristmasBlessing",
-            "#Darkness",
-            "#Children"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Pope Leo XIV Prays for Children in Ukraine, Gaza and",
-                "text": "Pope Leo XIV speaks about the darkness of ongoing conflicts and the suffering of children in Gaza, Ukraine and Sudan.",
-                "image_search_query": "Pope Leo XIV"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Darkness and Suffering",
-                "text": "Pope Leo XIV highlights the darkness of youth violence, societal greed, loneliness, and homelessness.",
-                "image_search_query": "Pope Leo XIV speaking India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Children in Gaza",
-                "text": "Pope Leo XIV speaks about the suffering of children in Gaza, including displacement, lack of shelter, and recent flooding.",
-                "image_search_query": "Pope Leo XIV praying in Gaza India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T16:09:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Darkness and Suffering",
+        "text": "Pope Leo XIV highlights the darkness of youth violence, societal greed, loneliness, and homelessness.",
+        "image_search_query": "Pope Leo XIV speaking India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Children in Gaza",
+        "text": "Pope Leo XIV speaks about the suffering of children in Gaza, including displacement, lack of shelter, and recent flooding.",
+        "image_search_query": "Pope Leo XIV praying in Gaza India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-25T16:09:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-25/133392b9d0b4e85b/video.mp4"
 }
