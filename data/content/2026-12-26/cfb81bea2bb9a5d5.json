@@ -1,61 +1,64 @@
 {
-    "news_id": "cfb81bea2bb9a5d5",
+  "news_id": "cfb81bea2bb9a5d5",
+  "country": "JAPAN",
+  "main_subject": {
+    "name": "Shinjiro Koizumi",
+    "type": "person",
+    "image_search_query": "Shinjiro Koizumi"
+  },
+  "classification": {
     "country": "JAPAN",
-    "main_subject": {
-        "name": "Shinjiro Koizumi",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "defense",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Japan",
+    "tags": [
+      "Japanese politician",
+      "defense minister"
+    ],
+    "classification_reason": "Shinjiro Koizumi is the defense minister of Japan and the main subject of the article.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Japan's Defense Minister Admits Failures",
+    "caption": "Shinjiro Koizumi, Japan's defense minister, acknowledges failures in handling the death of a soldier during a training session.",
+    "hashtags": [
+      "#JapanDefense",
+      "#ShinjiroKoizumi"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Japan's Defense Minister Admits Failures",
+        "text": "Shinjiro Koizumi, Japan's defense minister, acknowledges failures in handling the death of a soldier during a training session.",
         "image_search_query": "Shinjiro Koizumi"
-    },
-    "classification": {
-        "country": "JAPAN",
-        "category": "politics",
-        "subcategory": "defense",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Japan",
-        "tags": [
-            "Japanese politician",
-            "defense minister"
-        ],
-        "classification_reason": "Shinjiro Koizumi is the defense minister of Japan and the main subject of the article.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Japan's Defense Minister Admits Failures",
-        "caption": "Shinjiro Koizumi, Japan's defense minister, acknowledges failures in handling the death of a soldier during a training session.",
-        "hashtags": [
-            "#JapanDefense",
-            "#ShinjiroKoizumi"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Japan's Defense Minister Admits Failures",
-                "text": "Shinjiro Koizumi, Japan's defense minister, acknowledges failures in handling the death of a soldier during a training session.",
-                "image_search_query": "Shinjiro Koizumi"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Incident",
-                "text": "A young soldier allegedly beaten to death during a training session shocked Japan.",
-                "image_search_query": "young soldier beaten to death training session Japan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Investigation",
-                "text": "Five people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September.",
-                "image_search_query": "five people arrested arrested Japan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T05:10:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Incident",
+        "text": "A young soldier allegedly beaten to death during a training session shocked Japan.",
+        "image_search_query": "young soldier beaten to death training session Japan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Investigation",
+        "text": "Five people have been arrested since the officer was allegedly beaten to death in the mountains of Matsumoto city in central Japan in September.",
+        "image_search_query": "five people arrested arrested Japan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T05:10:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-26/cfb81bea2bb9a5d5/video.mp4"
 }
