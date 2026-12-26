@@ -1,63 +1,66 @@
 {
-    "news_id": "59b51fad02ca6d22",
+  "news_id": "59b51fad02ca6d22",
+  "country": "PAKISTAN",
+  "main_subject": {
+    "name": "Al Jazeera",
+    "type": "company",
+    "image_search_query": "Al Jazeera"
+  },
+  "classification": {
     "country": "PAKISTAN",
-    "main_subject": {
-        "name": "Al Jazeera",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "media",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Pakistan",
+    "tags": [
+      "Al Jazeera",
+      "Pakistan",
+      "media censorship"
+    ],
+    "classification_reason": "The article is about Al Jazeera's operations being banned in Pakistan due to its coverage of a militant attack, which is a significant event in the media industry.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Al Jazeera Network Banned from Operating in Pakistan",
+    "caption": "Al Jazeera's operations are suspended in Pakistan due to its coverage of a militant attack.",
+    "hashtags": [
+      "#Al Jazeera",
+      "#Pakistan",
+      "#media censorship"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Al Jazeera Network Banned from Operating in Pakistan",
+        "text": "Al Jazeera's operations are suspended in Pakistan due to its coverage of a militant attack.",
         "image_search_query": "Al Jazeera"
-    },
-    "classification": {
-        "country": "PAKISTAN",
-        "category": "technology",
-        "subcategory": "media",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Pakistan",
-        "tags": [
-            "Al Jazeera",
-            "Pakistan",
-            "media censorship"
-        ],
-        "classification_reason": "The article is about Al Jazeera's operations being banned in Pakistan due to its coverage of a militant attack, which is a significant event in the media industry.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Al Jazeera Network Banned from Operating in Pakistan",
-        "caption": "Al Jazeera's operations are suspended in Pakistan due to its coverage of a militant attack.",
-        "hashtags": [
-            "#Al Jazeera",
-            "#Pakistan",
-            "#media censorship"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Al Jazeera Network Banned from Operating in Pakistan",
-                "text": "Al Jazeera's operations are suspended in Pakistan due to its coverage of a militant attack.",
-                "image_search_query": "Al Jazeera"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Reason for Ban",
-                "text": "Al Jazeera's operations are banned in Pakistan due to its coverage of a militant attack.",
-                "image_search_query": "Al Jazeera coverage of militant attack Pakistan"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The ban has significant implications for Al Jazeera's operations in Pakistan.",
-                "image_search_query": "Al Jazeera operations impacted Pakistan"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T07:05:51+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Reason for Ban",
+        "text": "Al Jazeera's operations are banned in Pakistan due to its coverage of a militant attack.",
+        "image_search_query": "Al Jazeera coverage of militant attack Pakistan"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The ban has significant implications for Al Jazeera's operations in Pakistan.",
+        "image_search_query": "Al Jazeera operations impacted Pakistan"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T07:05:51+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-26/59b51fad02ca6d22/video.mp4"
 }
