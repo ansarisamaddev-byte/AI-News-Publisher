@@ -1,65 +1,68 @@
 {
-    "news_id": "458577b4eab5d0f2",
+  "news_id": "458577b4eab5d0f2",
+  "country": "BANGLADESH",
+  "main_subject": {
+    "name": "Sheikh Hasina",
+    "type": "person",
+    "image_search_query": "Sheikh Hasina"
+  },
+  "classification": {
     "country": "BANGLADESH",
-    "main_subject": {
-        "name": "Sheikh Hasina",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "political events",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Bangladesh",
+    "tags": [
+      "Bangladesh",
+      "Sheikh Hasina",
+      "protests",
+      "return",
+      "politics"
+    ],
+    "classification_reason": "Sheikh Hasina is the main subject of the article, focusing on her planned return to Bangladesh and the protests against her.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Bangladesh protests intensify ahead of ex-PM's planned return",
+    "caption": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina block major roads ahead of her planned return to the country.",
+    "hashtags": [
+      "#BangladeshProtests",
+      "#SheikhHasina",
+      "#ReturnToBangladesh"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Bangladesh protests intensify ahead of ex-PM's planned return",
+        "text": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina block major roads ahead of her planned return to the country.",
         "image_search_query": "Sheikh Hasina"
-    },
-    "classification": {
-        "country": "BANGLADESH",
-        "category": "politics",
-        "subcategory": "political events",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Bangladesh",
-        "tags": [
-            "Bangladesh",
-            "Sheikh Hasina",
-            "protests",
-            "return",
-            "politics"
-        ],
-        "classification_reason": "Sheikh Hasina is the main subject of the article, focusing on her planned return to Bangladesh and the protests against her.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Bangladesh protests intensify ahead of ex-PM's planned return",
-        "caption": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina block major roads ahead of her planned return to the country.",
-        "hashtags": [
-            "#BangladeshProtests",
-            "#SheikhHasina",
-            "#ReturnToBangladesh"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Bangladesh protests intensify ahead of ex-PM's planned return",
-                "text": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina block major roads ahead of her planned return to the country.",
-                "image_search_query": "Sheikh Hasina"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Protests and Blockades",
-                "text": "Thousands of supporters of ousted Prime Minister Sheikh Hasina block major roads ahead of her planned return.",
-                "image_search_query": "protests in Bangladesh"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Bangladesh",
-                "text": "The protests have escalated tensions in the Benapole area, leading to clashes and injuries.",
-                "image_search_query": "clashes in Bangladesh"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T16:14:23+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Protests and Blockades",
+        "text": "Thousands of supporters of ousted Prime Minister Sheikh Hasina block major roads ahead of her planned return.",
+        "image_search_query": "protests in Bangladesh"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Bangladesh",
+        "text": "The protests have escalated tensions in the Benapole area, leading to clashes and injuries.",
+        "image_search_query": "clashes in Bangladesh"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T16:14:23+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-26/458577b4eab5d0f2/video.mp4"
 }

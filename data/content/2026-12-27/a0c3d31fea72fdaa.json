@@ -1,64 +1,67 @@
 {
-    "news_id": "a0c3d31fea72fdaa",
+  "news_id": "a0c3d31fea72fdaa",
+  "country": "NIGERIA",
+  "main_subject": {
+    "name": "Nigeria",
+    "type": "other",
+    "image_search_query": "Nigeria"
+  },
+  "classification": {
     "country": "NIGERIA",
-    "main_subject": {
-        "name": "Nigeria",
-        "type": "other",
+    "category": "business",
+    "subcategory": "crisis management",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "Nigeria",
+    "tags": [
+      "crisis management",
+      "food distribution",
+      "Christmas gifts",
+      "crowd crush"
+    ],
+    "classification_reason": "The article discusses multiple incidents of crowd crushes and food distribution events in Nigeria, highlighting the country's crisis management challenges.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Nigeria Faces Crisis as 21 People Die in Food and Christmas Gift Distribution Crowds",
+    "caption": "Nigeria is grappling with a series of tragic crowd crush incidents, with 21 people killed and several injured in food and Christmas gift distribution events.",
+    "hashtags": [
+      "#NigeriaCrisis",
+      "#FoodDistributionCrisis",
+      "#ChristmasGiftsCrisis"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Nigeria Faces Crisis as 21 People Die in Food and",
+        "text": "Nigeria is grappling with a series of tragic crowd crush incidents, with 21 people killed and several injured in food and Christmas gift distribution events.",
         "image_search_query": "Nigeria"
-    },
-    "classification": {
-        "country": "NIGERIA",
-        "category": "business",
-        "subcategory": "crisis management",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "Nigeria",
-        "tags": [
-            "crisis management",
-            "food distribution",
-            "Christmas gifts",
-            "crowd crush"
-        ],
-        "classification_reason": "The article discusses multiple incidents of crowd crushes and food distribution events in Nigeria, highlighting the country's crisis management challenges.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Nigeria Faces Crisis as 21 People Die in Food and Christmas Gift Distribution Crowds",
-        "caption": "Nigeria is grappling with a series of tragic crowd crush incidents, with 21 people killed and several injured in food and Christmas gift distribution events.",
-        "hashtags": [
-            "#NigeriaCrisis",
-            "#FoodDistributionCrisis",
-            "#ChristmasGiftsCrisis"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Nigeria Faces Crisis as 21 People Die in Food and",
-                "text": "Nigeria is grappling with a series of tragic crowd crush incidents, with 21 people killed and several injured in food and Christmas gift distribution events.",
-                "image_search_query": "Nigeria"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Incidents",
-                "text": "Multiple incidents of crowd crushes and food distribution events have occurred in Nigeria.",
-                "image_search_query": "Nigeria food distribution incidents"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Causes",
-                "text": "The incidents are believed to be caused by worsening poverty and rising food prices.",
-                "image_search_query": "Nigeria food distribution causes"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T20:45:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Incidents",
+        "text": "Multiple incidents of crowd crushes and food distribution events have occurred in Nigeria.",
+        "image_search_query": "Nigeria food distribution incidents"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Causes",
+        "text": "The incidents are believed to be caused by worsening poverty and rising food prices.",
+        "image_search_query": "Nigeria food distribution causes"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T20:45:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-27/a0c3d31fea72fdaa/video.mp4"
 }
