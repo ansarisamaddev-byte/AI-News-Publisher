@@ -1,0 +1,61 @@
+{
+    "news_id": "898bbb4544b9be5b",
+    "country": "US",
+    "main_subject": {
+        "name": "Donald Trump",
+        "type": "person",
+        "image_search_query": "Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "president",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "president",
+            "USA"
+        ],
+        "classification_reason": "president of the United States",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "caption": "The escalating tensions between the US and Cuba are driven by the Trump administration's accusations of national security threats and its repeated military threats.",
+        "hashtags": [
+            "#USCubaTensions",
+            "#TensionsHigh"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Why are tensions high between the US and Cuba right",
+                "text": "The escalating tensions between the US and Cuba are driven by the Trump administration's accusations of national security threats and its repeated military threats.",
+                "image_search_query": "Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened?",
+                "text": "The Trump administration accuses Cuba of posing a national security threat to the US and has repeatedly threatened military action.",
+                "image_search_query": "US accusations against Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter?",
+                "text": "The escalating tensions could lead to a military operation targeting Cuba's leadership, potentially triggering a humanitarian crisis.",
+                "image_search_query": "US military intervention in Cuba United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T14:55:53+00:00"
+}
