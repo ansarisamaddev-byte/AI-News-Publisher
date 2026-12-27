@@ -1,0 +1,63 @@
+{
+    "news_id": "ca00577a794f4e33",
+    "country": "TURKEY",
+    "main_subject": {
+        "name": "Turkey",
+        "type": "other",
+        "image_search_query": "Turkey"
+    },
+    "classification": {
+        "country": "TURKEY",
+        "category": "politics",
+        "subcategory": "relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Turkey",
+        "tags": [
+            "Turkey",
+            "relations",
+            "Israel"
+        ],
+        "classification_reason": "Turkey's relations with Israel are central to the article.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Turkey tightens security for Hamas leader over Israel assassination fears",
+        "caption": "Turkey places Hamas leader under protection over fears of an assassination attempt.",
+        "hashtags": [
+            "#Turkey",
+            "#Hamas",
+            "#Israel"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Turkey tightens security for Hamas leader over Israel assassination fears",
+                "text": "Turkey places Hamas leader under protection over fears of an assassination attempt.",
+                "image_search_query": "Turkey"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "Turkey placed Hamas leader under protection over fears of an assassination attempt.",
+                "image_search_query": "Turkey Hamas security"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "Turkey's actions show strained relations between Israel and Turkey.",
+                "image_search_query": "Turkey Israel relations"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T19:03:59+00:00"
+}

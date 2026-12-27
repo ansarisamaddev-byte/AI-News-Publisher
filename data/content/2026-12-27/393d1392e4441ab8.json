@@ -1,0 +1,65 @@
+{
+    "news_id": "393d1392e4441ab8",
+    "country": "CAMEROON",
+    "main_subject": {
+        "name": "Cameroon",
+        "type": "other",
+        "image_search_query": "Cameroon"
+    },
+    "classification": {
+        "country": "CAMEROON",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Africa",
+        "tags": [
+            "crowd",
+            "crush",
+            "stadium",
+            "music"
+        ],
+        "classification_reason": "The article discusses a tragic incident at a stadium concert in Cameroon, highlighting the political and social issues related to the event.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Cameroon: Nine killed in crush at stadium concert",
+        "caption": "A tragic incident at a stadium concert in Cameroon has left nine people dead.",
+        "hashtags": [
+            "#Cameroon",
+            "#crowd",
+            "#stadium",
+            "#concert"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Cameroon: Nine killed in crush at stadium concert",
+                "text": "A tragic incident at a stadium concert in Cameroon has left nine people dead.",
+                "image_search_query": "Cameroon"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "A crowd crush occurred at the Ngoa-Ekelle military stadium in Yaoundé, Cameroon, before a concert by French rapper Tiakola.",
+                "image_search_query": "Cameroon crowd crush"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "The incident highlights the political and social issues surrounding large-scale events and crowd management.",
+                "image_search_query": "Cameroon crowd management"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T07:26:19+00:00"
+}
