@@ -1,64 +1,67 @@
 {
-    "news_id": "536f4fa411ffa1fd",
+  "news_id": "536f4fa411ffa1fd",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Hezbollah",
+    "type": "organization",
+    "image_search_query": "Hezbollah"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Hezbollah",
-        "type": "organization",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Lebanon",
+    "tags": [
+      "Hezbollah",
+      "funeral",
+      "funeral procession",
+      "Hezbollah commander"
+    ],
+    "classification_reason": "The article is about Hezbollah's funeral procession, which is a significant event for the organization.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Hezbollah's Funeral Procession: A Show of Defiance",
+    "caption": "Crowds gather in Lebanon to mourn Hezbollah's top military commander, Bilal Abu Issa, who was assassinated by Israel.",
+    "hashtags": [
+      "Hezbollah funeral",
+      "funeral procession",
+      "Hezbollah commander"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Hezbollah's Funeral Procession: A Show of Defiance",
+        "text": "Crowds gather in Lebanon to mourn Hezbollah's top military commander, Bilal Abu Issa, who was assassinated by Israel.",
         "image_search_query": "Hezbollah"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Lebanon",
-        "tags": [
-            "Hezbollah",
-            "funeral",
-            "funeral procession",
-            "Hezbollah commander"
-        ],
-        "classification_reason": "The article is about Hezbollah's funeral procession, which is a significant event for the organization.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Hezbollah's Funeral Procession: A Show of Defiance",
-        "caption": "Crowds gather in Lebanon to mourn Hezbollah's top military commander, Bilal Abu Issa, who was assassinated by Israel.",
-        "hashtags": [
-            "Hezbollah funeral",
-            "funeral procession",
-            "Hezbollah commander"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Hezbollah's Funeral Procession: A Show of Defiance",
-                "text": "Crowds gather in Lebanon to mourn Hezbollah's top military commander, Bilal Abu Issa, who was assassinated by Israel.",
-                "image_search_query": "Hezbollah"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Hezbollah's Top Military Commander Assassinated",
-                "text": "Israel's military assassinated Hezbollah's top military commander, Bilal Abu Issa, in an air strike.",
-                "image_search_query": "Hezbollah commander assassinated India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Israeli Military's Most Significant Attack",
-                "text": "The IDF's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.",
-                "image_search_query": "Israeli attack on Hezbollah India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T16:40:24+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Hezbollah's Top Military Commander Assassinated",
+        "text": "Israel's military assassinated Hezbollah's top military commander, Bilal Abu Issa, in an air strike.",
+        "image_search_query": "Hezbollah commander assassinated India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Israeli Military's Most Significant Attack",
+        "text": "The IDF's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.",
+        "image_search_query": "Israeli attack on Hezbollah India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T16:40:24+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-27/536f4fa411ffa1fd/video.mp4"
 }

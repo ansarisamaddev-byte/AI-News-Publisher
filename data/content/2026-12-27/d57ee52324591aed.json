@@ -1,61 +1,64 @@
 {
-    "news_id": "d57ee52324591aed",
+  "news_id": "d57ee52324591aed",
+  "country": "FRANCE",
+  "main_subject": {
+    "name": "BHV Marais",
+    "type": "company",
+    "image_search_query": "BHV Marais"
+  },
+  "classification": {
     "country": "FRANCE",
-    "main_subject": {
-        "name": "BHV Marais",
-        "type": "company",
+    "category": "business",
+    "subcategory": "retail",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Paris",
+    "tags": [
+      "department store",
+      "retail"
+    ],
+    "classification_reason": "BHV Marais is a famous Parisian department store that has been in operation for 170 years.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "BHV Marais Department Store Closes After 170 Years of Operation",
+    "caption": "The iconic Parisian department store BHV Marais is closing its doors after 170 years of operation.",
+    "hashtags": [
+      "#BHVMarais",
+      "#ParisDepartmentStore"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "BHV Marais Department Store Closes After 170 Years of Operation",
+        "text": "The iconic Parisian department store BHV Marais is closing its doors after 170 years of operation.",
         "image_search_query": "BHV Marais"
-    },
-    "classification": {
-        "country": "FRANCE",
-        "category": "business",
-        "subcategory": "retail",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Paris",
-        "tags": [
-            "department store",
-            "retail"
-        ],
-        "classification_reason": "BHV Marais is a famous Parisian department store that has been in operation for 170 years.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "BHV Marais Department Store Closes After 170 Years of Operation",
-        "caption": "The iconic Parisian department store BHV Marais is closing its doors after 170 years of operation.",
-        "hashtags": [
-            "#BHVMarais",
-            "#ParisDepartmentStore"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "BHV Marais Department Store Closes After 170 Years of Operation",
-                "text": "The iconic Parisian department store BHV Marais is closing its doors after 170 years of operation.",
-                "image_search_query": "BHV Marais"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "BHV Marais History",
-                "text": "BHV Marais, founded in 1856, is one of the most famous department stores in Paris.",
-                "image_search_query": "BHV Marais history France"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "BHV Marais Closing",
-                "text": "BHV Marais will close on Sunday at 19:00 local time (18:00 GMT).",
-                "image_search_query": "BHV Marais closing France"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T16:09:39+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "BHV Marais History",
+        "text": "BHV Marais, founded in 1856, is one of the most famous department stores in Paris.",
+        "image_search_query": "BHV Marais history France"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "BHV Marais Closing",
+        "text": "BHV Marais will close on Sunday at 19:00 local time (18:00 GMT).",
+        "image_search_query": "BHV Marais closing France"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T16:09:39+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-27/d57ee52324591aed/video.mp4"
 }

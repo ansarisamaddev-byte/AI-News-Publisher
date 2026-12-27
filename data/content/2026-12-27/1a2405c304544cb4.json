@@ -1,60 +1,63 @@
 {
-    "news_id": "1a2405c304544cb4",
+  "news_id": "1a2405c304544cb4",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Gadi Eisenkot",
+    "type": "person",
+    "image_search_query": "Gadi Eisenkot"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Gadi Eisenkot",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Israel",
+    "tags": [
+      "Israeli government"
+    ],
+    "classification_reason": "Israeli Prime Minister",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Israeli Prime Minister Gadi Eisenkot Announces New Government",
+    "caption": "Gadi Eisenkot, the new Israeli Prime Minister, has announced a new government.",
+    "hashtags": [
+      "#IsraeliPrimeMinister",
+      "#GadiEisenkot"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Israeli Prime Minister Gadi Eisenkot Announces New Government",
+        "text": "Gadi Eisenkot, the new Israeli Prime Minister, has announced a new government.",
         "image_search_query": "Gadi Eisenkot"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Israel",
-        "tags": [
-            "Israeli government"
-        ],
-        "classification_reason": "Israeli Prime Minister",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Israeli Prime Minister Gadi Eisenkot Announces New Government",
-        "caption": "Gadi Eisenkot, the new Israeli Prime Minister, has announced a new government.",
-        "hashtags": [
-            "#IsraeliPrimeMinister",
-            "#GadiEisenkot"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Israeli Prime Minister Gadi Eisenkot Announces New Government",
-                "text": "Gadi Eisenkot, the new Israeli Prime Minister, has announced a new government.",
-                "image_search_query": "Gadi Eisenkot"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Anti-government Protests",
-                "text": "Anti-government protests have been ongoing in Tel Aviv.",
-                "image_search_query": "Anti-government protests Tel Aviv Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "New Government",
-                "text": "Gadi Eisenkot has announced a new government.",
-                "image_search_query": "Gadi Eisenkot new government Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T07:58:57+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Anti-government Protests",
+        "text": "Anti-government protests have been ongoing in Tel Aviv.",
+        "image_search_query": "Anti-government protests Tel Aviv Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "New Government",
+        "text": "Gadi Eisenkot has announced a new government.",
+        "image_search_query": "Gadi Eisenkot new government Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T07:58:57+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-27/1a2405c304544cb4/video.mp4"
 }

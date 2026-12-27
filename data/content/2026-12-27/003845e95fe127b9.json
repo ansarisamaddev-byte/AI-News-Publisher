@@ -1,64 +1,67 @@
 {
-    "news_id": "003845e95fe127b9",
+  "news_id": "003845e95fe127b9",
+  "country": "BOLIVIA",
+  "main_subject": {
+    "name": "Rodrigo Paz",
+    "type": "person",
+    "image_search_query": "Rodrigo Paz"
+  },
+  "classification": {
     "country": "BOLIVIA",
-    "main_subject": {
-        "name": "Rodrigo Paz",
-        "type": "person",
+    "category": "business",
+    "subcategory": "weather and climate",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "South America",
+    "tags": [
+      "Bolivia",
+      "El Niño",
+      "heatwave",
+      "President"
+    ],
+    "classification_reason": "The article is about the impact of El Niño on weather patterns in Bolivia, specifically the deaths of 13 people due to a heatwave.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Bolivia President Offers ",
+    "caption": "Bolivia President Rodrigo Paz offers condolences and support to families affected by heatwave deaths.",
+    "hashtags": [
+      "#Bolivia",
+      "#RodrigoPaz",
+      "#ElNiño"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Bolivia President Offers",
+        "text": "Bolivia President Rodrigo Paz offers condolences and support to families affected by heatwave deaths.",
         "image_search_query": "Rodrigo Paz"
-    },
-    "classification": {
-        "country": "BOLIVIA",
-        "category": "business",
-        "subcategory": "weather and climate",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "South America",
-        "tags": [
-            "Bolivia",
-            "El Niño",
-            "heatwave",
-            "President"
-        ],
-        "classification_reason": "The article is about the impact of El Niño on weather patterns in Bolivia, specifically the deaths of 13 people due to a heatwave.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Bolivia President Offers ",
-        "caption": "Bolivia President Rodrigo Paz offers condolences and support to families affected by heatwave deaths.",
-        "hashtags": [
-            "#Bolivia",
-            "#RodrigoPaz",
-            "#ElNiño"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Bolivia President Offers",
-                "text": "Bolivia President Rodrigo Paz offers condolences and support to families affected by heatwave deaths.",
-                "image_search_query": "Rodrigo Paz"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Heatwave Deaths",
-                "text": "Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon.",
-                "image_search_query": "heatwave, El Niño, Bolivia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Weather Extremes",
-                "text": "Heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people.",
-                "image_search_query": "heavy rainfall, La Paz, floods Bolivia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T13:34:38+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Heatwave Deaths",
+        "text": "Thirteen people have died as a result of a heatwave in southern Bolivia linked to this year's intense El Niño phenomenon.",
+        "image_search_query": "heatwave, El Niño, Bolivia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Weather Extremes",
+        "text": "Heavy rainfall in the Bolivian capital, La Paz, has caused rivers to overflow, resulting in floods that killed nine people.",
+        "image_search_query": "heavy rainfall, La Paz, floods Bolivia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T13:34:38+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-27/003845e95fe127b9/video.mp4"
 }
