@@ -1,0 +1,63 @@
+{
+    "news_id": "6df4c9ea2c04903b",
+    "country": "NIGERIA",
+    "main_subject": {
+        "name": "Azeez",
+        "type": "person",
+        "image_search_query": "Azeez"
+    },
+    "classification": {
+        "country": "NIGERIA",
+        "category": "business",
+        "subcategory": "finance",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Nigeria",
+        "tags": [
+            "detty december",
+            "economic challenges",
+            "nigerian culture"
+        ],
+        "classification_reason": "The article focuses on how Nigerians are adapting to rising costs of festivities during Detty December, highlighting the challenges faced by young people and the impact on the economy.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "How Nigerians Adapt to Rising Costs of Detty December",
+        "caption": "Nigerians are finding ways to enjoy the month-long festive season without spending money they cannot afford.",
+        "hashtags": [
+            "#dettydecember",
+            "#economicchallenges",
+            "#nigerianculture"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "How Nigerians Adapt to Rising Costs of Detty December",
+                "text": "Nigerians are finding ways to enjoy the month-long festive season without spending money they cannot afford.",
+                "image_search_query": "Azeez"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Rising Costs",
+                "text": "The rising costs of gigs and transport are forcing many young people to rethink how they participate in the party season.",
+                "image_search_query": "rising costs detty december Nigeria"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Nigerian Culture",
+                "text": "The Detty December celebrations are a playful spelling of 'dirty' and describe a season of uninhibited enjoyment.",
+                "image_search_query": "nigerian culture detty december Nigeria"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T00:03:03+00:00"
+}

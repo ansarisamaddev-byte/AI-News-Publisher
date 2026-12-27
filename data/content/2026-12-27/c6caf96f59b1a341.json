@@ -1,0 +1,81 @@
+{
+    "news_id": "c6caf96f59b1a341",
+    "country": "ISRAEL",
+    "main_subject": {
+        "name": "Hezbollah",
+        "type": "organization",
+        "image_search_query": "Hezbollah"
+    },
+    "classification": {
+        "country": "ISRAEL",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Israel",
+        "tags": [
+            "hezbollah",
+            "iraq",
+            "iran",
+            "gaza",
+            "army",
+            "terrorist",
+            "strike",
+            "war",
+            "army",
+            "gaza",
+            "army",
+            "war"
+        ],
+        "classification_reason": "The article discusses significant military operations involving Hezbollah, a Shia Islamist group, and Israel, which is a key player in the conflict.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Hezbollah's Top Military Commander Targeted in Israeli Air Strike",
+        "caption": "Hezbollah's top military commander, Bilal Abu Issa, was killed in an Israeli air strike near Beirut, marking the most significant attack on the group since Gadi Eisenkot became prime minister.",
+        "hashtags": [
+            "#hezbollah",
+            "#iraq",
+            "#iran",
+            "#gaza",
+            "#army",
+            "#terrorist",
+            "#strike",
+            "#war",
+            "#army",
+            "#gaza",
+            "#army",
+            "#war"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Hezbollah's Top Military Commander Targeted in Israeli Air Strike",
+                "text": "Hezbollah's top military commander, Bilal Abu Issa, was killed in an Israeli air strike near Beirut, marking the most significant attack on the group since Gadi Eisenkot became prime minister.",
+                "image_search_query": "Hezbollah"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "Hezbollah is an Iranian-backed Shia Islamist group that has been fighting against Israel since the 1980s. The group has been involved in numerous attacks against Israel, including the recent war against Iran.",
+                "image_search_query": "Hezbollah group attacks against Israel"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "Hezbollah Secretary-General Naim Qassem is second in command to Bilal Abu Issa. The attack was carried out by Israel to remove an immediate threat.",
+                "image_search_query": "Hezbollah attack details Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T00:38:41+00:00"
+}

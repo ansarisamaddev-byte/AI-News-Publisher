@@ -1,0 +1,62 @@
+{
+    "news_id": "173c2179f3844891",
+    "country": "INDONESIA",
+    "main_subject": {
+        "name": "Indonesia",
+        "type": "other",
+        "image_search_query": "Indonesia"
+    },
+    "classification": {
+        "country": "INDONESIA",
+        "category": "science",
+        "subcategory": "earthquakes",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "West Sumatra",
+        "tags": [
+            "earthquake",
+            "landslide"
+        ],
+        "classification_reason": "The article focuses on a natural disaster in Indonesia.",
+        "selected_channels": [
+            "science-news"
+        ]
+    },
+    "content": {
+        "title": "Indonesia: Landslide Captured on CCTV in Mandeh Area",
+        "caption": "CCTV footage shows a landslide in Indonesia's West Sumatra province on Christmas Day, causing power outages and damage to vehicles.",
+        "hashtags": [
+            "#Indonesia",
+            "#landslide",
+            "#CCTV"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Indonesia: Landslide Captured on CCTV in Mandeh Area",
+                "text": "CCTV footage shows a landslide in Indonesia's West Sumatra province on Christmas Day, causing power outages and damage to vehicles.",
+                "image_search_query": "Indonesia"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Event Details",
+                "text": "The event occurred in the Mandeh area, causing power outages and damage to vehicles.",
+                "image_search_query": "Indonesia landslides Mandeh area"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The landslide was confirmed by the National Disaster Management Agency of Indonesia, amid wider flooding and extreme weather alerts across the broader region in the lead-up to Christmas.",
+                "image_search_query": "Indonesia landslides National Disaster Management Agency"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T20:33:37+00:00"
+}

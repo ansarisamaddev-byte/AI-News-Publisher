@@ -1,0 +1,63 @@
+{
+    "news_id": "0893733163d2873a",
+    "country": "UK",
+    "main_subject": {
+        "name": "Jake Kwon",
+        "type": "person",
+        "image_search_query": "Jake Kwon"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "UK",
+        "tags": [
+            "Korean food",
+            "traditional restaurants",
+            "Banchan"
+        ],
+        "classification_reason": "Jake Kwon is the main subject of the article.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Jake Kwon Cooks Korean Side Dishes",
+        "caption": "Jake Kwon tries cooking traditional Korean side dishes to understand why they are essential in every meal.",
+        "hashtags": [
+            "#KoreanFood",
+            "#TraditionalRestaurants",
+            "#Banchan"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Jake Kwon Cooks Korean Side Dishes",
+                "text": "Jake Kwon tries cooking traditional Korean side dishes to understand why they are essential in every meal.",
+                "image_search_query": "Jake Kwon"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Why Banchan is Essential",
+                "text": "Banchan, small shareable side dishes, are considered essential in every traditional Korean meal.",
+                "image_search_query": "Banchan side dishes United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Jake Kwon's Experiment",
+                "text": "Jake Kwon tries cooking and eating Banchan to see how they fit into a meal.",
+                "image_search_query": "Jake Kwon cooking Banchan United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T23:06:43+00:00"
+}

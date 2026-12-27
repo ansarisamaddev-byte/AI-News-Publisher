@@ -1,0 +1,63 @@
+{
+    "news_id": "e986c20bd5d1efc5",
+    "country": "ISRAEL",
+    "main_subject": {
+        "name": "Pro-Netanyahu protesters",
+        "type": "person",
+        "image_search_query": "Pro-Netanyahu protesters"
+    },
+    "classification": {
+        "country": "ISRAEL",
+        "category": "politics",
+        "subcategory": "protests",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "Israel",
+        "tags": [
+            "protests",
+            "Israeli politics",
+            "right-wing protests"
+        ],
+        "classification_reason": "The article focuses on Pro-Netanyahu protesters and their clashes with Israeli police, which is a significant political event in Israel.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Pro-Netanyahu protesters clash with Israeli police",
+        "caption": "Pro-Netanyahu protesters clash with Israeli police in Tel Aviv, resulting in injuries and arrests.",
+        "hashtags": [
+            "#Pro-NetanyahuProtests",
+            "#IsraeliPolice",
+            "#Protests"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Pro-Netanyahu protesters clash with Israeli police",
+                "text": "Pro-Netanyahu protesters clash with Israeli police in Tel Aviv, resulting in injuries and arrests.",
+                "image_search_query": "Pro-Netanyahu protesters"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "Pro-Netanyahu protesters clashed with Israeli police in Tel Aviv, resulting in injuries and arrests.",
+                "image_search_query": "Pro-Netanyahu protesters clash with Israeli police Israel"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "Pro-Netanyahu protests have become increasingly divisive in Israel, with clashes between protesters and police.",
+                "image_search_query": "Pro-Netanyahu protests in Tel Aviv Israel"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T00:40:13+00:00"
+}
