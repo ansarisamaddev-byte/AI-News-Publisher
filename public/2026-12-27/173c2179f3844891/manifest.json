@@ -1,0 +1,73 @@
+{
+  "news_id": "173c2179f3844891",
+  "title": "Indonesia: Landslide Captured on CCTV in Mandeh Area",
+  "main_subject": {
+    "name": "Indonesia",
+    "type": "other",
+    "image_search_query": "Indonesia"
+  },
+  "category": "science",
+  "tags": [
+    "earthquake",
+    "landslide"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T20:33:37+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Indonesia: Landslide Captured on CCTV in Mandeh Area",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Indonesia"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Event Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Indonesia landslides Mandeh area"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Indonesia landslides National Disaster Management Agency"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "scientific research laboratory"
+      }
+    }
+  ]
+}
