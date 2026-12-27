@@ -1,63 +1,66 @@
 {
-    "news_id": "71a67b355a98c127",
+  "news_id": "71a67b355a98c127",
+  "country": "LEBANON",
+  "main_subject": {
+    "name": "Hezbollah",
+    "type": "organization",
+    "image_search_query": "Hezbollah"
+  },
+  "classification": {
     "country": "LEBANON",
-    "main_subject": {
-        "name": "Hezbollah",
-        "type": "organization",
+    "category": "politics",
+    "subcategory": "political unrest",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Lebanon",
+    "tags": [
+      "Lebanon unrest",
+      "Hezbollah protests",
+      "government-Hezbollah conflict"
+    ],
+    "classification_reason": "The article is centered around the ongoing political unrest in Lebanon, with Hezbollah being the main subject.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "caption": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "hashtags": [
+      "#LebanonUnrest",
+      "#HezbollahProtests",
+      "#GovernmentHezbollahConflict"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
         "image_search_query": "Hezbollah"
-    },
-    "classification": {
-        "country": "LEBANON",
-        "category": "politics",
-        "subcategory": "political unrest",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Lebanon",
-        "tags": [
-            "Lebanon unrest",
-            "Hezbollah protests",
-            "government-Hezbollah conflict"
-        ],
-        "classification_reason": "The article is centered around the ongoing political unrest in Lebanon, with Hezbollah being the main subject.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "caption": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-        "hashtags": [
-            "#LebanonUnrest",
-            "#HezbollahProtests",
-            "#GovernmentHezbollahConflict"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-                "text": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-                "image_search_query": "Hezbollah"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant context",
-                "text": "Hezbollah supporters have resumed anti-government protests, blocking roads leading to the airport again.",
-                "image_search_query": "Hezbollah protests blocking roads Lebanon"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important details",
-                "text": "Hezbollah has been blocking roads since Christmas, disrupting holiday travel.",
-                "image_search_query": "Hezbollah blocking roads Lebanon"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T18:27:47+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant context",
+        "text": "Hezbollah supporters have resumed anti-government protests, blocking roads leading to the airport again.",
+        "image_search_query": "Hezbollah protests blocking roads Lebanon"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important details",
+        "text": "Hezbollah has been blocking roads since Christmas, disrupting holiday travel.",
+        "image_search_query": "Hezbollah blocking roads Lebanon"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T18:27:47+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-26/71a67b355a98c127/video.mp4"
 }
