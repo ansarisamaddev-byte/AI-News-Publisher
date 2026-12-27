@@ -1,0 +1,74 @@
+{
+  "news_id": "8201378f02f68fa4",
+  "title": "Lee Yu-ree: The Korean Restaurant Owner Facing Challenges",
+  "main_subject": {
+    "name": "Lee Yu-ree",
+    "type": "person",
+    "image_search_query": "Lee Yu-ree"
+  },
+  "category": "business",
+  "tags": [
+    "restaurant industry",
+    "Korean cuisine",
+    "Korean food"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-26T23:05:52+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Lee Yu-ree: The Korean Restaurant Owner Facing Challenges",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lee Yu-ree"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "The Decision to Run a Korean Restaurant",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Korean restaurant decision South Korea"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Challenges Faced by Lee Yu-ree",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Lee Yu-ree challenges South Korea"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}
