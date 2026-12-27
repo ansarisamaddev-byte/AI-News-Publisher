@@ -1,0 +1,63 @@
+{
+    "news_id": "8201378f02f68fa4",
+    "country": "SOUTH KOREA",
+    "main_subject": {
+        "name": "Lee Yu-ree",
+        "type": "person",
+        "image_search_query": "Lee Yu-ree"
+    },
+    "classification": {
+        "country": "SOUTH KOREA",
+        "category": "business",
+        "subcategory": "restaurant industry",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "South Korea",
+        "tags": [
+            "restaurant industry",
+            "Korean cuisine",
+            "Korean food"
+        ],
+        "classification_reason": "The article focuses on Lee Yu-ree's decision to run a Korean restaurant and the challenges she faces in the industry.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Lee Yu-ree: The Korean Restaurant Owner Facing Challenges",
+        "caption": "Lee Yu-ree, a Korean restaurant owner, faces the challenges of running a traditional Korean restaurant in South Korea.",
+        "hashtags": [
+            "#LeeYuree",
+            "#KoreanRestaurant",
+            "#RestaurantIndustry"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Lee Yu-ree: The Korean Restaurant Owner Facing Challenges",
+                "text": "Lee Yu-ree, a Korean restaurant owner, faces the challenges of running a traditional Korean restaurant in South Korea.",
+                "image_search_query": "Lee Yu-ree"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "The Decision to Run a Korean Restaurant",
+                "text": "Lee Yu-ree, a Korean restaurant owner, decided to run a Korean restaurant in Seoul, South Korea.",
+                "image_search_query": "Korean restaurant decision South Korea"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Challenges Faced by Lee Yu-ree",
+                "text": "Lee Yu-ree faces several challenges in running a Korean restaurant in South Korea, including high costs, difficulty in finding workers, and changing trends in the industry.",
+                "image_search_query": "Lee Yu-ree challenges South Korea"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T23:05:52+00:00"
+}
