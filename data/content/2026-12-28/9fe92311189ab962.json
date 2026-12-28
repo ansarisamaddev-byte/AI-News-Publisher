@@ -1,63 +1,66 @@
 {
-    "news_id": "9fe92311189ab962",
+  "news_id": "9fe92311189ab962",
+  "country": "US",
+  "main_subject": {
+    "name": "Anil Menon and Joshua Kutryk",
+    "type": "person",
+    "image_search_query": "Anil Menon and Joshua Kutryk"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Anil Menon and Joshua Kutryk",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "space exploration",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "astronaut",
+      "spacewalk",
+      "International Space Station"
+    ],
+    "classification_reason": "Two astronauts completed a six-hour spacewalk to fix a faulty pump on the International Space Station.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
+    "caption": "Two astronauts, Anil Menon and Joshua Kutryk, successfully completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
+    "hashtags": [
+      "#astronauts",
+      "#spacewalk",
+      "#spacestation"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
+        "text": "Two astronauts, Anil Menon and Joshua Kutryk, successfully completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
         "image_search_query": "Anil Menon and Joshua Kutryk"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "space exploration",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "astronaut",
-            "spacewalk",
-            "International Space Station"
-        ],
-        "classification_reason": "Two astronauts completed a six-hour spacewalk to fix a faulty pump on the International Space Station.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
-        "caption": "Two astronauts, Anil Menon and Joshua Kutryk, successfully completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
-        "hashtags": [
-            "#astronauts",
-            "#spacewalk",
-            "#spacestation"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
-                "text": "Two astronauts, Anil Menon and Joshua Kutryk, successfully completed a six-hour spacewalk to repair a faulty pump on the International Space Station.",
-                "image_search_query": "Anil Menon and Joshua Kutryk"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Spacewalk Details",
-                "text": "The astronauts spent several hours trying to fix the faulty pump. They previously tried to resolve the issue during a Christmas Eve spacewalk but ran into repeated problems.",
-                "image_search_query": "spacewalk faulty pump International Space Station United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Spacewalk Accomplishments",
-                "text": "In this spacewalk, the astronauts safely removed and stored the faulty pump, and secured the electrical wires to the new pump unit.",
-                "image_search_query": "spacewalk repaired pump International Space Station United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T19:07:14+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Spacewalk Details",
+        "text": "The astronauts spent several hours trying to fix the faulty pump. They previously tried to resolve the issue during a Christmas Eve spacewalk but ran into repeated problems.",
+        "image_search_query": "spacewalk faulty pump International Space Station United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Spacewalk Accomplishments",
+        "text": "In this spacewalk, the astronauts safely removed and stored the faulty pump, and secured the electrical wires to the new pump unit.",
+        "image_search_query": "spacewalk repaired pump International Space Station United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T19:07:14+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-28/9fe92311189ab962/video.mp4"
 }

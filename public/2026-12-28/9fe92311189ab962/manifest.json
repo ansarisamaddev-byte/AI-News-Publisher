@@ -1,0 +1,74 @@
+{
+  "news_id": "9fe92311189ab962",
+  "title": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
+  "main_subject": {
+    "name": "Anil Menon and Joshua Kutryk",
+    "type": "person",
+    "image_search_query": "Anil Menon and Joshua Kutryk"
+  },
+  "category": "technology",
+  "tags": [
+    "astronaut",
+    "spacewalk",
+    "International Space Station"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T19:07:14+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Astronauts Complete Six-Hour Spacewalk to Fix Faulty Pump on ISS",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Anil Menon and Joshua Kutryk"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Spacewalk Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "spacewalk faulty pump International Space Station United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Spacewalk Accomplishments",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "spacewalk repaired pump International Space Station United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}
