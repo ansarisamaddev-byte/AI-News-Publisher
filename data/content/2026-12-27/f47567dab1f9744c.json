@@ -1,0 +1,67 @@
+{
+    "news_id": "f47567dab1f9744c",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "India",
+        "type": "other",
+        "image_search_query": "India"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "environment",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Western Himalayas",
+        "tags": [
+            "El Niño",
+            "snowfall",
+            "avalanches",
+            "landslides",
+            "climate change"
+        ],
+        "classification_reason": "The article discusses the impact of El Niño on snowfall and rainfall in the Western Himalayas, leading to increased risks of avalanches and landslides.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Heavy Snowfall and Rain in Western Himalayas Causing 12 Deaths",
+        "caption": "Heavy snowfall and rain in the Western Himalayas have caused at least 12 deaths due to avalanches and landslides.",
+        "hashtags": [
+            "#ElNiño",
+            "#Himalayas",
+            "#Snowfall",
+            "#Avalanches",
+            "#Landslides"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Heavy Snowfall and Rain in Western Himalayas Causing 12 Deaths",
+                "text": "Heavy snowfall and rain in the Western Himalayas have caused at least 12 deaths due to avalanches and landslides.",
+                "image_search_query": "India"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Causes of Heavy Snowfall",
+                "text": "Heavy snowfall in the Western Himalayas is caused by El Niño, a periodic warming of surface water in the Pacific that affects weather patterns around the globe.",
+                "image_search_query": "El Niño causes heavy snowfall India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on People",
+                "text": "Heavy snowfall has caused at least 12 deaths and travel disruption due to avalanches and landslides in the Western Himalayas.",
+                "image_search_query": "Impact on people India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T18:18:37+00:00"
+}
