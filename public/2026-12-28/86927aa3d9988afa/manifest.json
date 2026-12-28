@@ -1,0 +1,74 @@
+{
+  "news_id": "86927aa3d9988afa",
+  "title": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
+  "main_subject": {
+    "name": "Sheikh Hasina",
+    "type": "person",
+    "image_search_query": "Sheikh Hasina"
+  },
+  "category": "politics",
+  "tags": [
+    "Bangladesh",
+    "democracy",
+    "Hasina"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T10:58:53+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Sheikh Hasina"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Failed Attempt to Return",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Bangladesh death sentence"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Return to Bangladesh",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Sheikh Hasina return Bangladesh"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "parliament government building"
+      }
+    }
+  ]
+}

@@ -1,63 +1,66 @@
 {
-    "news_id": "3f73da3aab01ebd2",
+  "news_id": "3f73da3aab01ebd2",
+  "country": "SERBIA",
+  "main_subject": {
+    "name": "Radomir Saičić",
+    "type": "person",
+    "image_search_query": "Radomir Saičić"
+  },
+  "classification": {
     "country": "SERBIA",
-    "main_subject": {
-        "name": "Radomir Saičić",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "presidential election",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Serbia",
+    "tags": [
+      "presidential election",
+      "student movement",
+      "VuÄiÄ"
+    ],
+    "classification_reason": "The main subject is Radomir Saičić, the candidate of the Student List who secured a significant victory in the presidential election.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Student List Candidate Radomir Saičić Wins Presidential Election",
+    "caption": "Radomir Saičić, candidate of the Student List, secured a decisive victory in Serbia's presidential election.",
+    "hashtags": [
+      "#StudentList",
+      "#Saičić",
+      "#VuiÄ"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Student List Candidate Radomir Saičić Wins Presidential Election",
+        "text": "Radomir Saičić, candidate of the Student List, secured a decisive victory in Serbia's presidential election.",
         "image_search_query": "Radomir Saičić"
-    },
-    "classification": {
-        "country": "SERBIA",
-        "category": "politics",
-        "subcategory": "presidential election",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Serbia",
-        "tags": [
-            "presidential election",
-            "student movement",
-            "VuÄiÄ"
-        ],
-        "classification_reason": "The main subject is Radomir Saičić, the candidate of the Student List who secured a significant victory in the presidential election.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Student List Candidate Radomir Saičić Wins Presidential Election",
-        "caption": "Radomir Saičić, candidate of the Student List, secured a decisive victory in Serbia's presidential election.",
-        "hashtags": [
-            "#StudentList",
-            "#Saičić",
-            "#VuiÄ"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Student List Candidate Radomir Saičić Wins Presidential Election",
-                "text": "Radomir Saičić, candidate of the Student List, secured a decisive victory in Serbia's presidential election.",
-                "image_search_query": "Radomir Saičić"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Key Details",
-                "text": "Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-                "image_search_query": "Serbia's presidential election"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The Student List's victory is seen as a strong mandate for the new government.",
-                "image_search_query": "Serbia's new government"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T21:08:48+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Key Details",
+        "text": "Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "image_search_query": "Serbia's presidential election"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The Student List's victory is seen as a strong mandate for the new government.",
+        "image_search_query": "Serbia's new government"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-27T21:08:48+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-28/3f73da3aab01ebd2/video.mp4"
 }

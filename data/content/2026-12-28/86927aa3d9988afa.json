@@ -1,62 +1,65 @@
 {
-    "news_id": "86927aa3d9988afa",
+  "news_id": "86927aa3d9988afa",
+  "country": "BANGLADESH",
+  "main_subject": {
+    "name": "Sheikh Hasina",
+    "type": "person",
+    "image_search_query": "Sheikh Hasina"
+  },
+  "classification": {
     "country": "BANGLADESH",
-    "main_subject": {
-        "name": "Sheikh Hasina",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "democracy",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "Bangladesh",
+    "tags": [
+      "Bangladesh",
+      "democracy",
+      "Hasina"
+    ],
+    "classification_reason": "Sheikh Hasina is the central figure in the article, facing a death sentence but attempting to return to her country.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
+    "caption": "Sheikh Hasina, Bangladesh's ousted prime minister, returns to her country after a high-stakes attempt to re-enter failed.",
+    "hashtags": [
+      "#HasinaReturn",
+      "#BangladeshDemocracy"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
+        "text": "Sheikh Hasina, Bangladesh's ousted prime minister, returns to her country after a high-stakes attempt to re-enter failed.",
         "image_search_query": "Sheikh Hasina"
-    },
-    "classification": {
-        "country": "BANGLADESH",
-        "category": "politics",
-        "subcategory": "democracy",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "Bangladesh",
-        "tags": [
-            "Bangladesh",
-            "democracy",
-            "Hasina"
-        ],
-        "classification_reason": "Sheikh Hasina is the central figure in the article, facing a death sentence but attempting to return to her country.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
-        "caption": "Sheikh Hasina, Bangladesh's ousted prime minister, returns to her country after a high-stakes attempt to re-enter failed.",
-        "hashtags": [
-            "#HasinaReturn",
-            "#BangladeshDemocracy"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Sheikh Hasina Returns to Bangladesh Amidst Tensions",
-                "text": "Sheikh Hasina, Bangladesh's ousted prime minister, returns to her country after a high-stakes attempt to re-enter failed.",
-                "image_search_query": "Sheikh Hasina"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Failed Attempt to Return",
-                "text": "Sheikh Hasina attempted to re-enter Bangladesh but faced a death sentence and was forced to flee to India.",
-                "image_search_query": "Bangladesh death sentence"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Return to Bangladesh",
-                "text": "Sheikh Hasina returns to Bangladesh after a high-stakes attempt to re-enter failed.",
-                "image_search_query": "Sheikh Hasina return Bangladesh"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T10:58:53+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Failed Attempt to Return",
+        "text": "Sheikh Hasina attempted to re-enter Bangladesh but faced a death sentence and was forced to flee to India.",
+        "image_search_query": "Bangladesh death sentence"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Return to Bangladesh",
+        "text": "Sheikh Hasina returns to Bangladesh after a high-stakes attempt to re-enter failed.",
+        "image_search_query": "Sheikh Hasina return Bangladesh"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T10:58:53+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-28/86927aa3d9988afa/video.mp4"
 }

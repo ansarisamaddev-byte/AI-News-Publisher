@@ -1,61 +1,64 @@
 {
-    "news_id": "3e32b5646a69330d",
+  "news_id": "3e32b5646a69330d",
+  "country": "US",
+  "main_subject": {
+    "name": "Frank Gardner",
+    "type": "person",
+    "image_search_query": "Frank Gardner"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Frank Gardner",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 9,
+    "relevance_score": 9,
+    "region": "US",
+    "tags": [
+      "politics",
+      "US"
+    ],
+    "classification_reason": "Frank Gardner is the main subject of the article, focusing on his commentary on the Trump administration's actions in Cuba.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+    "caption": "Frank Gardner discusses the Trump administration's military strike in Cuba and the context of Cuba's accusations of US military threat.",
+    "hashtags": [
+      "#FrankGardner",
+      "#CubaStrike"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+        "text": "Frank Gardner discusses the Trump administration's military strike in Cuba and the context of Cuba's accusations of US military threat.",
         "image_search_query": "Frank Gardner"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 9,
-        "relevance_score": 9,
-        "region": "US",
-        "tags": [
-            "politics",
-            "US"
-        ],
-        "classification_reason": "Frank Gardner is the main subject of the article, focusing on his commentary on the Trump administration's actions in Cuba.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-        "caption": "Frank Gardner discusses the Trump administration's military strike in Cuba and the context of Cuba's accusations of US military threat.",
-        "hashtags": [
-            "#FrankGardner",
-            "#CubaStrike"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-                "text": "Frank Gardner discusses the Trump administration's military strike in Cuba and the context of Cuba's accusations of US military threat.",
-                "image_search_query": "Frank Gardner"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Trump's military strike in Cuba",
-                "text": "US President Donald Trump announced a military 'precision strike' in Cuba, destroying a military facility and naval shipyard in the Port of Havana.",
-                "image_search_query": "Trump military strike Cuba United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Cuba's accusations of US military threat",
-                "text": "Ahead of the attack, Cuba had accused the US of 'dangerously' presenting the country as a military threat.",
-                "image_search_query": "Cuba accusations US military threat United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T09:35:35+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Trump's military strike in Cuba",
+        "text": "US President Donald Trump announced a military 'precision strike' in Cuba, destroying a military facility and naval shipyard in the Port of Havana.",
+        "image_search_query": "Trump military strike Cuba United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Cuba's accusations of US military threat",
+        "text": "Ahead of the attack, Cuba had accused the US of 'dangerously' presenting the country as a military threat.",
+        "image_search_query": "Cuba accusations US military threat United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T09:35:35+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-28/3e32b5646a69330d/video.mp4"
 }

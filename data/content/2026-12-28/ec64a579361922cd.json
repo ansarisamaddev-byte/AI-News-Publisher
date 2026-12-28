@@ -1,60 +1,63 @@
 {
-    "news_id": "ec64a579361922cd",
+  "news_id": "ec64a579361922cd",
+  "country": "US",
+  "main_subject": {
+    "name": "Havana",
+    "type": "place",
+    "image_search_query": "Havana"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Havana",
-        "type": "place",
+    "category": "technology",
+    "subcategory": "drones",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Havana, Cuba",
+    "tags": [
+      "Cuba, drones, US"
+    ],
+    "classification_reason": "Havana is the central location of the news event.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Witnesses Describe Hearing Drones and Experiencing Explosions in Havana",
+    "caption": "Two people in Havana describe hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
+    "hashtags": [
+      "#HavanaDrones",
+      "#USPrecisionStrike"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Witnesses Describe Hearing Drones and Experiencing Explosions in Havana",
+        "text": "Two people in Havana describe hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
         "image_search_query": "Havana"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "drones",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Havana, Cuba",
-        "tags": [
-            "Cuba, drones, US"
-        ],
-        "classification_reason": "Havana is the central location of the news event.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Witnesses Describe Hearing Drones and Experiencing Explosions in Havana",
-        "caption": "Two people in Havana describe hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
-        "hashtags": [
-            "#HavanaDrones",
-            "#USPrecisionStrike"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Witnesses Describe Hearing Drones and Experiencing Explosions in Havana",
-                "text": "Two people in Havana describe hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
-                "image_search_query": "Havana"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "Two people in Havana described hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
-                "image_search_query": "Havana, Cuba, US, precision strike United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The Cuban government has said the attack violates international law - adding that it was 'completely unjustified'.",
-                "image_search_query": "Havana, Cuba, US, precision strike, international law United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T12:07:00+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "Two people in Havana described hearing and seeing drones after US President Donald Trump said the United States had carried out a 'precision strike' on a Cuban military base.",
+        "image_search_query": "Havana, Cuba, US, precision strike United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The Cuban government has said the attack violates international law - adding that it was 'completely unjustified'.",
+        "image_search_query": "Havana, Cuba, US, precision strike, international law United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T12:07:00+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-28/ec64a579361922cd/video.mp4"
 }

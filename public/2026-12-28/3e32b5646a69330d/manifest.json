@@ -1,0 +1,73 @@
+{
+  "news_id": "3e32b5646a69330d",
+  "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+  "main_subject": {
+    "name": "Frank Gardner",
+    "type": "person",
+    "image_search_query": "Frank Gardner"
+  },
+  "category": "business",
+  "tags": [
+    "politics",
+    "US"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T09:35:35+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Frank Gardner"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Trump's military strike in Cuba",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Trump military strike Cuba United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Cuba's accusations of US military threat",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Cuba accusations US military threat United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}
