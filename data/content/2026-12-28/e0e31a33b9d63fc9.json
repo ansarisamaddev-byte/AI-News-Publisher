@@ -1,0 +1,63 @@
+{
+    "news_id": "e0e31a33b9d63fc9",
+    "country": "US",
+    "main_subject": {
+        "name": "Cuban drone",
+        "type": "product",
+        "image_search_query": "Cuban drone"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "drones",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "drones",
+            "Cuba",
+            "US"
+        ],
+        "classification_reason": "The article is about Cuban drone pictures shared by the US, which is a specific product.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Cuban Drone Pictures Shared by US 'Underwhelming'",
+        "caption": "The Economist's Washington Bureau chief describes the Cuban drone pictures as 'underwhelming'.",
+        "hashtags": [
+            "#CubanDrone",
+            "#USDrone",
+            "#Cuba"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Cuban Drone Pictures Shared by US 'Underwhelming'",
+                "text": "The Economist's Washington Bureau chief describes the Cuban drone pictures as 'underwhelming'.",
+                "image_search_query": "Cuban drone"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US Drone Strikes",
+                "text": "US President Donald Trump announced strikes in Cuba, alleging Cuba was building attack drones.",
+                "image_search_query": "US drone strikes United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Cuban Drone Analysis",
+                "text": "The Economist's Washington Bureau chief analyzed the Cuban drone pictures and described them as 'underwhelming'.",
+                "image_search_query": "Cuban drone analysis United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T14:47:15+00:00"
+}
