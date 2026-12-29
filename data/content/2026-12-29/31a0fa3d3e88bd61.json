@@ -1,0 +1,62 @@
+{
+    "news_id": "31a0fa3d3e88bd61",
+    "country": "US",
+    "main_subject": {
+        "name": "Kilauea volcano",
+        "type": "place",
+        "image_search_query": "Kilauea volcano"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "volcanology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Hawaii",
+        "tags": [
+            "volcano",
+            "eruption",
+            "Kilauea"
+        ],
+        "classification_reason": "volcanic activity",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Kilauea volcano erupts for 59th time since 2024",
+        "caption": "Hawaii's Kilauea volcano sent fountains of lava soaring 198m into the air during its 59th eruptive episode on December 28, 2026.",
+        "hashtags": [
+            "#KilaueaEruption",
+            "#VolcanoActivity"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Kilauea volcano erupts for 59th time since 2024",
+                "text": "Hawaii's Kilauea volcano sent fountains of lava soaring 198m into the air during its 59th eruptive episode on December 28, 2026.",
+                "image_search_query": "Kilauea volcano"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Eruption Details",
+                "text": "The 59th eruptive episode of Kilauea volcano sent fountains of lava soaring 198m into the air.",
+                "image_search_query": "Kilauea volcano eruption details United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The eruption set a new record for peak lava effusion rate, with nearly 1,600 cubic metres per second.",
+                "image_search_query": "Kilauea volcano effusion rate United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T17:48:33+00:00"
+}

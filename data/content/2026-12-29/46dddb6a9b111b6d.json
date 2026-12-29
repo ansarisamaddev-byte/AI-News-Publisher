@@ -1,0 +1,63 @@
+{
+    "news_id": "46dddb6a9b111b6d",
+    "country": "US",
+    "main_subject": {
+        "name": "US",
+        "type": "person",
+        "image_search_query": "US"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "military",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "US",
+            "military strike",
+            "Cuba"
+        ],
+        "classification_reason": "The article is about a US military strike on a Cuban military facility, which is a significant event in US-Cuba relations.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "US Strikes Cuban Naval Yard in Havana",
+        "caption": "US fighter jets dropped 32 bombs on a military facility in Havana, Cuba, in a precision strike.",
+        "hashtags": [
+            "#USStrike",
+            "#CubaMilitary",
+            "#PrecisionStrike"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US Strikes Cuban Naval Yard in Havana",
+                "text": "US fighter jets dropped 32 bombs on a military facility in Havana, Cuba, in a precision strike.",
+                "image_search_query": "US"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant Context",
+                "text": "The operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.",
+                "image_search_query": "US fighter jets launching from outside Cuban airspace United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important Details",
+                "text": "Trump said US fighter jets had dropped 32 bombs, claiming they had all hit their intended targets.",
+                "image_search_query": "US fighter jets dropping 32 bombs United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T13:34:52+00:00"
+}
