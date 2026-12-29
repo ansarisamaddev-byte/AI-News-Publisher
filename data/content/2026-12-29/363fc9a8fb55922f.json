@@ -1,59 +1,62 @@
 {
-    "news_id": "363fc9a8fb55922f",
+  "news_id": "363fc9a8fb55922f",
+  "country": "US",
+  "main_subject": {
+    "name": "US-Cuba relations",
+    "type": "other",
+    "image_search_query": "US-Cuba relations"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "US-Cuba relations",
-        "type": "other",
+    "category": "politics",
+    "subcategory": "US-Cuba relations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "US-Cuba relations"
+    ],
+    "classification_reason": "The article discusses the history and current state of relations between the United States and Cuba.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "How we got here: 7 moments that explain US-Cuba relations",
+    "caption": "The article explores the history and current state of relations between the United States and Cuba.",
+    "hashtags": [
+      "#US-CubaRelations"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "How we got here: 7 moments that explain US-Cuba relations",
+        "text": "The article explores the history and current state of relations between the United States and Cuba.",
         "image_search_query": "US-Cuba relations"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "US-Cuba relations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "US-Cuba relations"
-        ],
-        "classification_reason": "The article discusses the history and current state of relations between the United States and Cuba.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "How we got here: 7 moments that explain US-Cuba relations",
-        "caption": "The article explores the history and current state of relations between the United States and Cuba.",
-        "hashtags": [
-            "#US-CubaRelations"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "How we got here: 7 moments that explain US-Cuba relations",
-                "text": "The article explores the history and current state of relations between the United States and Cuba.",
-                "image_search_query": "US-Cuba relations"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Key moments",
-                "text": "The article explores seven key moments that explain how the two neighbors fell out.",
-                "image_search_query": "US-Cuba relations history United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact",
-                "text": "The article discusses the impact of these key moments on the relationship between the United States and Cuba.",
-                "image_search_query": "US-Cuba relations impact United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T19:52:02+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Key moments",
+        "text": "The article explores seven key moments that explain how the two neighbors fell out.",
+        "image_search_query": "US-Cuba relations history United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact",
+        "text": "The article discusses the impact of these key moments on the relationship between the United States and Cuba.",
+        "image_search_query": "US-Cuba relations impact United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-28T19:52:02+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-29/363fc9a8fb55922f/video.mp4"
 }
