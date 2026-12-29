@@ -1,0 +1,73 @@
+{
+  "news_id": "bf1d05f15d7d7363",
+  "title": "Finland's President Discusses Russia's Apology for Missile Incident",
+  "main_subject": {
+    "name": "Alexander Stubb",
+    "type": "person",
+    "image_search_query": "Alexander Stubb"
+  },
+  "category": "business",
+  "tags": [
+    "politics",
+    "president"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T16:44:33+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Finland's President Discusses Russia's Apology for Missile Incident",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Alexander Stubb"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Russia's Apology",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Russia cruise missile Fin"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Stubb's Response",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Alexander Stubb Putin Fin"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

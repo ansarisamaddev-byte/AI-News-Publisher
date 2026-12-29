@@ -1,0 +1,74 @@
+{
+  "news_id": "31a0fa3d3e88bd61",
+  "title": "Kilauea volcano erupts for 59th time since 2024",
+  "main_subject": {
+    "name": "Kilauea volcano",
+    "type": "place",
+    "image_search_query": "Kilauea volcano"
+  },
+  "category": "technology",
+  "tags": [
+    "volcano",
+    "eruption",
+    "Kilauea"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T17:48:33+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Kilauea volcano erupts for 59th time since 2024",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kilauea volcano"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Eruption Details",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kilauea volcano eruption details United States"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Kilauea volcano effusion rate United States"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+        "article_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

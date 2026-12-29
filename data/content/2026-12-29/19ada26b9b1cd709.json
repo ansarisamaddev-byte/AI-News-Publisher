@@ -1,63 +1,66 @@
 {
-    "news_id": "19ada26b9b1cd709",
+  "news_id": "19ada26b9b1cd709",
+  "country": "US",
+  "main_subject": {
+    "name": "Fidel Castro",
+    "type": "person",
+    "image_search_query": "Fidel Castro"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Fidel Castro",
-        "type": "person",
+    "category": "business",
+    "subcategory": "rivalry",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "rivalry",
+      "Cuba",
+      "US influence"
+    ],
+    "classification_reason": "Fidel Castro is the central figure in the long-running rivalry between the US and Cuba.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "How the rivalry between the US and Cuba began",
+    "caption": "The US and Cuba have been at odds since Fidel Castro's socialist revolution more than six decades ago. The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
+    "hashtags": [
+      "#rivalry",
+      "#Cuba",
+      "#USinfluence"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "How the rivalry between the US and Cuba began",
+        "text": "The US and Cuba have been at odds since Fidel Castro's socialist revolution more than six decades ago. The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
         "image_search_query": "Fidel Castro"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "rivalry",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "rivalry",
-            "Cuba",
-            "US influence"
-        ],
-        "classification_reason": "Fidel Castro is the central figure in the long-running rivalry between the US and Cuba.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "How the rivalry between the US and Cuba began",
-        "caption": "The US and Cuba have been at odds since Fidel Castro's socialist revolution more than six decades ago. The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
-        "hashtags": [
-            "#rivalry",
-            "#Cuba",
-            "#USinfluence"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "How the rivalry between the US and Cuba began",
-                "text": "The US and Cuba have been at odds since Fidel Castro's socialist revolution more than six decades ago. The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
-                "image_search_query": "Fidel Castro"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The roots of US influence",
-                "text": "The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
-                "image_search_query": "US influence in Cuba United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "How Castro changed everything",
-                "text": "By the 1950s, American companies had a significant presence in Cuba's economy, including its electricity, telecommunications and financial sectors.",
-                "image_search_query": "Cuba's economic situation United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T15:02:48+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The roots of US influence",
+        "text": "The rivalry has roots stretching back more than a century, long before Fidel Castro's revolution.",
+        "image_search_query": "US influence in Cuba United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "How Castro changed everything",
+        "text": "By the 1950s, American companies had a significant presence in Cuba's economy, including its electricity, telecommunications and financial sectors.",
+        "image_search_query": "Cuba's economic situation United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T15:02:48+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-29/19ada26b9b1cd709/video.mp4"
 }

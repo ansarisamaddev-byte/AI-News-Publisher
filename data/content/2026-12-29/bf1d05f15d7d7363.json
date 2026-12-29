@@ -1,63 +1,66 @@
 {
-    "news_id": "bf1d05f15d7d7363",
+  "news_id": "bf1d05f15d7d7363",
+  "country": "FIN",
+  "main_subject": {
+    "name": "Alexander Stubb",
+    "type": "person",
+    "image_search_query": "Alexander Stubb"
+  },
+  "classification": {
     "country": "FIN",
-    "main_subject": {
-        "name": "Alexander Stubb",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Finland",
+    "tags": [
+      "politics",
+      "president"
+    ],
+    "classification_reason": "Finland's president discusses Russia's apology for a missile incident",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Finland's President Discusses Russia's Apology for Missile Incident",
+    "caption": "Alexander Stubb, Finland's President, discusses Russia's apology for a cruise missile that entered Finnish airspace last week.",
+    "hashtags": [
+      "#Finland",
+      "#Russia",
+      "#Apology"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Finland's President Discusses Russia's Apology for Missile Incident",
+        "text": "Alexander Stubb, Finland's President, discusses Russia's apology for a cruise missile that entered Finnish airspace last week.",
         "image_search_query": "Alexander Stubb"
-    },
-    "classification": {
-        "country": "FIN",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Finland",
-        "tags": [
-            "politics",
-            "president"
-        ],
-        "classification_reason": "Finland's president discusses Russia's apology for a missile incident",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Finland's President Discusses Russia's Apology for Missile Incident",
-        "caption": "Alexander Stubb, Finland's President, discusses Russia's apology for a cruise missile that entered Finnish airspace last week.",
-        "hashtags": [
-            "#Finland",
-            "#Russia",
-            "#Apology"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Finland's President Discusses Russia's Apology for Missile Incident",
-                "text": "Alexander Stubb, Finland's President, discusses Russia's apology for a cruise missile that entered Finnish airspace last week.",
-                "image_search_query": "Alexander Stubb"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Russia's Apology",
-                "text": "Russia issued an apology for a cruise missile that entered Finnish airspace last week.",
-                "image_search_query": "Russia cruise missile Fin"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Stubb's Response",
-                "text": "Stubb described the phone call with Putin as ",
-                " and added that it is ": " for Russia to issue such an apology.",
-                "image_search_query": "Alexander Stubb Putin Fin"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T16:44:33+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Russia's Apology",
+        "text": "Russia issued an apology for a cruise missile that entered Finnish airspace last week.",
+        "image_search_query": "Russia cruise missile Fin"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Stubb's Response",
+        "text": "Stubb described the phone call with Putin as ",
+        " and added that it is ": " for Russia to issue such an apology.",
+        "image_search_query": "Alexander Stubb Putin Fin"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T16:44:33+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-29/bf1d05f15d7d7363/video.mp4"
 }

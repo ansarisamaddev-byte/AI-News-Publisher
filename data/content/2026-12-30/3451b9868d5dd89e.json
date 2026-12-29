@@ -1,63 +1,66 @@
 {
-    "news_id": "3451b9868d5dd89e",
+  "news_id": "3451b9868d5dd89e",
+  "country": "US",
+  "main_subject": {
+    "name": "US",
+    "type": "person",
+    "image_search_query": "US"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "US",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "international relations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "international relations",
+      "US",
+      "international law"
+    ],
+    "classification_reason": "The article is about US actions and reactions to international criticism and attacks on Cuba, which is a significant geopolitical event.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "caption": "The US has defended its attack on Cuba, claiming it was necessary to protect US territory and international shipping lanes.",
+    "hashtags": [
+      "#US",
+      "#Cuba",
+      "#UN"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US defends attack on Cuba after fierce criticism from China",
+        "text": "The US has defended its attack on Cuba, claiming it was necessary to protect US territory and international shipping lanes.",
         "image_search_query": "US"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "international relations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "international relations",
-            "US",
-            "international law"
-        ],
-        "classification_reason": "The article is about US actions and reactions to international criticism and attacks on Cuba, which is a significant geopolitical event.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-        "caption": "The US has defended its attack on Cuba, claiming it was necessary to protect US territory and international shipping lanes.",
-        "hashtags": [
-            "#US",
-            "#Cuba",
-            "#UN"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US defends attack on Cuba after fierce criticism from China",
-                "text": "The US has defended its attack on Cuba, claiming it was necessary to protect US territory and international shipping lanes.",
-                "image_search_query": "US"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Fierce criticism from China and Russia",
-                "text": "The US faced fierce criticism from China and Russia at the UN Security Council meeting.",
-                "image_search_query": "China and Russia criticizing US attack United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "US response",
-                "text": "The US envoy Mike Waltz defended the attack, claiming it was intended to protect US territory and international shipping lanes.",
-                "image_search_query": "US envoy defending attack United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T20:40:58+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Fierce criticism from China and Russia",
+        "text": "The US faced fierce criticism from China and Russia at the UN Security Council meeting.",
+        "image_search_query": "China and Russia criticizing US attack United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "US response",
+        "text": "The US envoy Mike Waltz defended the attack, claiming it was intended to protect US territory and international shipping lanes.",
+        "image_search_query": "US envoy defending attack United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T20:40:58+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/3451b9868d5dd89e/video.mp4"
 }
