@@ -1,0 +1,61 @@
+{
+    "news_id": "e5a7922554fce0f0",
+    "country": "NIGERIA",
+    "main_subject": {
+        "name": "Nigeria",
+        "type": "other",
+        "image_search_query": "Nigeria"
+    },
+    "classification": {
+        "country": "NIGERIA",
+        "category": "technology",
+        "subcategory": "aircraft accidents",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Nigeria",
+        "tags": [
+            "aircraft accident",
+            "Nigeria"
+        ],
+        "classification_reason": "The article primarily discusses a major aviation accident in Nigeria, including the number of fatalities, the aircraft involved, and the investigation process.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Nigeria's Airline Plane Crash: Four Killed, One Survived",
+        "caption": "A plane crash in Nigeria has resulted in four fatalities and one survivor.",
+        "hashtags": [
+            "#NigeriaAirlineCrash",
+            "#AirplaneAccident"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Nigeria's Airline Plane Crash: Four Killed, One Survived",
+                "text": "A plane crash in Nigeria has resulted in four fatalities and one survivor.",
+                "image_search_query": "Nigeria"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "A plane crash occurred in Nigeria, resulting in four fatalities and one survivor.",
+                "image_search_query": "Plane Crash in Nigeria"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "The crash highlights the need for improved aviation safety in Nigeria.",
+                "image_search_query": "Aviation Safety in Nigeria"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T13:52:30+00:00"
+}

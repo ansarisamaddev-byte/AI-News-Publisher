@@ -1,0 +1,65 @@
+{
+    "news_id": "5b2342bdcf9f7eeb",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Putin",
+        "type": "person",
+        "image_search_query": "Putin"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "politics",
+        "subcategory": "international relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Russia",
+        "tags": [
+            "Putin",
+            "Russia",
+            "Ukraine",
+            "Moscow"
+        ],
+        "classification_reason": "The article is primarily about Putin's statements regarding Russia's involvement in the incident.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Putin Admits Russian Cruise Missile Entered Finnish Airspace",
+        "caption": "Russian President Putin acknowledges responsibility for a cruise missile entering Finnish airspace.",
+        "hashtags": [
+            "#Putin",
+            "#Russia",
+            "#Ukraine",
+            "#Moscow"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Putin Admits Russian Cruise Missile Entered Finnish Airspace",
+                "text": "Russian President Putin acknowledges responsibility for a cruise missile entering Finnish airspace.",
+                "image_search_query": "Putin"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incident Details",
+                "text": "A cruise missile entered Finnish airspace, prompting Russia to acknowledge responsibility.",
+                "image_search_query": "cruise missile, Finnish airspace, Putin, Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Putin's Statement",
+                "text": "Putin stated that the incident was due to a 'technical malfunction' and promised a thorough investigation.",
+                "image_search_query": "Putin, Russia, cruise missile, Finnish airspace, investigation"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T20:03:17+00:00"
+}

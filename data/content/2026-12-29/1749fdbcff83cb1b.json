@@ -1,0 +1,62 @@
+{
+    "news_id": "1749fdbcff83cb1b",
+    "country": "US",
+    "main_subject": {
+        "name": "Trump",
+        "type": "person",
+        "image_search_query": "Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "US foreign policy",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "president",
+            "US foreign policy"
+        ],
+        "classification_reason": "The article is about US foreign policy and President Trump's actions.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump Accuses Cuba of Running a 'Sophisticated' Drone Program",
+        "caption": "US President Donald Trump accuses Cuba of running a 'sophisticated' and dangerous drone program, which he said justified a US military strike.",
+        "hashtags": [
+            "#Trump",
+            "#Cuba",
+            "#USforeignpolicy"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump Accuses Cuba of Running a 'Sophisticated' Drone Program",
+                "text": "US President Donald Trump accuses Cuba of running a 'sophisticated' and dangerous drone program, which he said justified a US military strike.",
+                "image_search_query": "Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Trump's Accusations",
+                "text": "Trump claims Cuba's military has the capability to launch offensive strikes against US targets.",
+                "image_search_query": "Cuba, Trump, US military United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Cuba's Drones",
+                "text": "Images show different types of attack drones, including one-way and 'loitering' variants, as well as larger drones and a large torpedo-like cylindrical object on a trailer.",
+                "image_search_query": "Cuba, Trump, US military, drones United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T02:49:28+00:00"
+}
