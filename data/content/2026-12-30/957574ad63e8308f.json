@@ -1,61 +1,64 @@
 {
-    "news_id": "957574ad63e8308f",
+  "news_id": "957574ad63e8308f",
+  "country": "US",
+  "main_subject": {
+    "name": "Luca Parmitano",
+    "type": "person",
+    "image_search_query": "Luca Parmitano"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Luca Parmitano",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "space exploration",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Florida",
+    "tags": [
+      "astronaut",
+      "space exploration"
+    ],
+    "classification_reason": "Luca Parmitano is the main subject of the news story.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Luca Parmitano's Next Mission Keeps Him Awake",
+    "caption": "Astronaut Luca Parmitano prepares for the next mission to the Moon, which could pave the way for future lunar landings.",
+    "hashtags": [
+      "#astronaut",
+      "#spaceexploration"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Luca Parmitano's Next Mission Keeps Him Awake",
+        "text": "Astronaut Luca Parmitano prepares for the next mission to the Moon, which could pave the way for future lunar landings.",
         "image_search_query": "Luca Parmitano"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "space exploration",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Florida",
-        "tags": [
-            "astronaut",
-            "space exploration"
-        ],
-        "classification_reason": "Luca Parmitano is the main subject of the news story.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Luca Parmitano's Next Mission Keeps Him Awake",
-        "caption": "Astronaut Luca Parmitano prepares for the next mission to the Moon, which could pave the way for future lunar landings.",
-        "hashtags": [
-            "#astronaut",
-            "#spaceexploration"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Luca Parmitano's Next Mission Keeps Him Awake",
-                "text": "Astronaut Luca Parmitano prepares for the next mission to the Moon, which could pave the way for future lunar landings.",
-                "image_search_query": "Luca Parmitano"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Next Mission",
-                "text": "The next mission to the Moon is expected to be the most complicated mission Nasa has ever attempted.",
-                "image_search_query": "Nasa Artemis III United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Challenges",
-                "text": "The mission involves four astronauts, three rocket launches, three different spacecraft, and two dockings.",
-                "image_search_query": "Artemis III mission United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T06:05:25+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Next Mission",
+        "text": "The next mission to the Moon is expected to be the most complicated mission Nasa has ever attempted.",
+        "image_search_query": "Nasa Artemis III United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Challenges",
+        "text": "The mission involves four astronauts, three rocket launches, three different spacecraft, and two dockings.",
+        "image_search_query": "Artemis III mission United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T06:05:25+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/957574ad63e8308f/video.mp4"
 }

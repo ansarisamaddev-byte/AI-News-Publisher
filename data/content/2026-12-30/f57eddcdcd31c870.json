@@ -1,63 +1,66 @@
 {
-    "news_id": "f57eddcdcd31c870",
+  "news_id": "f57eddcdcd31c870",
+  "country": "UKRAINE",
+  "main_subject": {
+    "name": "Oleh Tokar",
+    "type": "person",
+    "image_search_query": "Oleh Tokar"
+  },
+  "classification": {
     "country": "UKRAINE",
-    "main_subject": {
-        "name": "Oleh Tokar",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Kyiv",
+    "tags": [
+      "Ukrainian",
+      "stage director",
+      "air defence volunteer"
+    ],
+    "classification_reason": "Oleh Tokar is a Ukrainian stage director and air defence volunteer who has been instrumental in Kyiv's theatre scene and air defence efforts.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Oleh Tokar: Ukrainian Stage Director and Air Defence Volunteer",
+    "caption": "Oleh Tokar, a Ukrainian stage director and air defence volunteer, has been instrumental in Kyiv's theatre scene and air defence efforts.",
+    "hashtags": [
+      "#OlehTokar",
+      "#UkrainianStageDirector",
+      "#AirDefenceVolunteer"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Oleh Tokar: Ukrainian Stage Director and Air Defence Volunteer",
+        "text": "Oleh Tokar, a Ukrainian stage director and air defence volunteer, has been instrumental in Kyiv's theatre scene and air defence efforts.",
         "image_search_query": "Oleh Tokar"
-    },
-    "classification": {
-        "country": "UKRAINE",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Kyiv",
-        "tags": [
-            "Ukrainian",
-            "stage director",
-            "air defence volunteer"
-        ],
-        "classification_reason": "Oleh Tokar is a Ukrainian stage director and air defence volunteer who has been instrumental in Kyiv's theatre scene and air defence efforts.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Oleh Tokar: Ukrainian Stage Director and Air Defence Volunteer",
-        "caption": "Oleh Tokar, a Ukrainian stage director and air defence volunteer, has been instrumental in Kyiv's theatre scene and air defence efforts.",
-        "hashtags": [
-            "#OlehTokar",
-            "#UkrainianStageDirector",
-            "#AirDefenceVolunteer"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Oleh Tokar: Ukrainian Stage Director and Air Defence Volunteer",
-                "text": "Oleh Tokar, a Ukrainian stage director and air defence volunteer, has been instrumental in Kyiv's theatre scene and air defence efforts.",
-                "image_search_query": "Oleh Tokar"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Kyiv's Theatre Scene",
-                "text": "Oleh Tokar has been instrumental in Kyiv's theatre scene, working backstage and directing performances.",
-                "image_search_query": "Kyiv's theatre scene Ukraine"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Kyiv's Air Defence Efforts",
-                "text": "Oleh Tokar also serves as a volunteer in one of Kyiv's air defence units, hunting down Russian drones bound for the capital.",
-                "image_search_query": "Kyiv's air defence efforts Ukraine"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T13:02:34+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Kyiv's Theatre Scene",
+        "text": "Oleh Tokar has been instrumental in Kyiv's theatre scene, working backstage and directing performances.",
+        "image_search_query": "Kyiv's theatre scene Ukraine"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Kyiv's Air Defence Efforts",
+        "text": "Oleh Tokar also serves as a volunteer in one of Kyiv's air defence units, hunting down Russian drones bound for the capital.",
+        "image_search_query": "Kyiv's air defence efforts Ukraine"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T13:02:34+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/f57eddcdcd31c870/video.mp4"
 }
