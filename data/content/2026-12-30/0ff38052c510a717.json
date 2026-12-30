@@ -1,67 +1,70 @@
 {
-    "news_id": "0ff38052c510a717",
+  "news_id": "0ff38052c510a717",
+  "country": "US",
+  "main_subject": {
+    "name": "Snap Inc.",
+    "type": "company",
+    "image_search_query": "Snap Inc."
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Snap Inc.",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "social media",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "Snap Inc.",
+      "Snapchat",
+      "child safety",
+      "child protection",
+      "mental health"
+    ],
+    "classification_reason": "The article is about Snap Inc., the parent company of Snapchat, agreeing to pay a large sum to settle allegations of being designed to be addictive to young users.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Snap Inc. Agrees to Pay $500m to Settle Child Safety Allegations",
+    "caption": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
+    "hashtags": [
+      "Snap Inc.",
+      "Snapchat",
+      "child safety",
+      "child protection",
+      "mental health"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Snap Inc. Agrees to Pay $500m to Settle Child Safety",
+        "text": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
         "image_search_query": "Snap Inc."
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "social media",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "Snap Inc.",
-            "Snapchat",
-            "child safety",
-            "child protection",
-            "mental health"
-        ],
-        "classification_reason": "The article is about Snap Inc., the parent company of Snapchat, agreeing to pay a large sum to settle allegations of being designed to be addictive to young users.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Snap Inc. Agrees to Pay $500m to Settle Child Safety Allegations",
-        "caption": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
-        "hashtags": [
-            "Snap Inc.",
-            "Snapchat",
-            "child safety",
-            "child protection",
-            "mental health"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Snap Inc. Agrees to Pay $500m to Settle Child Safety",
-                "text": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
-                "image_search_query": "Snap Inc."
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Settlement Details",
-                "text": "Snap Inc. has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
-                "image_search_query": "Snap Inc. settlement United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Children",
-                "text": "The agreement comes amid growing legal pressure on social media companies, including Meta, TikTok, and Google, over allegations that their platforms harm children's mental health.",
-                "image_search_query": "Snap Inc. impact United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T18:02:06+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Settlement Details",
+        "text": "Snap Inc. has agreed to pay up to $500m to settle allegations that its platform was deliberately designed to be addictive to young users.",
+        "image_search_query": "Snap Inc. settlement United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Children",
+        "text": "The agreement comes amid growing legal pressure on social media companies, including Meta, TikTok, and Google, over allegations that their platforms harm children's mental health.",
+        "image_search_query": "Snap Inc. impact United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T18:02:06+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/0ff38052c510a717/video.mp4"
 }
