@@ -1,0 +1,62 @@
+{
+    "news_id": "211fcc62cc83e8a2",
+    "country": "US",
+    "main_subject": {
+        "name": "Will Grant",
+        "type": "person",
+        "image_search_query": "Will Grant"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "politics",
+            "US"
+        ],
+        "classification_reason": "Will Grant is a journalist and political observer based in Florida.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Will Grant lands on the ground in Cuba after US strikes",
+        "caption": "Will Grant, a journalist based in Florida, lands on the ground in Cuba just days after the US attacked a warehouse in the Port of Havana, accusing Cuba of 'covertly building, developing and testing' weapons at the site.",
+        "hashtags": [
+            "#WillGrant",
+            "#Cuba",
+            "#USstrikes"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Will Grant lands on the ground in Cuba after US",
+                "text": "Will Grant, a journalist based in Florida, lands on the ground in Cuba just days after the US attacked a warehouse in the Port of Havana, accusing Cuba of 'covertly building, developing and testing' weapons",
+                "image_search_query": "Will Grant"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US attack on warehouse",
+                "text": "The US attacked a warehouse in the Port of Havana, claiming it was an 'attack drone' facility.",
+                "image_search_query": "US attack on warehouse United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Trump's communication with Cuban officials",
+                "text": "President Donald Trump says the US is communicating regularly with Cuban officials, with Secretary of State Marco Rubio holding 'extremely good talks' with Cuban figures on a 'daily basis, an hourly basis'.",
+                "image_search_query": "Trump communication with Cuban officials United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T19:59:03+00:00"
+}

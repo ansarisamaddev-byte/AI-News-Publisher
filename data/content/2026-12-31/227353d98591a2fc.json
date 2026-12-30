@@ -1,0 +1,61 @@
+{
+    "news_id": "227353d98591a2fc",
+    "country": "US",
+    "main_subject": {
+        "name": "Vance and Rubio",
+        "type": "person",
+        "image_search_query": "Vance and Rubio"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "presidential race",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "politics",
+            "presidential race"
+        ],
+        "classification_reason": "The article discusses the political strategies and dynamics of two potential presidential candidates, Vance and Rubio, in the context of the 2028 election.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Vance and Rubio Navigate 2028 Election Tightrope",
+        "caption": "The two potential presidential contenders are navigating the 2028 election tightrope after the Cuba attack.",
+        "hashtags": [
+            "#VanceAndRubio",
+            "#2028Election"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Vance and Rubio Navigate 2028 Election Tightrope",
+                "text": "The two potential presidential contenders are navigating the 2028 election tightrope after the Cuba attack.",
+                "image_search_query": "Vance and Rubio"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Cuba Attack",
+                "text": "The US military strike against Cuba was defended by President Trump and Secretary of State Marco Rubio, while Vice President JD Vance was absent.",
+                "image_search_query": "US military strike Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "The Cuba attack has significant implications for the 2028 presidential race, with Rubio and Vance tied to a president who is focused on securing his own legacy.",
+                "image_search_query": "2028 presidential race United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T18:49:24+00:00"
+}

@@ -1,0 +1,63 @@
+{
+    "news_id": "5173282c819d35ac",
+    "country": "US",
+    "main_subject": {
+        "name": "Car",
+        "type": "other",
+        "image_search_query": "Car"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "automobile",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "USA",
+        "tags": [
+            "car",
+            "crash",
+            "Hobby Lobby"
+        ],
+        "classification_reason": "The article is about a car crash involving a Hobby Lobby store.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Car leaves path of destruction in Colorado craft store crash",
+        "caption": "A car crashes into a Hobby Lobby store in Wheat Ridge, Colorado, causing minor injuries to three people.",
+        "hashtags": [
+            "#carcrash",
+            "#HobbyLobby",
+            "#WheatRidge"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Car leaves path of destruction in Colorado craft store crash",
+                "text": "A car crashes into a Hobby Lobby store in Wheat Ridge, Colorado, causing minor injuries to three people.",
+                "image_search_query": "Car"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "The car crash occurred in Wheat Ridge, Colorado, at the Hobby Lobby store.",
+                "image_search_query": "Wheat Ridge, Colorado, Hobby Lobby store United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "Three people suffered minor injuries after the crash.",
+                "image_search_query": "Three people injured after car crash United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T17:22:24+00:00"
+}

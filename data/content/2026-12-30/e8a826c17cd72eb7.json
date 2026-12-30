@@ -1,0 +1,63 @@
+{
+    "news_id": "e8a826c17cd72eb7",
+    "country": "US",
+    "main_subject": {
+        "name": "Miguel Díaz-Canel",
+        "type": "person",
+        "image_search_query": "Miguel Díaz-Canel"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "international relations",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Florida",
+        "tags": [
+            "Cuba",
+            "US",
+            "international relations"
+        ],
+        "classification_reason": "Cuban president's defiant stance and international criticism",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Cuban President Díaz-Canel Defiantly Stands Against US Military Strikes",
+        "caption": "Cuban President Miguel Díaz-Canel denounces US military attacks on Cuba, highlighting international criticism and accusing the US of exploiting the situation for its own interests.",
+        "hashtags": [
+            "#Cuba",
+            "#US",
+            "#InternationalRelations"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Cuban President Díaz-Canel Defiantly Stands Against US Military Strikes",
+                "text": "Cuban President Miguel Díaz-Canel denounces US military attacks on Cuba, highlighting international criticism and accusing the US of exploiting the situation for its own interests.",
+                "image_search_query": "Miguel Díaz-Canel"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US Military Strikes",
+                "text": "US military attacks on Cuba's shipyard in Havana, Cuba, two days after the US military launched an attack.",
+                "image_search_query": "US military strikes Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "International Criticism",
+                "text": "Cuban president Díaz-Canel highlights international criticism and accuses the US of exploiting the situation for its own interests.",
+                "image_search_query": "Cuban president Díaz-Canel United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T16:12:12+00:00"
+}
