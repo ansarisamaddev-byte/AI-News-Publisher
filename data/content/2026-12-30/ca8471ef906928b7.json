@@ -1,0 +1,63 @@
+{
+    "news_id": "ca8471ef906928b7",
+    "country": "US",
+    "main_subject": {
+        "name": "Google",
+        "type": "company",
+        "image_search_query": "Google"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "AI",
+        "importance_score": 8,
+        "relevance_score": 8,
+        "region": "US",
+        "tags": [
+            "AI",
+            "Google",
+            "cybersecurity"
+        ],
+        "classification_reason": "The article is primarily about Google's AI security breach and its response, focusing on the company's AI models and the impact of the breach on the industry.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Google Says AI Code Stolen in Christmas Hack",
+        "caption": "Google claims a cyber-security breach over Christmas resulted in the theft of AI code from two of its cutting-edge models.",
+        "hashtags": [
+            "#Google",
+            "#AI",
+            "#Cybersecurity"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Google Says AI Code Stolen in Christmas Hack",
+                "text": "Google claims a cyber-security breach over Christmas resulted in the theft of AI code from two of its cutting-edge models.",
+                "image_search_query": "Google"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened",
+                "text": "Google's AI models, including Gemini 4 Hydrogen and Carbon, were stolen from a testing platform.",
+                "image_search_query": "Google AI models stolen United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why It Matters",
+                "text": "The incident adds to a wave of cyber-attacks linked to the rise of advanced AI systems, potentially giving competitors valuable insights.",
+                "image_search_query": "AI system theft United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T03:43:45+00:00"
+}

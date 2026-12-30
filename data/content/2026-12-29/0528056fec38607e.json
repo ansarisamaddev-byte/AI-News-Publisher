@@ -1,0 +1,65 @@
+{
+    "news_id": "0528056fec38607e",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "A. Altannar",
+        "type": "person",
+        "image_search_query": "A. Altannar"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "education",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Mongolia",
+        "tags": [
+            "Bogd lineage",
+            "Buddhist leader",
+            "Tibetan Buddhism",
+            "reincarnation"
+        ],
+        "classification_reason": "The main subject is a 11-year-old boy who became the highest-ranking Buddhist leader in Mongolia, which is a significant event in Tibetan Buddhism and has political implications.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "11-Year-Old Becomes Mongolia's Top Buddhist Leader",
+        "caption": "A 11-year-old boy becomes the highest-ranking Buddhist leader in Mongolia, a significant event in Tibetan Buddhism and has political implications.",
+        "hashtags": [
+            "Bogd lineage",
+            "Buddhist leader",
+            "Tibetan Buddhism",
+            "reincarnation"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "11-Year-Old Becomes Mongolia's Top Buddhist Leader",
+                "text": "A 11-year-old boy becomes the highest-ranking Buddhist leader in Mongolia, a significant event in Tibetan Buddhism and has political implications.",
+                "image_search_query": "A. Altannar"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Reincarnation of the Bogd",
+                "text": "The 11-year-old boy becomes the 10th reincarnation of the Bogd, a major Tibetan Buddhist figure.",
+                "image_search_query": "Bogd lineage reincarnation India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Political Implications",
+                "text": "The recognition of the boy has political implications, as it challenges Beijing's quest to control the succession plans of the religion's highest spiritual leader.",
+                "image_search_query": "political implications of recognition India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T17:54:00+00:00"
+}
