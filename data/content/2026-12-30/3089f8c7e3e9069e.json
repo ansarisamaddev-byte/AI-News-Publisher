@@ -1,0 +1,63 @@
+{
+    "news_id": "3089f8c7e3e9069e",
+    "country": "NIGERIA",
+    "main_subject": {
+        "name": "Benita Ndoms",
+        "type": "person",
+        "image_search_query": "Benita Ndoms"
+    },
+    "classification": {
+        "country": "NIGERIA",
+        "category": "technology",
+        "subcategory": "aircraft accidents",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Nigeria",
+        "tags": [
+            "aircraft accident",
+            "Nigeria",
+            "XEJet"
+        ],
+        "classification_reason": "The article is about a plane crash in Nigeria and the sole survivor who died.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Nigeria Plane Crash: Co-Pilot Survived, Now Dead",
+        "caption": "The sole survivor of a plane crash in Nigeria has died in hospital, bringing the death toll to five.",
+        "hashtags": [
+            "#NigeriaPlaneCrash",
+            "#XEJet",
+            "#SurvivorDies"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Nigeria Plane Crash: Co-Pilot Survived, Now Dead",
+                "text": "The sole survivor of a plane crash in Nigeria has died in hospital, bringing the death toll to five.",
+                "image_search_query": "Benita Ndoms"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened?",
+                "text": "The co-pilot was the only person to initially survive Monday's crash, which also killed a Ukrainian pilot, two cabin crew members and a flight engineer.",
+                "image_search_query": "XEJet aircraft crash Nigeria"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter?",
+                "text": "XEJet suspended all scheduled flights from Wednesday and voluntarily withdrew two types of aircraft from service to allow for a comprehensive review of its operations.",
+                "image_search_query": "XEJet aircraft crash aftermath Nigeria"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T10:28:38+00:00"
+}

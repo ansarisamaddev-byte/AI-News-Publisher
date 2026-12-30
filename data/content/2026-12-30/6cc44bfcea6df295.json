@@ -1,0 +1,62 @@
+{
+    "news_id": "6cc44bfcea6df295",
+    "country": "SOUTH KOREA",
+    "main_subject": {
+        "name": "South Korea",
+        "type": "other",
+        "image_search_query": "South Korea"
+    },
+    "classification": {
+        "country": "SOUTH KOREA",
+        "category": "business",
+        "subcategory": "adoption",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "South Korea",
+        "tags": [
+            "adoption",
+            "child trafficking",
+            "human rights"
+        ],
+        "classification_reason": "The article discusses South Korea's adoption program, including its history, controversies, and recent efforts to phase out foreign adoptions.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "South Korea set to end year with no foreign adoptions for first time in 70 years",
+        "caption": "South Korea is set to end the year without sending a single child for adoption overseas, a first in more than 70 years.",
+        "hashtags": [
+            "#SouthKoreaAdoption",
+            "#EndForeignAdoptions"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "South Korea set to end year with no foreign adoptions",
+                "text": "South Korea is set to end the year without sending a single child for adoption overseas, a first in more than 70 years.",
+                "image_search_query": "South Korea"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Adoption Program",
+                "text": "The government's adoption program saw some 170,000 children sent to adoptive families, with many ending up in the US.",
+                "image_search_query": "South Korea adoption program"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Controversies",
+                "text": "The program has faced scrutiny due to allegations of fraud, kidnapping, and human rights violations.",
+                "image_search_query": "South Korea adoption controversies"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T08:25:19+00:00"
+}

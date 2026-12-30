@@ -1,0 +1,63 @@
+{
+    "news_id": "679ad0282bbca6f0",
+    "country": "US",
+    "main_subject": {
+        "name": "Alina Fernández",
+        "type": "person",
+        "image_search_query": "Alina Fernández"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "democracy",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "US",
+        "tags": [
+            "democracy",
+            "Cuba",
+            "US"
+        ],
+        "classification_reason": "She is a prominent political figure advocating for democratic change in Cuba.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Alina Fernández: Cuba Should Have 'Democracy at All Costs'",
+        "caption": "Fernández, an exiled Cuban daughter, supports US military action in Cuba.",
+        "hashtags": [
+            "#democracy",
+            "#Cuba",
+            "#US"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Alina Fernández: Cuba Should Have 'Democracy at All Costs'",
+                "text": "Fernández, an exiled Cuban daughter, supports US military action in Cuba.",
+                "image_search_query": "Alina Fernández"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Military Action",
+                "text": "The US is considering military strikes against Cuba to bring political change.",
+                "image_search_query": "US military strikes Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Fernández's Views",
+                "text": "Fernández supports military action as a means to bring political change in Cuba.",
+                "image_search_query": "Fernández views military action United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T06:10:02+00:00"
+}
