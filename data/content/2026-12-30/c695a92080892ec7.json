@@ -1,63 +1,66 @@
 {
-    "news_id": "c695a92080892ec7",
+  "news_id": "c695a92080892ec7",
+  "country": "UK",
+  "main_subject": {
+    "name": "Jacob Coxon",
+    "type": "person",
+    "image_search_query": "Jacob Coxon"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Jacob Coxon",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "AI safety",
+    "importance_score": 8,
+    "relevance_score": 8,
+    "region": "UK",
+    "tags": [
+      "AI safety",
+      "AI ethics",
+      "AI risks"
+    ],
+    "classification_reason": "The article is primarily about AI safety concerns and the resignation of Jacob Coxon, an AI researcher at Anthropic.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "AI researcher Jacob Coxon resigns amid fears of AI 'catastrophic or existential risks'",
+    "caption": "A headline summarizing the main news story.",
+    "hashtags": [
+      "#AISafety",
+      "#AIEthics",
+      "#AIrisks"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "AI researcher Jacob Coxon resigns amid fears of AI 'catastrophic",
+        "text": "A headline summarizing the main news story.",
         "image_search_query": "Jacob Coxon"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "technology",
-        "subcategory": "AI safety",
-        "importance_score": 8,
-        "relevance_score": 8,
-        "region": "UK",
-        "tags": [
-            "AI safety",
-            "AI ethics",
-            "AI risks"
-        ],
-        "classification_reason": "The article is primarily about AI safety concerns and the resignation of Jacob Coxon, an AI researcher at Anthropic.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "AI researcher Jacob Coxon resigns amid fears of AI 'catastrophic or existential risks'",
-        "caption": "A headline summarizing the main news story.",
-        "hashtags": [
-            "#AISafety",
-            "#AIEthics",
-            "#AIrisks"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "AI researcher Jacob Coxon resigns amid fears of AI 'catastrophic",
-                "text": "A headline summarizing the main news story.",
-                "image_search_query": "Jacob Coxon"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Resignation of AI researcher Jacob Coxon",
-                "text": "A different important fact from the article.",
-                "image_search_query": "AI researcher Jacob Coxon United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "AI safety concerns and resignation",
-                "text": "Another distinct fact supported by the article.",
-                "image_search_query": "AI safety concerns United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T01:03:49+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Resignation of AI researcher Jacob Coxon",
+        "text": "A different important fact from the article.",
+        "image_search_query": "AI researcher Jacob Coxon United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "AI safety concerns and resignation",
+        "text": "Another distinct fact supported by the article.",
+        "image_search_query": "AI safety concerns United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T01:03:49+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/c695a92080892ec7/video.mp4"
 }

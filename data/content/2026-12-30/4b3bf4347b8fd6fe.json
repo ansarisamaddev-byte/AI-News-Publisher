@@ -1,61 +1,64 @@
 {
-    "news_id": "4b3bf4347b8fd6fe",
+  "news_id": "4b3bf4347b8fd6fe",
+  "country": "US",
+  "main_subject": {
+    "name": "US",
+    "type": "person",
+    "image_search_query": "US"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "US",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "war powers resolution",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "war powers resolution"
+    ],
+    "classification_reason": "The article discusses the US's war powers resolution in response to the US military strikes on Cuba.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "US Military Strikes on Cuba: What Went Wrong?",
+    "caption": "The US military strike on Cuba has sparked controversy and calls for a war powers resolution.",
+    "hashtags": [
+      "#USstrike",
+      "#Cubanresponse",
+      "#warpowersresolution"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Military Strikes on Cuba: What Went Wrong?",
+        "text": "The US military strike on Cuba has sparked controversy and calls for a war powers resolution.",
         "image_search_query": "US"
-    },
-    "classification": {
-        "country": "US",
-        "category": "politics",
-        "subcategory": "war powers resolution",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "war powers resolution"
-        ],
-        "classification_reason": "The article discusses the US's war powers resolution in response to the US military strikes on Cuba.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "US Military Strikes on Cuba: What Went Wrong?",
-        "caption": "The US military strike on Cuba has sparked controversy and calls for a war powers resolution.",
-        "hashtags": [
-            "#USstrike",
-            "#Cubanresponse",
-            "#warpowersresolution"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Military Strikes on Cuba: What Went Wrong?",
-                "text": "The US military strike on Cuba has sparked controversy and calls for a war powers resolution.",
-                "image_search_query": "US"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Went Wrong?",
-                "text": "The US accused Cuba of building and testing weapons at the site that could threaten the US, and said the US was 'locked and loaded' to respond.",
-                "image_search_query": "US accusations of weapons testing United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why Does It Matter?",
-                "text": "The US's actions have sparked controversy and calls for a war powers resolution, as the US did not provide adequate justification for the strikes.",
-                "image_search_query": "war powers resolution United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T19:26:38+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Went Wrong?",
+        "text": "The US accused Cuba of building and testing weapons at the site that could threaten the US, and said the US was 'locked and loaded' to respond.",
+        "image_search_query": "US accusations of weapons testing United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why Does It Matter?",
+        "text": "The US's actions have sparked controversy and calls for a war powers resolution, as the US did not provide adequate justification for the strikes.",
+        "image_search_query": "war powers resolution United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T19:26:38+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/4b3bf4347b8fd6fe/video.mp4"
 }

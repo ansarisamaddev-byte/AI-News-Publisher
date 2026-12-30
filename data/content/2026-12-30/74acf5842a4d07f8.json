@@ -1,63 +1,66 @@
 {
-    "news_id": "74acf5842a4d07f8",
+  "news_id": "74acf5842a4d07f8",
+  "country": "US",
+  "main_subject": {
+    "name": "US",
+    "type": "person",
+    "image_search_query": "US"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "US",
-        "type": "person",
+    "category": "business",
+    "subcategory": "international relations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "United States",
+    "tags": [
+      "US",
+      "international relations",
+      "UN Security Council"
+    ],
+    "classification_reason": "The article discusses US foreign policy and its relationship with European allies at the UN Security Council.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "US Faces Backlash at UN Security Council Meeting",
+    "caption": "The US faces criticism from allies and others over its strikes on Cuba, putting distance between US and its European allies.",
+    "hashtags": [
+      "#US",
+      "#UNSecurityCouncil",
+      "#Cuba"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "US Faces Backlash at UN Security Council Meeting",
+        "text": "The US faces criticism from allies and others over its strikes on Cuba, putting distance between US and its European allies.",
         "image_search_query": "US"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "international relations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "United States",
-        "tags": [
-            "US",
-            "international relations",
-            "UN Security Council"
-        ],
-        "classification_reason": "The article discusses US foreign policy and its relationship with European allies at the UN Security Council.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "US Faces Backlash at UN Security Council Meeting",
-        "caption": "The US faces criticism from allies and others over its strikes on Cuba, putting distance between US and its European allies.",
-        "hashtags": [
-            "#US",
-            "#UNSecurityCouncil",
-            "#Cuba"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "US Faces Backlash at UN Security Council Meeting",
-                "text": "The US faces criticism from allies and others over its strikes on Cuba, putting distance between US and its European allies.",
-                "image_search_query": "US"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Backlash from Allies",
-                "text": "Russia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.",
-                "image_search_query": "Russia, China, UN Security Council, Cuba United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "US Position",
-                "text": "US envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes.",
-                "image_search_query": "US, UN Security Council, Cuba, strikes United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T01:33:11+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Backlash from Allies",
+        "text": "Russia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.",
+        "image_search_query": "Russia, China, UN Security Council, Cuba United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "US Position",
+        "text": "US envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes.",
+        "image_search_query": "US, UN Security Council, Cuba, strikes United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T01:33:11+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/74acf5842a4d07f8/video.mp4"
 }

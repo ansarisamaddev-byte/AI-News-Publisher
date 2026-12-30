@@ -1,63 +1,66 @@
 {
-    "news_id": "a3cc4686b234d38e",
+  "news_id": "a3cc4686b234d38e",
+  "country": "CUBA",
+  "main_subject": {
+    "name": "Manuel Cuesta MorÃºa",
+    "type": "person",
+    "image_search_query": "Manuel Cuesta MorÃºa"
+  },
+  "classification": {
     "country": "CUBA",
-    "main_subject": {
-        "name": "Manuel Cuesta MorÃºa",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "political unrest",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Cuba",
+    "tags": [
+      "Cuba",
+      "political unrest",
+      "Cuban dissident"
+    ],
+    "classification_reason": "The article is about political unrest in Cuba, specifically the case of Manuel Cuesta MorÃºa, a prominent Cuban dissident.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Cuban Dissident Manuel Cuesta MorÃºa Missing After US Strike",
+    "caption": "Cuban dissident Manuel Cuesta MorÃºa is missing after the US strike on a Havana shipyard.",
+    "hashtags": [
+      "#Cuba",
+      "#CubanDissident",
+      "#USStrike"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cuban Dissident Manuel Cuesta MorÃºa Missing After US Strike",
+        "text": "Cuban dissident Manuel Cuesta MorÃºa is missing after the US strike on a Havana shipyard.",
         "image_search_query": "Manuel Cuesta MorÃºa"
-    },
-    "classification": {
-        "country": "CUBA",
-        "category": "politics",
-        "subcategory": "political unrest",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Cuba",
-        "tags": [
-            "Cuba",
-            "political unrest",
-            "Cuban dissident"
-        ],
-        "classification_reason": "The article is about political unrest in Cuba, specifically the case of Manuel Cuesta MorÃºa, a prominent Cuban dissident.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Cuban Dissident Manuel Cuesta MorÃºa Missing After US Strike",
-        "caption": "Cuban dissident Manuel Cuesta MorÃºa is missing after the US strike on a Havana shipyard.",
-        "hashtags": [
-            "#Cuba",
-            "#CubanDissident",
-            "#USStrike"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cuban Dissident Manuel Cuesta MorÃºa Missing After US Strike",
-                "text": "Cuban dissident Manuel Cuesta MorÃºa is missing after the US strike on a Havana shipyard.",
-                "image_search_query": "Manuel Cuesta MorÃºa"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "US Strike on Havana Shipyard",
-                "text": "The US strike on a Havana shipyard left Cubans feeling uncertain about what will happen next.",
-                "image_search_query": "US strike Havana shipyard Cuba"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Cuba's Response",
-                "text": "Cuba broke off diplomatic ties with the United States and accused the Trump administration of fabricating a pretext based on lies.",
-                "image_search_query": "Cuba US diplomatic ties"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T21:34:32+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "US Strike on Havana Shipyard",
+        "text": "The US strike on a Havana shipyard left Cubans feeling uncertain about what will happen next.",
+        "image_search_query": "US strike Havana shipyard Cuba"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Cuba's Response",
+        "text": "Cuba broke off diplomatic ties with the United States and accused the Trump administration of fabricating a pretext based on lies.",
+        "image_search_query": "Cuba US diplomatic ties"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-29T21:34:32+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/a3cc4686b234d38e/video.mp4"
 }
