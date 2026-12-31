@@ -1,0 +1,63 @@
+{
+    "news_id": "22fd0c9c006e0e74",
+    "country": "US",
+    "main_subject": {
+        "name": "Alexandr Wang",
+        "type": "person",
+        "image_search_query": "Alexandr Wang"
+    },
+    "classification": {
+        "country": "US",
+        "category": "technology",
+        "subcategory": "AI and technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Silicon Valley",
+        "tags": [
+            "AI",
+            "technology",
+            "Silicon Valley"
+        ],
+        "classification_reason": "Alexandr Wang is the central figure in the article, focusing on his role as Meta's first chief AI officer.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Alexandr Wang Apologizes for AI Language Offensive",
+        "caption": "Meta's AI chief, Alexandr Wang, apologizes for comments about humans being 'stupid' and using an offensive slur.",
+        "hashtags": [
+            "#AlexandrWang",
+            "#AIOffensive",
+            "#WangApology"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Alexandr Wang Apologizes for AI Language Offensive",
+                "text": "Meta's AI chief, Alexandr Wang, apologizes for comments about humans being 'stupid' and using an offensive slur.",
+                "image_search_query": "Alexandr Wang"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Context",
+                "text": "Alexandr Wang, Meta's first chief AI officer, made controversial comments about humans being 'stupid' and using an offensive slur at a private event.",
+                "image_search_query": "Alexandr Wang private event United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Details",
+                "text": "Wang suggested AI could outperform humans in business, changing how wealth is distributed. He also questioned the relevance of capitalism in an AI-driven world.",
+                "image_search_query": "Alexandr Wang AI comments United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T15:32:19+00:00"
+}
