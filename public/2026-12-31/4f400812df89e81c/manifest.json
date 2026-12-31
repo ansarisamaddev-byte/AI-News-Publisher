@@ -1,0 +1,75 @@
+{
+  "news_id": "4f400812df89e81c",
+  "title": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
+  "main_subject": {
+    "name": "Jewel Howard-Taylor",
+    "type": "person",
+    "image_search_query": "Jewel Howard-Taylor"
+  },
+  "category": "business",
+  "tags": [
+    "former vice-president",
+    "drug charges",
+    "prison",
+    "Liberia"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T06:48:52+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jewel Howard-Taylor"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "What Happened",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Liberia drug charges India"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Why It Matters",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Jewel Howard-Taylor drug charges India"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+        "article_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

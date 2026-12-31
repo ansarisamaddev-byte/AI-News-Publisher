@@ -1,64 +1,67 @@
 {
-    "news_id": "4f400812df89e81c",
+  "news_id": "4f400812df89e81c",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Jewel Howard-Taylor",
+    "type": "person",
+    "image_search_query": "Jewel Howard-Taylor"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Jewel Howard-Taylor",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Liberia",
+    "tags": [
+      "former vice-president",
+      "drug charges",
+      "prison",
+      "Liberia"
+    ],
+    "classification_reason": "Jewel Howard-Taylor is the central figure in the article, involved in drug charges and prison sentences.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
+    "caption": "Former Liberian Vice-President Jewel Howard-Taylor ordered back to prison after being charged with drug trafficking and money laundering.",
+    "hashtags": [
+      "#Liberia",
+      "#JewelHowardTaylor",
+      "#DrugCharges"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
+        "text": "Former Liberian Vice-President Jewel Howard-Taylor ordered back to prison after being charged with drug trafficking and money laundering.",
         "image_search_query": "Jewel Howard-Taylor"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Liberia",
-        "tags": [
-            "former vice-president",
-            "drug charges",
-            "prison",
-            "Liberia"
-        ],
-        "classification_reason": "Jewel Howard-Taylor is the central figure in the article, involved in drug charges and prison sentences.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
-        "caption": "Former Liberian Vice-President Jewel Howard-Taylor ordered back to prison after being charged with drug trafficking and money laundering.",
-        "hashtags": [
-            "#Liberia",
-            "#JewelHowardTaylor",
-            "#DrugCharges"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Former Liberian Vice-President Ordered Back to Prison Over Drug Charges",
-                "text": "Former Liberian Vice-President Jewel Howard-Taylor ordered back to prison after being charged with drug trafficking and money laundering.",
-                "image_search_query": "Jewel Howard-Taylor"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What Happened",
-                "text": "Jewel Howard-Taylor, former Vice-President of Liberia, was ordered back to prison after being charged with drug trafficking and money laundering.",
-                "image_search_query": "Liberia drug charges India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why It Matters",
-                "text": "The case against Jewel Howard-Taylor is politically motivated, with three foreign nationals also charged over their alleged involvement in the drug trafficking network.",
-                "image_search_query": "Jewel Howard-Taylor drug charges India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T06:48:52+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What Happened",
+        "text": "Jewel Howard-Taylor, former Vice-President of Liberia, was ordered back to prison after being charged with drug trafficking and money laundering.",
+        "image_search_query": "Liberia drug charges India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why It Matters",
+        "text": "The case against Jewel Howard-Taylor is politically motivated, with three foreign nationals also charged over their alleged involvement in the drug trafficking network.",
+        "image_search_query": "Jewel Howard-Taylor drug charges India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T06:48:52+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-31/4f400812df89e81c/video.mp4"
 }

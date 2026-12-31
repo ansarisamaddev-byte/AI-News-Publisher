@@ -1,63 +1,66 @@
 {
-    "news_id": "2439b1307edcd984",
+  "news_id": "2439b1307edcd984",
+  "country": "AUSTRALIA",
+  "main_subject": {
+    "name": "Woolworths",
+    "type": "company",
+    "image_search_query": "Woolworths"
+  },
+  "classification": {
     "country": "AUSTRALIA",
-    "main_subject": {
-        "name": "Woolworths",
-        "type": "company",
+    "category": "technology",
+    "subcategory": "cybersecurity",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "Australia",
+    "tags": [
+      "cybersecurity",
+      "data breach",
+      "retail"
+    ],
+    "classification_reason": "The article focuses on the cyber-attack and financial losses suffered by Woolworths, a major Australian retailer.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Woolworths Reports $647m Loss After Cyber-Attack",
+    "caption": "Australian supermarket giant Woolworths revealed a $647m loss due to a cyber-attack that forced it to shut down its online operations.",
+    "hashtags": [
+      "#Woolworths",
+      "#CyberAttack",
+      "#Retail"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Woolworths Reports $647m Loss After Cyber-Attack",
+        "text": "Australian supermarket giant Woolworths revealed a $647m loss due to a cyber-attack that forced it to shut down its online operations.",
         "image_search_query": "Woolworths"
-    },
-    "classification": {
-        "country": "AUSTRALIA",
-        "category": "technology",
-        "subcategory": "cybersecurity",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "Australia",
-        "tags": [
-            "cybersecurity",
-            "data breach",
-            "retail"
-        ],
-        "classification_reason": "The article focuses on the cyber-attack and financial losses suffered by Woolworths, a major Australian retailer.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Woolworths Reports $647m Loss After Cyber-Attack",
-        "caption": "Australian supermarket giant Woolworths revealed a $647m loss due to a cyber-attack that forced it to shut down its online operations.",
-        "hashtags": [
-            "#Woolworths",
-            "#CyberAttack",
-            "#Retail"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Woolworths Reports $647m Loss After Cyber-Attack",
-                "text": "Australian supermarket giant Woolworths revealed a $647m loss due to a cyber-attack that forced it to shut down its online operations.",
-                "image_search_query": "Woolworths"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Cyber-Attack Details",
-                "text": "A $647m loss was reported by Australian supermarket giant Woolworths due to a cyber-attack that forced it to shut down its online operations.",
-                "image_search_query": "Woolworths cyber-attack details Australia"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Customers",
-                "text": "The cyber-attack affected 14 million customers, leading to a $860m loss in food sales.",
-                "image_search_query": "Woolworths customer impact Australia"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T01:52:39+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Cyber-Attack Details",
+        "text": "A $647m loss was reported by Australian supermarket giant Woolworths due to a cyber-attack that forced it to shut down its online operations.",
+        "image_search_query": "Woolworths cyber-attack details Australia"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Customers",
+        "text": "The cyber-attack affected 14 million customers, leading to a $860m loss in food sales.",
+        "image_search_query": "Woolworths customer impact Australia"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T01:52:39+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-31/2439b1307edcd984/video.mp4"
 }
