@@ -1,0 +1,63 @@
+{
+    "news_id": "3461cff3f5e5c450",
+    "country": "CUBA",
+    "main_subject": {
+        "name": "Miguel DÃaz-Canel",
+        "type": "person",
+        "image_search_query": "Miguel DÃaz-Canel"
+    },
+    "classification": {
+        "country": "CUBA",
+        "category": "politics",
+        "subcategory": "president",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Cuba",
+        "tags": [
+            "Cuba",
+            "president",
+            "Miguel DÃaz-Canel"
+        ],
+        "classification_reason": "The article is primarily about Miguel DÃaz-Canel, the president of Cuba, and his statements regarding the US airstrikes and the future of the country.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Cuban President Miguel DÃaz-Canel Discusses US Airstrikes and Future of the Island",
+        "caption": "Miguel DÃaz-Canel, the president of Cuba, discusses the US airstrikes and the future of the island.",
+        "hashtags": [
+            "#Cuba",
+            "#MiguelDÃaz-Canel",
+            "#USAirstrikes"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Cuban President Miguel DÃaz-Canel Discusses US Airstrikes and Future of",
+                "text": "Miguel DÃaz-Canel, the president of Cuba, discusses the US airstrikes and the future of the island.",
+                "image_search_query": "Miguel DÃaz-Canel"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US Airstrikes on Cuba",
+                "text": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+                "image_search_query": "US Airstrikes on Cuba"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Miguel DÃaz-Canel's Statements",
+                "text": "President DÃaz-Canel discusses the US airstrikes and the future of the island.",
+                "image_search_query": "Miguel DÃaz-Canel statements Cuba"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T08:35:33+00:00"
+}

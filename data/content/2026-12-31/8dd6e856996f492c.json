@@ -1,0 +1,63 @@
+{
+    "news_id": "8dd6e856996f492c",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Iran",
+        "type": "other",
+        "image_search_query": "Iran"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "security",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Middle East",
+        "tags": [
+            "Iran",
+            "security",
+            "Middle East"
+        ],
+        "classification_reason": "The article is primarily about Iran's military and security situation, including their response to US reports of potential new strikes.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Iran Warns of 'Locked and Loaded' Armed Forces Amid US Reports of Potential Strikes",
+        "caption": "Iran's foreign minister warns of potential new US strikes, with oil prices jumping more than 6%.",
+        "hashtags": [
+            "#Iran",
+            "#Security",
+            "#MiddleEast"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Iran Warns of 'Locked and Loaded' Armed Forces Amid US",
+                "text": "Iran's foreign minister warns of potential new US strikes, with oil prices jumping more than 6%.",
+                "image_search_query": "Iran"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US Reports of Potential Strikes",
+                "text": "US media reports that President Donald Trump is considering resuming major combat operations against Iran.",
+                "image_search_query": "US media reports India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Oil Prices Jump",
+                "text": "Oil prices jump more than 6% on the reports of potential new strikes.",
+                "image_search_query": "oil prices jump India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T12:33:17+00:00"
+}
