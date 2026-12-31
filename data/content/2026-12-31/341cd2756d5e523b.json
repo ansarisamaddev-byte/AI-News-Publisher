@@ -1,63 +1,66 @@
 {
-    "news_id": "341cd2756d5e523b",
+  "news_id": "341cd2756d5e523b",
+  "country": "CUBA",
+  "main_subject": {
+    "name": "Cubans",
+    "type": "person",
+    "image_search_query": "Cubans"
+  },
+  "classification": {
     "country": "CUBA",
-    "main_subject": {
-        "name": "Cubans",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "government",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Cuba",
+    "tags": [
+      "cuban",
+      "government",
+      "change"
+    ],
+    "classification_reason": "The article focuses on Cuban reactions to US strikes, highlighting the need for change in the government.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Cubans React to US Strike: Call for Change",
+    "caption": "Cubans express dissatisfaction with US actions and call for political reforms.",
+    "hashtags": [
+      "#CubanReactions",
+      "#USStrike",
+      "#Change"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cubans React to US Strike: Call for Change",
+        "text": "Cubans express dissatisfaction with US actions and call for political reforms.",
         "image_search_query": "Cubans"
-    },
-    "classification": {
-        "country": "CUBA",
-        "category": "politics",
-        "subcategory": "government",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Cuba",
-        "tags": [
-            "cuban",
-            "government",
-            "change"
-        ],
-        "classification_reason": "The article focuses on Cuban reactions to US strikes, highlighting the need for change in the government.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Cubans React to US Strike: Call for Change",
-        "caption": "Cubans express dissatisfaction with US actions and call for political reforms.",
-        "hashtags": [
-            "#CubanReactions",
-            "#USStrike",
-            "#Change"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cubans React to US Strike: Call for Change",
-                "text": "Cubans express dissatisfaction with US actions and call for political reforms.",
-                "image_search_query": "Cubans"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "US Strike in Havana",
-                "text": "A US strike on a shipyard in Havana has sparked protests and calls for change.",
-                "image_search_query": "US strike in Havana Cuba"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Cuban Reactions",
-                "text": "Cubans are divided on the impact of the strike, with some calling for change in the government.",
-                "image_search_query": "Cuban reactions to US strike Cuba"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T17:51:20+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "US Strike in Havana",
+        "text": "A US strike on a shipyard in Havana has sparked protests and calls for change.",
+        "image_search_query": "US strike in Havana Cuba"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Cuban Reactions",
+        "text": "Cubans are divided on the impact of the strike, with some calling for change in the government.",
+        "image_search_query": "Cuban reactions to US strike Cuba"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T17:51:20+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-31/341cd2756d5e523b/video.mp4"
 }
