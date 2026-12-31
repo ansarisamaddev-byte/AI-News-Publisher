@@ -1,0 +1,63 @@
+{
+    "news_id": "7f0306afe8793d1c",
+    "country": "CUBA",
+    "main_subject": {
+        "name": "Cubans",
+        "type": "person",
+        "image_search_query": "Cubans"
+    },
+    "classification": {
+        "country": "CUBA",
+        "category": "business",
+        "subcategory": "politics",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Cuba",
+        "tags": [
+            "Cuba",
+            "US strikes",
+            "Cuban politics"
+        ],
+        "classification_reason": "The article focuses on the political situation in Cuba following US strikes.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "The toughest year for Cubans",
+        "caption": "BBC reports on the political situation in Cuba following US strikes.",
+        "hashtags": [
+            "#CubanPolitics",
+            "#USStrikes",
+            "#CubaNews"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "The toughest year for Cubans",
+                "text": "BBC reports on the political situation in Cuba following US strikes.",
+                "image_search_query": "Cubans"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US strikes on Cuba",
+                "text": "US President Donald Trump claims the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+                "image_search_query": "US strikes Cuba"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact on Cubans",
+                "text": "The BBC reports on how it feels in the streets of Havana, Cuba, just days after the US strikes.",
+                "image_search_query": "Impact on Cubans Cuba"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T21:09:02+00:00"
+}
