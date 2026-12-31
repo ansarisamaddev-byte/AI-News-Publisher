@@ -1,0 +1,76 @@
+{
+  "news_id": "1afc445574e60860",
+  "title": "Dune: Part Three to be Released in China Despite Cancellation of Premiere",
+  "main_subject": {
+    "name": "Dune: Part Three",
+    "type": "product",
+    "image_search_query": "Dune: Part Three"
+  },
+  "category": "technology",
+  "tags": [
+    "Dune",
+    "China",
+    "Dalai Lama",
+    "Tibet",
+    "costume designer"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T12:51:21+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Dune: Part Three to be Released in China Despite Cancellation",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Dune: Part Three"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Release Cancellation",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "costume designer, Dune: Part Three, Dalai Lama China"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Impact on Film Industry",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Dune: Part Three, Chinese film schedule China"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "modern technology computer digital"
+      }
+    }
+  ]
+}

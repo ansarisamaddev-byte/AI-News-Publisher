@@ -1,63 +1,66 @@
 {
-    "news_id": "4ac98e53006750fd",
+  "news_id": "4ac98e53006750fd",
+  "country": "RUSSIA",
+  "main_subject": {
+    "name": "Ukraine",
+    "type": "place",
+    "image_search_query": "Ukraine"
+  },
+  "classification": {
     "country": "RUSSIA",
-    "main_subject": {
-        "name": "Ukraine",
-        "type": "place",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Europe",
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "truce",
+      "war"
+    ],
+    "classification_reason": "The article primarily discusses the ceasefire between Ukraine and Russia, focusing on the events and consequences of the truce.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Ukraine and Russia Ceasefire Takes Effect",
+    "caption": "Ukraine and Russia have agreed to a 48-hour ceasefire, which will remain in place until the evening of 1 January.",
+    "hashtags": [
+      "#UkraineRussiaCeasefire",
+      "#NewYearCeasefire"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Ukraine and Russia Ceasefire Takes Effect",
+        "text": "Ukraine and Russia have agreed to a 48-hour ceasefire, which will remain in place until the evening of 1 January.",
         "image_search_query": "Ukraine"
-    },
-    "classification": {
-        "country": "RUSSIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Europe",
-        "tags": [
-            "Ukraine",
-            "Russia",
-            "truce",
-            "war"
-        ],
-        "classification_reason": "The article primarily discusses the ceasefire between Ukraine and Russia, focusing on the events and consequences of the truce.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Ukraine and Russia Ceasefire Takes Effect",
-        "caption": "Ukraine and Russia have agreed to a 48-hour ceasefire, which will remain in place until the evening of 1 January.",
-        "hashtags": [
-            "#UkraineRussiaCeasefire",
-            "#NewYearCeasefire"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Ukraine and Russia Ceasefire Takes Effect",
-                "text": "Ukraine and Russia have agreed to a 48-hour ceasefire, which will remain in place until the evening of 1 January.",
-                "image_search_query": "Ukraine"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Ceasefire Details",
-                "text": "The ceasefire follows a series of deadly strikes from both sides and Russian attacks on Ukrainian energy infrastructure.",
-                "image_search_query": "Ukraine Russia ceasefire details"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Ceasefire Impact",
-                "text": "The ceasefire is the second of three planned ceasefires over Christmas and New Year's, and is set to remain in place until the evening of 1 January.",
-                "image_search_query": "Ukraine Russia ceasefire impact"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T21:03:27+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Ceasefire Details",
+        "text": "The ceasefire follows a series of deadly strikes from both sides and Russian attacks on Ukrainian energy infrastructure.",
+        "image_search_query": "Ukraine Russia ceasefire details"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Ceasefire Impact",
+        "text": "The ceasefire is the second of three planned ceasefires over Christmas and New Year's, and is set to remain in place until the evening of 1 January.",
+        "image_search_query": "Ukraine Russia ceasefire impact"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T21:03:27+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-31/4ac98e53006750fd/video.mp4"
 }

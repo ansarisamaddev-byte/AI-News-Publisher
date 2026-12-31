@@ -1,63 +1,66 @@
 {
-    "news_id": "b8a6f79d53479c82",
+  "news_id": "b8a6f79d53479c82",
+  "country": "INDIA",
+  "main_subject": {
+    "name": "Luca de Meo",
+    "type": "person",
+    "image_search_query": "Luca de Meo"
+  },
+  "classification": {
     "country": "INDIA",
-    "main_subject": {
-        "name": "Luca de Meo",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Italy",
+    "tags": [
+      "luxury fashion",
+      "CEO",
+      "CEO apology"
+    ],
+    "classification_reason": "The article is about Luca de Meo, the CEO of Kering, a luxury fashion conglomerate, who made controversial comments about high-spending clients.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Kering CEO Luca de Meo Apologizes for Criticizing High-Spender Clients",
+    "caption": "Luca de Meo, CEO of Kering, an Italian luxury fashion conglomerate, apologizes for making controversial comments about high-spending clients.",
+    "hashtags": [
+      "#luxuryfashion",
+      "#CEOapology",
+      "#Kering"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Kering CEO Luca de Meo Apologizes for Criticizing High-Spender Clients",
+        "text": "Luca de Meo, CEO of Kering, an Italian luxury fashion conglomerate, apologizes for making controversial comments about high-spending clients.",
         "image_search_query": "Luca de Meo"
-    },
-    "classification": {
-        "country": "INDIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Italy",
-        "tags": [
-            "luxury fashion",
-            "CEO",
-            "CEO apology"
-        ],
-        "classification_reason": "The article is about Luca de Meo, the CEO of Kering, a luxury fashion conglomerate, who made controversial comments about high-spending clients.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Kering CEO Luca de Meo Apologizes for Criticizing High-Spender Clients",
-        "caption": "Luca de Meo, CEO of Kering, an Italian luxury fashion conglomerate, apologizes for making controversial comments about high-spending clients.",
-        "hashtags": [
-            "#luxuryfashion",
-            "#CEOapology",
-            "#Kering"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Kering CEO Luca de Meo Apologizes for Criticizing High-Spender Clients",
-                "text": "Luca de Meo, CEO of Kering, an Italian luxury fashion conglomerate, apologizes for making controversial comments about high-spending clients.",
-                "image_search_query": "Luca de Meo"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Controversial Comments",
-                "text": "Kering CEO Luca de Meo made controversial comments about high-spending clients, calling them 'crazy' and comparing them to cows.",
-                "image_search_query": "Kering Luca de Meo high-spending clients India"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Client Relationships",
-                "text": "The comments have caused some clients to feel embarrassed and angry, and may lead to a loss of business.",
-                "image_search_query": "Kering Luca de Meo client relationships India"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T16:27:31+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Controversial Comments",
+        "text": "Kering CEO Luca de Meo made controversial comments about high-spending clients, calling them 'crazy' and comparing them to cows.",
+        "image_search_query": "Kering Luca de Meo high-spending clients India"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Client Relationships",
+        "text": "The comments have caused some clients to feel embarrassed and angry, and may lead to a loss of business.",
+        "image_search_query": "Kering Luca de Meo client relationships India"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T16:27:31+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/b8a6f79d53479c82/video.mp4"
 }

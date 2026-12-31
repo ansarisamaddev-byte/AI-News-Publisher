@@ -1,67 +1,70 @@
 {
-    "news_id": "1afc445574e60860",
+  "news_id": "1afc445574e60860",
+  "country": "CHINA",
+  "main_subject": {
+    "name": "Dune: Part Three",
+    "type": "product",
+    "image_search_query": "Dune: Part Three"
+  },
+  "classification": {
     "country": "CHINA",
-    "main_subject": {
-        "name": "Dune: Part Three",
-        "type": "product",
+    "category": "technology",
+    "subcategory": "film",
+    "importance_score": 7,
+    "relevance_score": 7,
+    "region": "China",
+    "tags": [
+      "Dune",
+      "China",
+      "Dalai Lama",
+      "Tibet",
+      "costume designer"
+    ],
+    "classification_reason": "The film's release in China despite the cancellation of its premiere and preview screenings is a significant event in the film industry and the sensitive political context surrounding the Dalai Lama.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Dune: Part Three to be Released in China Despite Cancellation of Premiere",
+    "caption": "The release of Hollywood movie Dune: Part Three is to go ahead in China despite the cancellation of its premiere and preview screenings in the country.",
+    "hashtags": [
+      "#Dune",
+      "#China",
+      "#DalaiLama",
+      "#Tibet",
+      "#costumeDesigner"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Dune: Part Three to be Released in China Despite Cancellation",
+        "text": "The release of Hollywood movie Dune: Part Three is to go ahead in China despite the cancellation of its premiere and preview screenings in the country.",
         "image_search_query": "Dune: Part Three"
-    },
-    "classification": {
-        "country": "CHINA",
-        "category": "technology",
-        "subcategory": "film",
-        "importance_score": 7,
-        "relevance_score": 7,
-        "region": "China",
-        "tags": [
-            "Dune",
-            "China",
-            "Dalai Lama",
-            "Tibet",
-            "costume designer"
-        ],
-        "classification_reason": "The film's release in China despite the cancellation of its premiere and preview screenings is a significant event in the film industry and the sensitive political context surrounding the Dalai Lama.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Dune: Part Three to be Released in China Despite Cancellation of Premiere",
-        "caption": "The release of Hollywood movie Dune: Part Three is to go ahead in China despite the cancellation of its premiere and preview screenings in the country.",
-        "hashtags": [
-            "#Dune",
-            "#China",
-            "#DalaiLama",
-            "#Tibet",
-            "#costumeDesigner"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Dune: Part Three to be Released in China Despite Cancellation",
-                "text": "The release of Hollywood movie Dune: Part Three is to go ahead in China despite the cancellation of its premiere and preview screenings in the country.",
-                "image_search_query": "Dune: Part Three"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Release Cancellation",
-                "text": "The cancellation of the premiere and preview screenings in China was reportedly linked to comments made by the film's costume designer.",
-                "image_search_query": "costume designer, Dune: Part Three, Dalai Lama China"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Impact on Film Industry",
-                "text": "The film's full release in cinemas on Thursday 31 December as planned.",
-                "image_search_query": "Dune: Part Three, Chinese film schedule China"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T12:51:21+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Release Cancellation",
+        "text": "The cancellation of the premiere and preview screenings in China was reportedly linked to comments made by the film's costume designer.",
+        "image_search_query": "costume designer, Dune: Part Three, Dalai Lama China"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Impact on Film Industry",
+        "text": "The film's full release in cinemas on Thursday 31 December as planned.",
+        "image_search_query": "Dune: Part Three, Chinese film schedule China"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T12:51:21+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/1afc445574e60860/video.mp4"
 }

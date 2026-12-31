@@ -1,63 +1,66 @@
 {
-    "news_id": "2ab9f93400bc54ef",
+  "news_id": "2ab9f93400bc54ef",
+  "country": "MOZAMBIQUE",
+  "main_subject": {
+    "name": "Bishop of Lichinga",
+    "type": "person",
+    "image_search_query": "Bishop of Lichinga"
+  },
+  "classification": {
     "country": "MOZAMBIQUE",
-    "main_subject": {
-        "name": "Bishop of Lichinga",
-        "type": "person",
+    "category": "politics",
+    "subcategory": "religious persecution",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Mozambique",
+    "tags": [
+      "religious persecution",
+      "Mozambique",
+      "Christianity"
+    ],
+    "classification_reason": "The article is about religious persecution in Mozambique targeting Christians, with specific mention of a bishop.",
+    "selected_channels": [
+      "politics-news"
+    ]
+  },
+  "content": {
+    "title": "Mozambique Bishop Warns of Beheadings in Christian Church Abductions",
+    "caption": "A Catholic bishop warns of beheadings in Christian church abductions in Mozambique.",
+    "hashtags": [
+      "#Mozambique",
+      "#ChristianPersecution",
+      "#BishopCanira"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Mozambique Bishop Warns of Beheadings in Christian Church Abductions",
+        "text": "A Catholic bishop warns of beheadings in Christian church abductions in Mozambique.",
         "image_search_query": "Bishop of Lichinga"
-    },
-    "classification": {
-        "country": "MOZAMBIQUE",
-        "category": "politics",
-        "subcategory": "religious persecution",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Mozambique",
-        "tags": [
-            "religious persecution",
-            "Mozambique",
-            "Christianity"
-        ],
-        "classification_reason": "The article is about religious persecution in Mozambique targeting Christians, with specific mention of a bishop.",
-        "selected_channels": [
-            "politics-news"
-        ]
-    },
-    "content": {
-        "title": "Mozambique Bishop Warns of Beheadings in Christian Church Abductions",
-        "caption": "A Catholic bishop warns of beheadings in Christian church abductions in Mozambique.",
-        "hashtags": [
-            "#Mozambique",
-            "#ChristianPersecution",
-            "#BishopCanira"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Mozambique Bishop Warns of Beheadings in Christian Church Abductions",
-                "text": "A Catholic bishop warns of beheadings in Christian church abductions in Mozambique.",
-                "image_search_query": "Bishop of Lichinga"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Beheadings in Christian Church Abductions",
-                "text": "The article details the beheadings of 34 people in Christian church abductions in Mozambique.",
-                "image_search_query": "Mozambique, Christian persecution"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Mozambique Government's Response",
-                "text": "The Mozambican government condemns the violence and 'religious persecution' following several deadly attacks.",
-                "image_search_query": "Mozambique, government response"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T15:35:16+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Beheadings in Christian Church Abductions",
+        "text": "The article details the beheadings of 34 people in Christian church abductions in Mozambique.",
+        "image_search_query": "Mozambique, Christian persecution"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Mozambique Government's Response",
+        "text": "The Mozambican government condemns the violence and 'religious persecution' following several deadly attacks.",
+        "image_search_query": "Mozambique, government response"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-30T15:35:16+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-30/2ab9f93400bc54ef/video.mp4"
 }
