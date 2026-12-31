@@ -1,0 +1,63 @@
+{
+    "news_id": "88aa0a374d207634",
+    "country": "AUSTRALIA",
+    "main_subject": {
+        "name": "Dave Pearson",
+        "type": "person",
+        "image_search_query": "Dave Pearson"
+    },
+    "classification": {
+        "country": "AUSTRALIA",
+        "category": "technology",
+        "subcategory": "survivor support",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Crowdy Head, Australia",
+        "tags": [
+            "survivor support",
+            "shark attack",
+            "Bite Club"
+        ],
+        "classification_reason": "The article is centered around Dave Pearson and his founding of Bite Club, which is a support group for shark attack survivors.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "Dave Pearson Founds Bite Club for Shark Attack Survivors",
+        "caption": "Dave Pearson, a 63-year-old Australian, founded the Bite Club to support shark attack survivors.",
+        "hashtags": [
+            "#BiteClub",
+            "#sharkattack",
+            "#survivorsupport"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Dave Pearson Founds Bite Club for Shark Attack Survivors",
+                "text": "Dave Pearson, a 63-year-old Australian, founded the Bite Club to support shark attack survivors.",
+                "image_search_query": "Dave Pearson"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Bite Club Founding",
+                "text": "Dave Pearson founded the Bite Club 15 years ago after finding it difficult to cope with his experience.",
+                "image_search_query": "Bite Club founding Australia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Bite Club Impact",
+                "text": "Bite Club now has some 700 members and is a global community that includes members from around the world.",
+                "image_search_query": "Bite Club impact Australia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T19:17:46+00:00"
+}
