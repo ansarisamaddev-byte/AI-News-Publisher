@@ -1,0 +1,64 @@
+{
+    "news_id": "15372f75db46864e",
+    "country": "US",
+    "main_subject": {
+        "name": "Donald Trump",
+        "type": "person",
+        "image_search_query": "Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "trade war",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "trade war",
+            "tariffs",
+            "US-Canada relations"
+        ],
+        "classification_reason": "The article is about President Trump's actions and statements regarding tariffs and trade relations with Canada.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "caption": "President Donald Trump raises US tariffs on Canadian vehicles, escalating a trade war between the countries.",
+        "hashtags": [
+            "#TrumpTariffs",
+            "#TradeWar",
+            "#CanadaAutoTaxes"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Trump raises US auto tariffs on Canada in trade war",
+                "text": "President Donald Trump raises US tariffs on Canadian vehicles, escalating a trade war between the countries.",
+                "image_search_query": "Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Relevant context",
+                "text": "Trump signs a proclamation raising US tariffs on Canadian vehicles by 10%, marking an escalation in a trade war between the countries.",
+                "image_search_query": "Canadian vehicles, tariffs United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Important details",
+                "text": "Trump increases tariffs from 25% to 35%, with Canada accused of ",
+                " taking advantage": "",
+                "image_search_query": "Donald Trump, tariffs United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T04:10:27+00:00"
+}

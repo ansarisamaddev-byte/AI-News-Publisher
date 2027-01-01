@@ -1,0 +1,64 @@
+{
+    "news_id": "e683747af9ea2d33",
+    "country": "US",
+    "main_subject": {
+        "name": "Trump",
+        "type": "person",
+        "image_search_query": "Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "president",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "USA",
+        "tags": [
+            "president",
+            "US",
+            "Israel",
+            "Cuba"
+        ],
+        "classification_reason": "The article is centered around US President Donald Trump's statements and actions regarding Cuba and Israel.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "US President Trump Says Working to Get Stranded Americans Out of Cuba",
+        "caption": "US President Donald Trump has stated that his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.",
+        "hashtags": [
+            "#Trump",
+            "#US",
+            "#Cuba"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US President Trump Says Working to Get Stranded Americans Out",
+                "text": "US President Donald Trump has stated that his administration is working to get stranded Americans out of Cuba after the US launched a military strike in the country earlier this week.",
+                "image_search_query": "Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "US Military Strike",
+                "text": "The US launched a military strike in Cuba earlier this week, targeting Cuban drones and missiles that posed a threat to the US.",
+                "image_search_query": "US military strike Cuba United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Israeli Intelligence",
+                "text": "Trump was briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate in Florida, though former Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the threat or speaking to Trump about it.",
+                "image_search_query": "Israeli intelligence Cuba United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T21:46:27+00:00"
+}

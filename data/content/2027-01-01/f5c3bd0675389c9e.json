@@ -1,0 +1,63 @@
+{
+    "news_id": "f5c3bd0675389c9e",
+    "country": "US",
+    "main_subject": {
+        "name": "Kiefer Sutherland",
+        "type": "person",
+        "image_search_query": "Kiefer Sutherland"
+    },
+    "classification": {
+        "country": "US",
+        "category": "business",
+        "subcategory": "legal",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Hollywood, CA",
+        "tags": [
+            "assault",
+            "criminal charges",
+            "24"
+        ],
+        "classification_reason": "Kiefer Sutherland is the central figure in the article, facing criminal charges related to an alleged assault on an Uber driver.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Actor Kiefer Sutherland Faces Criminal Charges for Alleged Assault on Uber Driver",
+        "caption": "Kiefer Sutherland, known for his role as Jack Bauer on TV show 24, is facing criminal charges after being accused of threatening and assaulting an Uber driver in Hollywood.",
+        "hashtags": [
+            "#KieferSutherland",
+            "#Assault",
+            "#CriminalCharges"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Actor Kiefer Sutherland Faces Criminal Charges for Alleged Assault on",
+                "text": "Kiefer Sutherland, known for his role as Jack Bauer on TV show 24, is facing criminal charges after being accused of threatening and assaulting an Uber driver in Hollywood.",
+                "image_search_query": "Kiefer Sutherland"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incident Details",
+                "text": "Kiefer Sutherland, 60, was arrested in the alleged assault in January 2026. The ride-share driver was not injured.",
+                "image_search_query": "Hollywood, CA, Kiefer Sutherland United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Background and Previous Incidents",
+                "text": "Sutherland has been arrested several times in the past, including in 2007 for driving under the influence and violating probation, and in 2009 for assault.",
+                "image_search_query": "Kiefer Sutherland, 2007, 2009 United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T01:08:55+00:00"
+}

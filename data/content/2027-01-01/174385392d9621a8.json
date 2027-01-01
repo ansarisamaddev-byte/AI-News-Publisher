@@ -1,0 +1,62 @@
+{
+    "news_id": "174385392d9621a8",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "GG Sheikh village",
+        "type": "place",
+        "image_search_query": "GG Sheikh village"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "technology",
+        "subcategory": "natural disaster",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Gurez valley, Indian-administered Kashmir",
+        "tags": [
+            "avalanche",
+            "GG Sheikh village",
+            "GG Sheikh"
+        ],
+        "classification_reason": "GG Sheikh village is the primary location affected by the avalanche.",
+        "selected_channels": [
+            "technology-news"
+        ]
+    },
+    "content": {
+        "title": "GG Sheikh village hit by massive avalanche",
+        "caption": "GG Sheikh village in Gurez valley, Indian-administered Kashmir, is buried by a massive avalanche.",
+        "hashtags": [
+            "#GG Sheikh village",
+            "#avalanche"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "GG Sheikh village hit by massive avalanche",
+                "text": "GG Sheikh village in Gurez valley, Indian-administered Kashmir, is buried by a massive avalanche.",
+                "image_search_query": "GG Sheikh village"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What happened",
+                "text": "GG Sheikh village in Gurez valley, Indian-administered Kashmir, was buried by a massive avalanche.",
+                "image_search_query": "GG Sheikh village avalanche context India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why does it matter",
+                "text": "The avalanche buried a number of homes in GG Sheikh village, a popular tourist destination close to the Line of Control.",
+                "image_search_query": "GG Sheikh village avalanche details India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T01:43:18+00:00"
+}
