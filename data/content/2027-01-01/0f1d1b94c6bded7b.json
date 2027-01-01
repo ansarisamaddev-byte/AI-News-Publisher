@@ -1,63 +1,66 @@
 {
-    "news_id": "0f1d1b94c6bded7b",
+  "news_id": "0f1d1b94c6bded7b",
+  "country": "ISRAEL",
+  "main_subject": {
+    "name": "Israel",
+    "type": "other",
+    "image_search_query": "Israel"
+  },
+  "classification": {
     "country": "ISRAEL",
-    "main_subject": {
-        "name": "Israel",
-        "type": "other",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 1,
+    "relevance_score": 1,
+    "region": "",
+    "tags": [
+      "Israeli strikes",
+      "Gaza",
+      "Palestinians"
+    ],
+    "classification_reason": "The article is primarily about Israeli military actions in Gaza, targeting Palestinians, and the impact on the region.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Israeli Strikes Kill 13 Palestinians in Gaza",
+    "caption": "Israeli military attacks on Gaza have killed 13 Palestinians, including children and women.",
+    "hashtags": [
+      "#Israelistrikes",
+      "#Gaza",
+      "#Palestinians"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Israeli Strikes Kill 13 Palestinians in Gaza",
+        "text": "Israeli military attacks on Gaza have killed 13 Palestinians, including children and women.",
         "image_search_query": "Israel"
-    },
-    "classification": {
-        "country": "ISRAEL",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 1,
-        "relevance_score": 1,
-        "region": "",
-        "tags": [
-            "Israeli strikes",
-            "Gaza",
-            "Palestinians"
-        ],
-        "classification_reason": "The article is primarily about Israeli military actions in Gaza, targeting Palestinians, and the impact on the region.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Israeli Strikes Kill 13 Palestinians in Gaza",
-        "caption": "Israeli military attacks on Gaza have killed 13 Palestinians, including children and women.",
-        "hashtags": [
-            "#Israelistrikes",
-            "#Gaza",
-            "#Palestinians"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Israeli Strikes Kill 13 Palestinians in Gaza",
-                "text": "Israeli military attacks on Gaza have killed 13 Palestinians, including children and women.",
-                "image_search_query": "Israel"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant Context",
-                "text": "Israeli military actions in Gaza have led to the deaths of 13 Palestinians, including children and women.",
-                "image_search_query": "Israeli military in Gaza Israel"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important Details",
-                "text": "The Israeli military has carried out multiple strikes in Gaza, targeting Palestinians, including children and women.",
-                "image_search_query": "Israeli strikes in Gaza Israel"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T11:03:29+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant Context",
+        "text": "Israeli military actions in Gaza have led to the deaths of 13 Palestinians, including children and women.",
+        "image_search_query": "Israeli military in Gaza Israel"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important Details",
+        "text": "The Israeli military has carried out multiple strikes in Gaza, targeting Palestinians, including children and women.",
+        "image_search_query": "Israeli strikes in Gaza Israel"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-01T11:03:29+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-01/0f1d1b94c6bded7b/video.mp4"
 }

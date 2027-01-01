@@ -1,59 +1,62 @@
 {
-    "news_id": "09cd5a3f829a0eda",
+  "news_id": "09cd5a3f829a0eda",
+  "country": null,
+  "main_subject": {
+    "name": "New Year celebrations",
+    "type": "event",
+    "image_search_query": "New Year celebrations"
+  },
+  "classification": {
     "country": null,
-    "main_subject": {
-        "name": "New Year celebrations",
-        "type": "event",
+    "category": "business",
+    "subcategory": "celebrations",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "",
+    "tags": [
+      "celebrations"
+    ],
+    "classification_reason": "New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by fireworks and drones.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "New Year Celebrations Across the World",
+    "caption": "Fireworks, drones and bell tolling at New Year celebrations across large parts of Asia, the Middle East, Africa and Europe.",
+    "hashtags": [
+      "#NewYearCelebrations"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "New Year Celebrations Across the World",
+        "text": "Fireworks, drones and bell tolling at New Year celebrations across large parts of Asia, the Middle East, Africa and Europe.",
         "image_search_query": "New Year celebrations"
-    },
-    "classification": {
-        "country": null,
-        "category": "business",
-        "subcategory": "celebrations",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "",
-        "tags": [
-            "celebrations"
-        ],
-        "classification_reason": "New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by fireworks and drones.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "New Year Celebrations Across the World",
-        "caption": "Fireworks, drones and bell tolling at New Year celebrations across large parts of Asia, the Middle East, Africa and Europe.",
-        "hashtags": [
-            "#NewYearCelebrations"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "New Year Celebrations Across the World",
-                "text": "Fireworks, drones and bell tolling at New Year celebrations across large parts of Asia, the Middle East, Africa and Europe.",
-                "image_search_query": "New Year celebrations"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Celebrations",
-                "text": "New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by fireworks and drones in the night skies.",
-                "image_search_query": "New Year fireworks"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Details",
-                "text": "In Kyoto, Japan, monks rang a bell in a temple to welcome 2027. Meanwhile, in Thailand's Chiang Mai lanterns were released.",
-                "image_search_query": "New Year lanterns"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T22:01:34+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Celebrations",
+        "text": "New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by fireworks and drones in the night skies.",
+        "image_search_query": "New Year fireworks"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Details",
+        "text": "In Kyoto, Japan, monks rang a bell in a temple to welcome 2027. Meanwhile, in Thailand's Chiang Mai lanterns were released.",
+        "image_search_query": "New Year lanterns"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T22:01:34+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-01/09cd5a3f829a0eda/video.mp4"
 }
