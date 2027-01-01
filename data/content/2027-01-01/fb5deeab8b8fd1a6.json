@@ -1,0 +1,63 @@
+{
+    "news_id": "fb5deeab8b8fd1a6",
+    "country": "RUSSIA",
+    "main_subject": {
+        "name": "Steve Rosenberg",
+        "type": "person",
+        "image_search_query": "Steve Rosenberg"
+    },
+    "classification": {
+        "country": "RUSSIA",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Moscow, Russia",
+        "tags": [
+            "BBC",
+            "Russia",
+            "Steve Rosenberg"
+        ],
+        "classification_reason": "Steve Rosenberg is the main subject of the article, a BBC journalist covering Russia.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "BBC's Steve Rosenberg speaks to Russians about hopes and fears for 2027",
+        "caption": "BBC's Steve Rosenberg speaks to Russians about their hopes and fears for the year ahead.",
+        "hashtags": [
+            "#BBC",
+            "#SteveRosenberg",
+            "#Russia"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "BBC's Steve Rosenberg speaks to Russians about hopes and fears",
+                "text": "BBC's Steve Rosenberg speaks to Russians about their hopes and fears for the year ahead.",
+                "image_search_query": "Steve Rosenberg"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "War in Ukraine",
+                "text": "The full-scale invasion of Ukraine continues, with little hope of an end to the war.",
+                "image_search_query": "war in Ukraine Russia"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "BBC's Steve Rosenberg",
+                "text": "Steve Rosenberg speaks to Russians about their hopes and fears for the year ahead.",
+                "image_search_query": "Steve Rosenberg speaking Russia"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T14:39:55+00:00"
+}
