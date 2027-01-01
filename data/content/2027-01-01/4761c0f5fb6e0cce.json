@@ -1,67 +1,70 @@
 {
-    "news_id": "4761c0f5fb6e0cce",
+  "news_id": "4761c0f5fb6e0cce",
+  "country": "US",
+  "main_subject": {
+    "name": "Cuba",
+    "type": "other",
+    "image_search_query": "Cuba"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Cuba",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "drones",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "US",
+    "tags": [
+      "cuba",
+      "drone",
+      "cuba",
+      "cuba",
+      "cuba"
+    ],
+    "classification_reason": "The article primarily discusses Cuba's drone program and its defense against US strikes.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Cuba defends drone program, says none intended for offensive use",
+    "caption": "Cuba says its military complex bombed by US was for defensive purposes, while US officials warn of potential threat to US interests.",
+    "hashtags": [
+      "#cuba",
+      "#drone",
+      "#cuba",
+      "#cuba",
+      "#cuba"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Cuba defends drone program, says none intended for offensive use",
+        "text": "Cuba says its military complex bombed by US was for defensive purposes, while US officials warn of potential threat to US interests.",
         "image_search_query": "Cuba"
-    },
-    "classification": {
-        "country": "US",
-        "category": "technology",
-        "subcategory": "drones",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "US",
-        "tags": [
-            "cuba",
-            "drone",
-            "cuba",
-            "cuba",
-            "cuba"
-        ],
-        "classification_reason": "The article primarily discusses Cuba's drone program and its defense against US strikes.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Cuba defends drone program, says none intended for offensive use",
-        "caption": "Cuba says its military complex bombed by US was for defensive purposes, while US officials warn of potential threat to US interests.",
-        "hashtags": [
-            "#cuba",
-            "#drone",
-            "#cuba",
-            "#cuba",
-            "#cuba"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Cuba defends drone program, says none intended for offensive use",
-                "text": "Cuba says its military complex bombed by US was for defensive purposes, while US officials warn of potential threat to US interests.",
-                "image_search_query": "Cuba"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "US strike justification",
-                "text": "US President Donald Trump ordered the strike because the site was being used to develop offensive weapons.",
-                "image_search_query": "US President Donald Trump United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Cuba's drone program",
-                "text": "Cuba has been developing unmanned underwater vehicles since at least 2024 and has tested systems that could be modified to carry out one-way attacks.",
-                "image_search_query": "Cuba's drone program United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T18:18:02+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "US strike justification",
+        "text": "US President Donald Trump ordered the strike because the site was being used to develop offensive weapons.",
+        "image_search_query": "US President Donald Trump United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Cuba's drone program",
+        "text": "Cuba has been developing unmanned underwater vehicles since at least 2024 and has tested systems that could be modified to carry out one-way attacks.",
+        "image_search_query": "Cuba's drone program United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-01T18:18:02+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-01/4761c0f5fb6e0cce/video.mp4"
 }
