@@ -1,0 +1,63 @@
+{
+    "news_id": "6cc16fc448708692",
+    "country": "US",
+    "main_subject": {
+        "name": "President Donald Trump",
+        "type": "person",
+        "image_search_query": "President Donald Trump"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "presidential",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "",
+        "tags": [
+            "president",
+            "presidential",
+            "US"
+        ],
+        "classification_reason": "The main subject is President Donald Trump, who is the central figure in the article about the US ban on Chinese cars.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "US President Signs Bill Banning Chinese Cars",
+        "caption": "President Donald Trump signs a bill banning the sale of Chinese cars in the US until 2042.",
+        "hashtags": [
+            "#USCarBan",
+            "#ChineseCars",
+            "#TrumpBans"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "US President Signs Bill Banning Chinese Cars",
+                "text": "President Donald Trump signs a bill banning the sale of Chinese cars in the US until 2042.",
+                "image_search_query": "President Donald Trump"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "What Happened?",
+                "text": "President Donald Trump signed a bill banning the sale of Chinese cars in the US until 2042.",
+                "image_search_query": "US President, Chinese cars United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Why Does It Matter?",
+                "text": "The ban on Chinese cars could further complicate Trump's relationship with his Chinese counterpart Xi Jinping.",
+                "image_search_query": "President Donald Trump, Chinese cars, relationship United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T15:16:36+00:00"
+}
