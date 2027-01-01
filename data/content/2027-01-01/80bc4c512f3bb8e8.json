@@ -1,65 +1,68 @@
 {
-    "news_id": "80bc4c512f3bb8e8",
+  "news_id": "80bc4c512f3bb8e8",
+  "country": "SOUTH AFRICA",
+  "main_subject": {
+    "name": "Sylvester Mbuyane",
+    "type": "person",
+    "image_search_query": "Sylvester Mbuyane"
+  },
+  "classification": {
     "country": "SOUTH AFRICA",
-    "main_subject": {
-        "name": "Sylvester Mbuyane",
-        "type": "person",
+    "category": "technology",
+    "subcategory": "drones",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Johannesburg",
+    "tags": [
+      "drones",
+      "security",
+      "crime",
+      "technology"
+    ],
+    "classification_reason": "The article is centered around Sylvester Mbuyane, a drone pilot in South Africa, and his role in using drones to combat crime.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Drones in South Africa: A Solution to High Crime Rates",
+    "caption": "A drone pilot in Johannesburg, South Africa, uses drones to track suspects and prevent crime.",
+    "hashtags": [
+      "#drones",
+      "#crime",
+      "#safety",
+      "#technology"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Drones in South Africa: A Solution to High Crime Rates",
+        "text": "A drone pilot in Johannesburg, South Africa, uses drones to track suspects and prevent crime.",
         "image_search_query": "Sylvester Mbuyane"
-    },
-    "classification": {
-        "country": "SOUTH AFRICA",
-        "category": "technology",
-        "subcategory": "drones",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Johannesburg",
-        "tags": [
-            "drones",
-            "security",
-            "crime",
-            "technology"
-        ],
-        "classification_reason": "The article is centered around Sylvester Mbuyane, a drone pilot in South Africa, and his role in using drones to combat crime.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Drones in South Africa: A Solution to High Crime Rates",
-        "caption": "A drone pilot in Johannesburg, South Africa, uses drones to track suspects and prevent crime.",
-        "hashtags": [
-            "#drones",
-            "#crime",
-            "#safety",
-            "#technology"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Drones in South Africa: A Solution to High Crime Rates",
-                "text": "A drone pilot in Johannesburg, South Africa, uses drones to track suspects and prevent crime.",
-                "image_search_query": "Sylvester Mbuyane"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "The Problem",
-                "text": "South Africa has one of the world's highest crime rates, with about 60 murders a day, more than 100 rapes, and 322 residential burglaries.",
-                "image_search_query": "South Africa crime rates"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "The Solution",
-                "text": "Drones are being used by security companies in South Africa to track suspects and prevent crime.",
-                "image_search_query": "drones in South Africa"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T00:38:44+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "The Problem",
+        "text": "South Africa has one of the world's highest crime rates, with about 60 murders a day, more than 100 rapes, and 322 residential burglaries.",
+        "image_search_query": "South Africa crime rates"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "The Solution",
+        "text": "Drones are being used by security companies in South Africa to track suspects and prevent crime.",
+        "image_search_query": "drones in South Africa"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-01T00:38:44+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-01/80bc4c512f3bb8e8/video.mp4"
 }

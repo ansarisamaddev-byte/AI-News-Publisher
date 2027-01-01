@@ -1,64 +1,67 @@
 {
-    "news_id": "0173cf46ed369237",
+  "news_id": "0173cf46ed369237",
+  "country": "NIGERIA",
+  "main_subject": {
+    "name": "Seyi Vibez",
+    "type": "person",
+    "image_search_query": "Seyi Vibez"
+  },
+  "classification": {
     "country": "NIGERIA",
-    "main_subject": {
-        "name": "Seyi Vibez",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Nigeria",
+    "tags": [
+      "Nigerian singer",
+      "concert",
+      "violence",
+      "police"
+    ],
+    "classification_reason": "The article is about a Nigerian singer who was involved in a concert no-show and subsequent violent incident, which led to fatalities.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Nigerian singer Seyi Vibez surrenders to police after concert no-show sparks deadly rampage",
+    "caption": "A Nigerian singer who failed to show up at his concert in Lagos was arrested and surrendered to the police after a deadly rampage.",
+    "hashtags": [
+      "#NigerianSinger",
+      "#concertno-show",
+      "#deadlyRampage"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Nigerian singer Seyi Vibez surrenders to police after concert no-show",
+        "text": "A Nigerian singer who failed to show up at his concert in Lagos was arrested and surrendered to the police after a deadly rampage.",
         "image_search_query": "Seyi Vibez"
-    },
-    "classification": {
-        "country": "NIGERIA",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Nigeria",
-        "tags": [
-            "Nigerian singer",
-            "concert",
-            "violence",
-            "police"
-        ],
-        "classification_reason": "The article is about a Nigerian singer who was involved in a concert no-show and subsequent violent incident, which led to fatalities.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Nigerian singer Seyi Vibez surrenders to police after concert no-show sparks deadly rampage",
-        "caption": "A Nigerian singer who failed to show up at his concert in Lagos was arrested and surrendered to the police after a deadly rampage.",
-        "hashtags": [
-            "#NigerianSinger",
-            "#concertno-show",
-            "#deadlyRampage"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Nigerian singer Seyi Vibez surrenders to police after concert no-show",
-                "text": "A Nigerian singer who failed to show up at his concert in Lagos was arrested and surrendered to the police after a deadly rampage.",
-                "image_search_query": "Seyi Vibez"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Relevant context",
-                "text": "A Nigerian singer named Seyi Vibez failed to show up at his concert in Lagos, leading to a deadly rampage that resulted in three deaths and five serious injuries.",
-                "image_search_query": "concert no-show, deadly rampage Nigeria"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Important details",
-                "text": "The open-air concert was advertised as lasting from 21:30 to 04:00 on Tuesday morning, but by 03:30, disappointed concert-goers turned violent, accusing the organisers of defrauding them.",
-                "image_search_query": "concert no-show, violent incident, organisers Nigeria"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T10:26:02+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Relevant context",
+        "text": "A Nigerian singer named Seyi Vibez failed to show up at his concert in Lagos, leading to a deadly rampage that resulted in three deaths and five serious injuries.",
+        "image_search_query": "concert no-show, deadly rampage Nigeria"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Important details",
+        "text": "The open-air concert was advertised as lasting from 21:30 to 04:00 on Tuesday morning, but by 03:30, disappointed concert-goers turned violent, accusing the organisers of defrauding them.",
+        "image_search_query": "concert no-show, violent incident, organisers Nigeria"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2026-12-31T10:26:02+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2026-12-31/0173cf46ed369237/video.mp4"
 }
