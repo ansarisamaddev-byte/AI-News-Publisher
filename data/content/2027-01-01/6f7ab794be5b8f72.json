@@ -1,0 +1,61 @@
+{
+    "news_id": "6f7ab794be5b8f72",
+    "country": "SWITZERLAND",
+    "main_subject": {
+        "name": "Crans-Montana",
+        "type": "place",
+        "image_search_query": "Crans-Montana"
+    },
+    "classification": {
+        "country": "SWITZERLAND",
+        "category": "politics",
+        "subcategory": "criminal trial",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Switzerland",
+        "tags": [
+            "Swiss ski resort fire"
+        ],
+        "classification_reason": "The article is about the aftermath of a fire at a Swiss ski resort, including the investigation and commemoration of the victims.",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Crans-Montana Commemorates 41 Victims of Swiss Fire",
+        "caption": "The town of Crans-Montana, Switzerland, marks the one-year anniversary of a deadly fire that killed 41 young people and injured over 100 others.",
+        "hashtags": [
+            "#CransMontana",
+            "#SwissFire",
+            "#VictimsCommemoration"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Crans-Montana Commemorates 41 Victims of Swiss Fire",
+                "text": "The town of Crans-Montana, Switzerland, marks the one-year anniversary of a deadly fire that killed 41 young people and injured over 100 others.",
+                "image_search_query": "Crans-Montana"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Fire at Le Constellation",
+                "text": "A fire at Le Constellation, a basement bar in the heart of Crans-Montana, killed 41 young people and injured over 100 others.",
+                "image_search_query": "Le Constellation, Crans-Montana Switzerland"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Investigation and Commemoration",
+                "text": "The fire at Le Constellation is still being investigated, and the town of Crans-Montana is commemorating the victims.",
+                "image_search_query": "investigation, commemoration, Crans-Montana Switzerland"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T15:21:46+00:00"
+}
