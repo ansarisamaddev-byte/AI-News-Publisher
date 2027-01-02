@@ -1,0 +1,63 @@
+{
+    "news_id": "6ec283347ebeb2b3",
+    "country": "INDIA",
+    "main_subject": {
+        "name": "Rain",
+        "type": "person",
+        "image_search_query": "Rain"
+    },
+    "classification": {
+        "country": "INDIA",
+        "category": "business",
+        "subcategory": "entertainment",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Myanmar",
+        "tags": [
+            "K-pop",
+            "Rain",
+            "Yangon"
+        ],
+        "classification_reason": "Rain is the main subject of the article, performing in Myanmar and causing controversy.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Rain Performs in Myanmar, Stirring Controversy",
+        "caption": "Rain, a Korean pop star, performed in Yangon, Myanmar, sparking controversy over his appearance.",
+        "hashtags": [
+            "#Rain",
+            "#Yangon",
+            "#Kpop"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Rain Performs in Myanmar, Stirring Controversy",
+                "text": "Rain, a Korean pop star, performed in Yangon, Myanmar, sparking controversy over his appearance.",
+                "image_search_query": "Rain"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Rain's Performance",
+                "text": "Rain performed in Yangon, Myanmar, for the first time since the coup in 2021.",
+                "image_search_query": "Rain performing in Yangon India"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Controversy Over Rain's Appearance",
+                "text": "Rain's appearance in Myanmar has sparked controversy, with some calling for his cancellation.",
+                "image_search_query": "Rain controversy in Myanmar India"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-02T02:33:52+00:00"
+}
