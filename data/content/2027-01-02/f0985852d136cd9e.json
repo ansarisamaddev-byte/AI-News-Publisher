@@ -1,0 +1,60 @@
+{
+    "news_id": "f0985852d136cd9e",
+    "country": "US",
+    "main_subject": {
+        "name": "Texas",
+        "type": "place",
+        "image_search_query": "Texas"
+    },
+    "classification": {
+        "country": "US",
+        "category": "politics",
+        "subcategory": "gun control",
+        "importance_score": 10,
+        "relevance_score": 10,
+        "region": "Texas",
+        "tags": [
+            "gun control"
+        ],
+        "classification_reason": "celebratory gunfire incidents",
+        "selected_channels": [
+            "politics-news"
+        ]
+    },
+    "content": {
+        "title": "Texas Celebratory Gunfire Incident Leaves 1 Dead, 8 Injured",
+        "caption": "Texas celebrates New Year's Eve with gunfire, leaving 1 dead and 8 injured.",
+        "hashtags": [
+            "#TexasGuns",
+            "#CelebratoryGunfire"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Texas Celebratory Gunfire Incident Leaves 1 Dead, 8 Injured",
+                "text": "Texas celebrates New Year's Eve with gunfire, leaving 1 dead and 8 injured.",
+                "image_search_query": "Texas"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Incident Details",
+                "text": "Celebratory gunfire during New Year's Eve celebrations in Texas leaves 1 dead and 8 injured.",
+                "image_search_query": "Texas New Year's Eve gunfire details United States"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Impact",
+                "text": "Authorities believe the gunfire was celebratory and resulted in 1 death and 8 injuries.",
+                "image_search_query": "Texas New Year's Eve gunfire impact United States"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T19:52:32+00:00"
+}

@@ -1,0 +1,64 @@
+{
+    "news_id": "157a93b234be8f32",
+    "country": "UK",
+    "main_subject": {
+        "name": "Staff",
+        "type": "person",
+        "image_search_query": "Staff"
+    },
+    "classification": {
+        "country": "UK",
+        "category": "business",
+        "subcategory": "technology",
+        "importance_score": 1,
+        "relevance_score": 1,
+        "region": "Middle East",
+        "tags": [
+            "staff",
+            "embassy",
+            "security",
+            "withdrawal"
+        ],
+        "classification_reason": "The article discusses staff being temporarily withdrawn from the UK embassy in Iran due to security concerns.",
+        "selected_channels": [
+            "business-news"
+        ]
+    },
+    "content": {
+        "title": "Staff Temporarily Withdrawn from UK Embassy in Iran",
+        "caption": "British embassy staff temporarily removed from Iran due to security concerns.",
+        "hashtags": [
+            "#staffwithdrawal",
+            "#embassysecurity",
+            "#security"
+        ],
+        "slides": [
+            {
+                "slide_number": 1,
+                "type": "cover",
+                "heading": "Staff Temporarily Withdrawn from UK Embassy in Iran",
+                "text": "British embassy staff temporarily removed from Iran due to security concerns.",
+                "image_search_query": "Staff"
+            },
+            {
+                "slide_number": 2,
+                "type": "context",
+                "heading": "Security Concerns",
+                "text": "The UK government has previously stated that British bases could only be used by the US for 'specific defensive operations'.",
+                "image_search_query": "British embassy, security concerns, bases United Kingdom"
+            },
+            {
+                "slide_number": 3,
+                "type": "details",
+                "heading": "Withdrawal of Staff",
+                "text": "The staff at the embassy in Tehran were previously withdrawn on a temporary basis in February, shortly before the start of US-Israeli attacks on Iran, and in July when hostilities restarted.",
+                "image_search_query": "British embassy, staff, temporary withdrawal, Iran United Kingdom"
+            }
+        ]
+    },
+    "article_text_available": true,
+    "article_text_note": "Full article text extracted.",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T20:52:08+00:00"
+}
