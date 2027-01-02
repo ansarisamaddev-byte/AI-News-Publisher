@@ -1,61 +1,64 @@
 {
-    "news_id": "0f6c73c345781c3e",
+  "news_id": "0f6c73c345781c3e",
+  "country": "US",
+  "main_subject": {
+    "name": "Will Grant",
+    "type": "person",
+    "image_search_query": "Will Grant"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Will Grant",
-        "type": "person",
+    "category": "business",
+    "subcategory": "politics",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Florida",
+    "tags": [
+      "correspondent"
+    ],
+    "classification_reason": "BBC correspondent reporting on US-Cuba relations",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "caption": "BBC correspondent Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched a 'precision strike'.",
+    "hashtags": [
+      "#WillGrant",
+      "#BBC",
+      "#Cuba"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Inside Havana shipyard targeted by US strikes",
+        "text": "BBC correspondent Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched a 'precision strike'.",
         "image_search_query": "Will Grant"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "politics",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Florida",
-        "tags": [
-            "correspondent"
-        ],
-        "classification_reason": "BBC correspondent reporting on US-Cuba relations",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Inside Havana shipyard targeted by US strikes",
-        "caption": "BBC correspondent Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched a 'precision strike'.",
-        "hashtags": [
-            "#WillGrant",
-            "#BBC",
-            "#Cuba"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Inside Havana shipyard targeted by US strikes",
-                "text": "BBC correspondent Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched a 'precision strike'.",
-                "image_search_query": "Will Grant"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "What happened",
-                "text": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a 'precision strike'.",
-                "image_search_query": "Will Grant destroyed military facility naval shipyard United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Why does it matter",
-                "text": "US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
-                "image_search_query": "Will Grant Trump Cuba United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T17:12:38+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "What happened",
+        "text": "The BBC's Will Grant reports from the destroyed military facility and naval shipyard in Cuba, days after the US launched what it described as a 'precision strike'.",
+        "image_search_query": "Will Grant destroyed military facility naval shipyard United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Why does it matter",
+        "text": "US President Donald Trump says the strikes targeted weapons that threatened the US, a claim Cuba denies.",
+        "image_search_query": "Will Grant Trump Cuba United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-01T17:12:38+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-01/0f6c73c345781c3e/video.mp4"
 }
