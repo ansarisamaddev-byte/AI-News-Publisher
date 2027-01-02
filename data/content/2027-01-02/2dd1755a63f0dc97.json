@@ -1,62 +1,65 @@
 {
-    "news_id": "2dd1755a63f0dc97",
+  "news_id": "2dd1755a63f0dc97",
+  "country": "UK",
+  "main_subject": {
+    "name": "Joe Inwood",
+    "type": "person",
+    "image_search_query": "Joe Inwood"
+  },
+  "classification": {
     "country": "UK",
-    "main_subject": {
-        "name": "Joe Inwood",
-        "type": "person",
+    "category": "business",
+    "subcategory": "technology",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "United Kingdom",
+    "tags": [
+      "news anchor",
+      "international reporter"
+    ],
+    "classification_reason": "Joe Inwood is the BBC's news anchor and international reporter, central to the article's content.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "BBC's Joe Inwood Explains US and Israel's Missile Strikes Against Iran",
+    "caption": "A news anchor and international reporter explains the US and Israel's renewed hostilities against Iran.",
+    "hashtags": [
+      "#BBCNews",
+      "#IranStrikes",
+      "#USIsrael"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "BBC's Joe Inwood Explains US and Israel's Missile Strikes Against",
+        "text": "A news anchor and international reporter explains the US and Israel's renewed hostilities against Iran.",
         "image_search_query": "Joe Inwood"
-    },
-    "classification": {
-        "country": "UK",
-        "category": "business",
-        "subcategory": "technology",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "United Kingdom",
-        "tags": [
-            "news anchor",
-            "international reporter"
-        ],
-        "classification_reason": "Joe Inwood is the BBC's news anchor and international reporter, central to the article's content.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "BBC's Joe Inwood Explains US and Israel's Missile Strikes Against Iran",
-        "caption": "A news anchor and international reporter explains the US and Israel's renewed hostilities against Iran.",
-        "hashtags": [
-            "#BBCNews",
-            "#IranStrikes",
-            "#USIsrael"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "BBC's Joe Inwood Explains US and Israel's Missile Strikes Against",
-                "text": "A news anchor and international reporter explains the US and Israel's renewed hostilities against Iran.",
-                "image_search_query": "Joe Inwood"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "US and Israel's Strikes",
-                "text": "US and Israel have launched missile and drone strikes against Iran.",
-                "image_search_query": "US and Israel strikes against Iran United Kingdom"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Iran's Response",
-                "text": "Iran has retaliated by attacking countries across the region.",
-                "image_search_query": "Iran's response to US and Israel strikes United Kingdom"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T11:15:04+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "US and Israel's Strikes",
+        "text": "US and Israel have launched missile and drone strikes against Iran.",
+        "image_search_query": "US and Israel strikes against Iran United Kingdom"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Iran's Response",
+        "text": "Iran has retaliated by attacking countries across the region.",
+        "image_search_query": "Iran's response to US and Israel strikes United Kingdom"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-02T11:15:04+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-02/2dd1755a63f0dc97/video.mp4"
 }

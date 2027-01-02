@@ -1,0 +1,74 @@
+{
+  "news_id": "86680e51964ad84f",
+  "title": "Canada's Trade War with the US: Mark Carney's Strategy",
+  "main_subject": {
+    "name": "Mark Carney",
+    "type": "person",
+    "image_search_query": "Mark Carney"
+  },
+  "category": "business",
+  "tags": [
+    "trade",
+    "economy",
+    "Canada-US relations"
+  ],
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-02T01:47:25+00:00",
+  "provider_default": "unsplash",
+  "image_count": 4,
+  "images": [
+    {
+      "file": "slide_01.png",
+      "slide_number": 1,
+      "heading": "Canada's Trade War with the US: Mark Carney's Strategy",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mark Carney"
+      }
+    },
+    {
+      "file": "slide_02.png",
+      "slide_number": 2,
+      "heading": "Canada's Trade War",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Canada-US trade war"
+      }
+    },
+    {
+      "file": "slide_03.png",
+      "slide_number": 3,
+      "heading": "Carney's Strategy",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "Mark Carney strategy Canada"
+      }
+    },
+    {
+      "file": "slide_04.png",
+      "slide_number": 4,
+      "type": "source_follow",
+      "image": {
+        "provider": "Original Article",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+        "article_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+        "query": "article featured image",
+        "fallback_used": false,
+        "original_query": "business finance corporate office"
+      }
+    }
+  ]
+}

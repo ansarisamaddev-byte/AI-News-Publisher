@@ -1,63 +1,66 @@
 {
-    "news_id": "d72a6dd9c5f5b558",
+  "news_id": "d72a6dd9c5f5b558",
+  "country": "US",
+  "main_subject": {
+    "name": "Pepsi",
+    "type": "company",
+    "image_search_query": "Pepsi"
+  },
+  "classification": {
     "country": "US",
-    "main_subject": {
-        "name": "Pepsi",
-        "type": "company",
+    "category": "business",
+    "subcategory": "soft drinks",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "USA",
+    "tags": [
+      "soft drinks",
+      "soda",
+      "PepsiCo"
+    ],
+    "classification_reason": "The article is primarily about Pepsi's decline in the soft drinks market.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Pepsi Faces Major Losses in Soda Wars",
+    "caption": "PepsiCo's North American business is struggling amid weight loss drugs, cost-of-living pressures, and a shift in consumer habits.",
+    "hashtags": [
+      "#Pepsi",
+      "#PepsiCo",
+      "#SodaWars"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Pepsi Faces Major Losses in Soda Wars",
+        "text": "PepsiCo's North American business is struggling amid weight loss drugs, cost-of-living pressures, and a shift in consumer habits.",
         "image_search_query": "Pepsi"
-    },
-    "classification": {
-        "country": "US",
-        "category": "business",
-        "subcategory": "soft drinks",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "USA",
-        "tags": [
-            "soft drinks",
-            "soda",
-            "PepsiCo"
-        ],
-        "classification_reason": "The article is primarily about Pepsi's decline in the soft drinks market.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Pepsi Faces Major Losses in Soda Wars",
-        "caption": "PepsiCo's North American business is struggling amid weight loss drugs, cost-of-living pressures, and a shift in consumer habits.",
-        "hashtags": [
-            "#Pepsi",
-            "#PepsiCo",
-            "#SodaWars"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Pepsi Faces Major Losses in Soda Wars",
-                "text": "PepsiCo's North American business is struggling amid weight loss drugs, cost-of-living pressures, and a shift in consumer habits.",
-                "image_search_query": "Pepsi"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Weight Loss Drugs and Cost-of-Living Pressures",
-                "text": "Weight loss drugs are having a significant impact on the soda market, with 11% of American adults taking a weight loss drug in 2026, up from 3% in 2024.",
-                "image_search_query": "Weight loss drugs United States"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Pepsi's Decline in the Market",
-                "text": "PepsiCo's share of the US soda market has fallen to about 8% by one estimate, from 15% in 1995, and it has lost key commercial partnerships, including its 34-year relationship with Marriott hotels in July.",
-                "image_search_query": "Pepsi share of the US soda market United States"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T01:07:52+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Weight Loss Drugs and Cost-of-Living Pressures",
+        "text": "Weight loss drugs are having a significant impact on the soda market, with 11% of American adults taking a weight loss drug in 2026, up from 3% in 2024.",
+        "image_search_query": "Weight loss drugs United States"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Pepsi's Decline in the Market",
+        "text": "PepsiCo's share of the US soda market has fallen to about 8% by one estimate, from 15% in 1995, and it has lost key commercial partnerships, including its 34-year relationship with Marriott hotels in July.",
+        "image_search_query": "Pepsi share of the US soda market United States"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-02T01:07:52+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-02/d72a6dd9c5f5b558/video.mp4"
 }

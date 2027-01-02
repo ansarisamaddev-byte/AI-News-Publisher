@@ -1,64 +1,67 @@
 {
-    "news_id": "e60b0ab2184261ce",
+  "news_id": "e60b0ab2184261ce",
+  "country": "IRAN",
+  "main_subject": {
+    "name": "Iran",
+    "type": "other",
+    "image_search_query": "Iran"
+  },
+  "classification": {
     "country": "IRAN",
-    "main_subject": {
-        "name": "Iran",
-        "type": "other",
+    "category": "technology",
+    "subcategory": "defense",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Iran",
+    "tags": [
+      "Iran",
+      "Iranian",
+      "Iranian War",
+      "Iranian Missile"
+    ],
+    "classification_reason": "The article is primarily about Iran's response to US and Israel's missile and drone strikes, which is a significant event in the ongoing Iranian War.",
+    "selected_channels": [
+      "technology-news"
+    ]
+  },
+  "content": {
+    "title": "Iran Responds to US and Israel Missile Strikes",
+    "caption": "Iran launches retaliatory strikes against countries across the region.",
+    "hashtags": [
+      "#Iran",
+      "#IranianWar",
+      "#IranianMissile"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Iran Responds to US and Israel Missile Strikes",
+        "text": "Iran launches retaliatory strikes against countries across the region.",
         "image_search_query": "Iran"
-    },
-    "classification": {
-        "country": "IRAN",
-        "category": "technology",
-        "subcategory": "defense",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Iran",
-        "tags": [
-            "Iran",
-            "Iranian",
-            "Iranian War",
-            "Iranian Missile"
-        ],
-        "classification_reason": "The article is primarily about Iran's response to US and Israel's missile and drone strikes, which is a significant event in the ongoing Iranian War.",
-        "selected_channels": [
-            "technology-news"
-        ]
-    },
-    "content": {
-        "title": "Iran Responds to US and Israel Missile Strikes",
-        "caption": "Iran launches retaliatory strikes against countries across the region.",
-        "hashtags": [
-            "#Iran",
-            "#IranianWar",
-            "#IranianMissile"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Iran Responds to US and Israel Missile Strikes",
-                "text": "Iran launches retaliatory strikes against countries across the region.",
-                "image_search_query": "Iran"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Resuming Hostilities",
-                "text": "The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.",
-                "image_search_query": "US and Israel missile strikes Iran"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "US Targeted Launch Sites",
-                "text": "The US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack.",
-                "image_search_query": "US Mother of All Bombs Iran"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T06:53:12+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Resuming Hostilities",
+        "text": "The US and Israel launched missile and drone strikes on Friday night against Iran, resuming hostilities in the nearly year-long war.",
+        "image_search_query": "US and Israel missile strikes Iran"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "US Targeted Launch Sites",
+        "text": "The US said it targeted launch sites and dropped what is known as the Mother of All Bombs, reported to be its most powerful non-nuclear munition in the first hour of the attack.",
+        "image_search_query": "US Mother of All Bombs Iran"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-02T06:53:12+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-02/e60b0ab2184261ce/video.mp4"
 }

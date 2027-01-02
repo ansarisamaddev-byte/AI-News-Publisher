@@ -1,62 +1,65 @@
 {
-    "news_id": "86680e51964ad84f",
+  "news_id": "86680e51964ad84f",
+  "country": "CANADA",
+  "main_subject": {
+    "name": "Mark Carney",
+    "type": "person",
+    "image_search_query": "Mark Carney"
+  },
+  "classification": {
     "country": "CANADA",
-    "main_subject": {
-        "name": "Mark Carney",
-        "type": "person",
+    "category": "business",
+    "subcategory": "trade and economic strategy",
+    "importance_score": 10,
+    "relevance_score": 10,
+    "region": "Canada",
+    "tags": [
+      "trade",
+      "economy",
+      "Canada-US relations"
+    ],
+    "classification_reason": "Mark Carney is the central figure in the article, discussing Canada's trade and economic strategy against the US.",
+    "selected_channels": [
+      "business-news"
+    ]
+  },
+  "content": {
+    "title": "Canada's Trade War with the US: Mark Carney's Strategy",
+    "caption": "Mark Carney, Canada's former central banker and current prime minister, discusses Canada's push for greater strategic autonomy and sovereignty in the face of US tariffs and pressure.",
+    "hashtags": [
+      "#MarkCarney",
+      "#CanadaUSTradeWar"
+    ],
+    "slides": [
+      {
+        "slide_number": 1,
+        "type": "cover",
+        "heading": "Canada's Trade War with the US: Mark Carney's Strategy",
+        "text": "Mark Carney, Canada's former central banker and current prime minister, discusses Canada's push for greater strategic autonomy and sovereignty in the face of US tariffs and pressure.",
         "image_search_query": "Mark Carney"
-    },
-    "classification": {
-        "country": "CANADA",
-        "category": "business",
-        "subcategory": "trade and economic strategy",
-        "importance_score": 10,
-        "relevance_score": 10,
-        "region": "Canada",
-        "tags": [
-            "trade",
-            "economy",
-            "Canada-US relations"
-        ],
-        "classification_reason": "Mark Carney is the central figure in the article, discussing Canada's trade and economic strategy against the US.",
-        "selected_channels": [
-            "business-news"
-        ]
-    },
-    "content": {
-        "title": "Canada's Trade War with the US: Mark Carney's Strategy",
-        "caption": "Mark Carney, Canada's former central banker and current prime minister, discusses Canada's push for greater strategic autonomy and sovereignty in the face of US tariffs and pressure.",
-        "hashtags": [
-            "#MarkCarney",
-            "#CanadaUSTradeWar"
-        ],
-        "slides": [
-            {
-                "slide_number": 1,
-                "type": "cover",
-                "heading": "Canada's Trade War with the US: Mark Carney's Strategy",
-                "text": "Mark Carney, Canada's former central banker and current prime minister, discusses Canada's push for greater strategic autonomy and sovereignty in the face of US tariffs and pressure.",
-                "image_search_query": "Mark Carney"
-            },
-            {
-                "slide_number": 2,
-                "type": "context",
-                "heading": "Canada's Trade War",
-                "text": "Canada is facing a tariff war with the US, including 50% tariffs on agricultural and industrial goods, as well as steel and vehicles. Carney is pushing for greater strategic autonomy and sovereignty.",
-                "image_search_query": "Canada-US trade war"
-            },
-            {
-                "slide_number": 3,
-                "type": "details",
-                "heading": "Carney's Strategy",
-                "text": "Carney is pushing for a comprehensive security strategy, including economic security, foreign policy, defence, public safety, and intelligence. He is also traveling extensively to build political partnerships.",
-                "image_search_query": "Mark Carney strategy Canada"
-            }
-        ]
-    },
-    "article_text_available": true,
-    "article_text_note": "Full article text extracted.",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T01:47:25+00:00"
+      },
+      {
+        "slide_number": 2,
+        "type": "context",
+        "heading": "Canada's Trade War",
+        "text": "Canada is facing a tariff war with the US, including 50% tariffs on agricultural and industrial goods, as well as steel and vehicles. Carney is pushing for greater strategic autonomy and sovereignty.",
+        "image_search_query": "Canada-US trade war"
+      },
+      {
+        "slide_number": 3,
+        "type": "details",
+        "heading": "Carney's Strategy",
+        "text": "Carney is pushing for a comprehensive security strategy, including economic security, foreign policy, defence, public safety, and intelligence. He is also traveling extensively to build political partnerships.",
+        "image_search_query": "Mark Carney strategy Canada"
+      }
+    ]
+  },
+  "article_text_available": true,
+  "article_text_note": "Full article text extracted.",
+  "source": "BBC World",
+  "source_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+  "published_at": "2027-01-02T01:47:25+00:00",
+  "image_done": true,
+  "video_done": true,
+  "video_path": "2027-01-02/86680e51964ad84f/video.mp4"
 }
